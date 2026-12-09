@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maurya Empire | Bharat History Hub</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Page Specific CSS -->
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f7f3e8;
+            color: #182b3a;
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+        .maurya-header {
+            background: #10283a;
+            color: white;
+            padding: 16px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        .maurya-nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 28px;
+            font-size: 16px;
+        }
+
+        .maurya-nav a:hover {
+            color: #e3b341;
+        }
+
+        /* HERO */
+        .maurya-hero {
+            min-height: 390px;
+            padding: 65px 6%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: linear-gradient(90deg, #10283a 35%, #24455b 70%, #385d6d);
+            color: white;
+            gap: 40px;
+        }
+
+        .hero-text {
+            max-width: 560px;
+        }
+
+        .hero-small {
+            color: #e2c36b;
+            letter-spacing: 3px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .hero-text h1 {
+            font-size: 58px;
+            margin: 8px 0;
+            line-height: 1.1;
+        }
+
+        .hero-period {
+            font-size: 20px;
+            color: #e5e5e5;
+        }
+
+        .hero-text p {
+            font-size: 17px;
+            margin-top: 20px;
+        }
+
+        .hero-visual {
+            width: 430px;
+            height: 270px;
+            border-radius: 18px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #8c633e, #d4a15d);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+        }
+
+        .hero-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* GENERAL */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section {
+            padding: 55px 0;
+        }
+
+        .section-title {
+            margin-bottom: 28px;
+        }
+
+        .section-label {
+            color: #246071;
+            font-size: 13px;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .section-title h2 {
+            font-size: 35px;
+            margin: 5px 0;
+        }
+
+        .section-title p {
+            max-width: 800px;
+            color: #555;
+        }
+
+        /* ABOUT */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.3fr 0.8fr;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .about-text {
+            font-size: 17px;
+        }
+
+        .highlight-box {
+            background: #e7f0e2;
+            border-radius: 15px;
+            padding: 28px;
+            border: 1px solid #cadbc1;
+        }
+
+        .highlight-box h3 {
+            margin-top: 0;
+            font-size: 23px;
+        }
+
+        .highlight-box ul {
+            padding-left: 20px;
+        }
+
+        .highlight-box li {
+            margin: 12px 0;
+        }
+
+        .image-card {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .image-card img {
+            width: 100%;
+            display: block;
+            max-height: 400px;
+            object-fit: cover;
+        }
+
+        .caption {
+            background: #10283a;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* RULERS */
+        .ruler-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .ruler-card {
+            background: white;
+            border: 1px solid #ddd5c5;
+            border-radius: 13px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .ruler-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .ruler-content {
+            padding: 18px;
+        }
+
+        .ruler-content h3 {
+            margin: 0;
+            font-size: 21px;
+        }
+
+        .ruler-period {
+            color: #777;
+            font-size: 14px;
+        }
+
+        .ruler-content ul {
+            padding-left: 20px;
+            font-size: 14px;
+        }
+
+        /* TWO COLUMN */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .content-card {
+            background: white;
+            border-radius: 15px;
+            padding: 28px;
+            border: 1px solid #ddd5c5;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+        }
+
+        .content-card h3 {
+            font-size: 26px;
+            margin-top: 0;
+        }
+
+        /* KALINGA */
+        .kalinga-box {
+            background: #f1e6d2;
+            border-left: 6px solid #a4773e;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .kalinga-box strong {
+            color: #7c5428;
+        }
+
+        /* MAP */
+        .map-box {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+
+        .map-box img {
+            width: 100%;
+            max-height: 500px;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        /* ADMINISTRATION */
+        .admin-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .admin-item {
+            background: #f4f6f1;
+            padding: 18px;
+            border-radius: 12px;
+            border: 1px solid #dbe2d4;
+        }
+
+        .admin-item h4 {
+            margin: 0 0 5px;
+            font-size: 18px;
+        }
+
+        /* INFO CARDS */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .info-card {
+            background: #eef0e5;
+            padding: 22px;
+            border-radius: 13px;
+            border: 1px solid #d8ddca;
+        }
+
+        .info-card h3 {
+            margin-top: 0;
+            font-size: 19px;
+        }
+
+        .info-card ul {
+            padding-left: 20px;
+        }
+
+        /* TIMELINE */
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .timeline-item {
+            background: white;
+            padding: 18px 25px;
+            margin: 18px 0;
+            border-left: 5px solid #b68b45;
+            border-radius: 8px;
+            box-shadow: 0 4px 13px rgba(0,0,0,0.07);
+        }
+
+        .timeline-item strong {
+            color: #8a612d;
+        }
+
+        /* QUIZ */
+        .quiz-box {
+            background: #10283a;
+            color: white;
+            padding: 35px;
+            border-radius: 18px;
+        }
+
+        .question {
+            background: rgba(255,255,255,0.08);
+            padding: 18px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        .question label {
+            display: block;
+            margin: 8px 0;
+            cursor: pointer;
+        }
+
+        .quiz-btn {
+            background: #e1b653;
+            color: #10283a;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .quiz-btn:hover {
+            background: #f0cb70;
+        }
+
+        #quiz-result {
+            margin-top: 18px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* BACK BUTTON */
+        .back-area {
+            text-align: center;
+            padding: 25px 0 60px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            background: #10283a;
+            color: white;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        .back-btn:hover {
+            background: #244b61;
+        }
+
+        /* FOOTER */
+        .maurya-footer {
+            background: #10283a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+
+            .maurya-hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 45px;
+            }
+
+            .hero-visual {
+                width: 100%;
+                max-width: 500px;
+            }
+
+            .about-grid,
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .ruler-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .info-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .maurya-header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .maurya-nav a {
+                margin: 0 8px;
+                font-size: 14px;
+            }
+
+            .hero-text h1 {
+                font-size: 38px;
+            }
+
+            .ruler-grid,
+            .info-grid,
+            .admin-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 40px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="maurya-header">
+
+    <div class="logo">
+        🇮🇳 Bharat History Hub
+    </div>
+
+    <nav class="maurya-nav">
+        <a href="index.html">Home</a>
+        <a href="home.html">Explore</a>
+        <a href="ancient.html">Ancient India</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+<section class="maurya-hero">
+
+    <div class="hero-text">
+
+        <div class="hero-small">
+            ANCIENT INDIA
+        </div>
+
+        <h1>Maurya Empire</h1>
+        <button class="bookmark-btn"
+    onclick="saveBookmark(
+        'Maurya Empire',
+        'Learn about Chandragupta Maurya, Bindusara and Ashoka.',
+        'maurya.html'
+    )">
+    🔖 Bookmark
+</button>
+
+        <div class="hero-period">
+            c. 322 BCE – 185 BCE
+        </div>
+
+        <p>
+            One of the most important empires of ancient India.
+            Explore the rise of the Mauryas, the reign of Chandragupta
+            Maurya, Bindusara and Ashoka, the Kalinga War, administration,
+            economy, art and architecture.
+        </p>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <!-- Add your hero image here -->
+        <img src="images/chandragupta-maurya.jpg"
+        alt="chandragupta_maurya">
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+            <div class="section-label">ABOUT THE EMPIRE</div>
+            <h2>The Maurya Empire</h2>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-text">
+
+                <p>
+                    The Maurya Empire was founded by <strong>Chandragupta Maurya</strong>
+                    around 322 BCE after the fall of the Nanda dynasty.
+                    It became one of the largest and most powerful political
+                    formations in ancient India.
+                </p>
+
+                <p>
+                    The empire reached its greatest extent under
+                    <strong>Emperor Ashoka</strong>. Ashoka is especially remembered
+                    for his inscriptions, his policy of Dhamma and his association
+                    with the spread of Buddhism.
+                </p>
+
+                <p>
+                    The Mauryan period is important for understanding the
+                    development of centralized administration, taxation,
+                    trade, urban centres, art and architecture in ancient India.
+                </p>
+
+            </div>
+
+            <div>
+
+                <div class="image-card">
+
+                    <img src="images/ashoka-lion-capital.jpg"
+                         alt="Ashoka Lion Capital">
+
+                    <div class="caption">
+                        Ashoka Lion Capital
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HIGHLIGHTS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="highlight-box">
+
+            <h3>🏛️ Key Highlights</h3>
+
+            <ul>
+                <li>Founded by Chandragupta Maurya around 322 BCE</li>
+                <li>Capital: Pataliputra</li>
+                <li>Expanded greatly under Ashoka</li>
+                <li>Important centres included Pataliputra, Taxila and Ujjain</li>
+                <li>Ashoka's inscriptions provide major evidence about his reign</li>
+                <li>Mauryan art includes pillars, stupas and polished stone sculpture</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RULERS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="section-label">
+                THE MAURYAS — KEY RULERS
+            </div>
+
+            <h2>From Chandragupta to Ashoka</h2>
+
+        </div>
+
+
+        <div class="ruler-grid">
+
+
+            <!-- CHANDRAGUPTA -->
+            <div class="ruler-card">
+
+                <img src="images/chandragupta-maurya.jpg"
+                     alt="Chandragupta Maurya illustration">
+
+                <div class="ruler-content">
+
+                    <h3>Chandragupta Maurya</h3>
+
+                    <div class="ruler-period">
+                        c. 322 – 297 BCE
+                    </div>
+
+                    <ul>
+                        <li>Founder of the Maurya Empire</li>
+                        <li>Overthrew the Nanda dynasty</li>
+                        <li>Associated with Chanakya/Kautilya</li>
+                        <li>Built a strong centralized state</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- BINDUSARA -->
+            <div class="ruler-card">
+
+                <img src="images/bindusara.jpg"
+                     alt="Bindusara historical illustration">
+
+                <div class="ruler-content">
+
+                    <h3>Bindusara</h3>
+
+                    <div class="ruler-period">
+                        c. 297 – 273 BCE
+                    </div>
+
+                    <ul>
+                        <li>Son of Chandragupta Maurya</li>
+                        <li>Continued imperial expansion</li>
+                        <li>Maintained the Mauryan state</li>
+                        <li>Father of Ashoka</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- ASHOKA -->
+            <div class="ruler-card">
+
+                <img src="images/ashoka.jpg"
+                     alt="Emperor Ashoka illustration">
+
+                <div class="ruler-content">
+
+                    <h3>Emperor Ashoka</h3>
+
+                    <div class="ruler-period">
+                        c. 268 – 232 BCE
+                    </div>
+
+                    <ul>
+                        <li>One of the best-known Mauryan rulers</li>
+                        <li>Fought the Kalinga War</li>
+                        <li>Promoted Dhamma</li>
+                        <li>Issued inscriptions across his empire</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- LATER RULERS -->
+            <div class="ruler-card">
+
+                <img src="images/later-rulers.jpg"
+                     alt="Later Mauryan rulers">
+
+                <div class="ruler-content">
+
+                    <h3>Later Mauryas</h3>
+
+                    <div class="ruler-period">
+                        c. 232 – 185 BCE
+                    </div>
+
+                    <ul>
+                        <li>Empire gradually weakened</li>
+                        <li>Political instability increased</li>
+                        <li>Regional powers became stronger</li>
+                        <li>Last ruler: Brihadratha</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- KALINGA WAR -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="two-column">
+
+            <div>
+
+                <div class="section-label">
+                    THE KALINGA WAR
+                </div>
+
+                <h2>A Turning Point</h2>
+
+                <div class="kalinga-box">
+
+                    <p>
+                        The <strong>Kalinga War</strong>, generally dated to
+                        around 261 BCE, was a major event in Ashoka's reign.
+                        Ashoka's inscriptions describe his remorse over the
+                        suffering caused by the conflict.
+                    </p>
+
+                    <p>
+                        After the war, Ashoka placed greater emphasis on
+                        <strong>Dhamma</strong>, welfare, ethical conduct
+                        and peaceful relations.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="image-card">
+
+                <img src="images/kalinga-war.jpg"
+                     alt="Kalinga War historical illustration">
+
+                <div class="caption">
+                    Kalinga War — Historical Illustration
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAP + ADMINISTRATION -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="two-column">
+
+
+            <!-- MAP -->
+            <div>
+
+                <div class="section-label">
+                    THE MAURYAN EMPIRE
+                </div>
+
+                <h2>Empire at its Height</h2>
+
+                <div class="map-box">
+
+                    <img src="images/maurya-map.png"
+                         alt="Map of the Maurya Empire">
+
+                </div>
+
+            </div>
+
+
+            <!-- ADMINISTRATION -->
+            <div>
+
+                <div class="section-label">
+                    ADMINISTRATION
+                </div>
+
+                <h2>Well Organised System</h2>
+
+                <div class="admin-grid">
+
+                    <div class="admin-item">
+                        <h4>👑 Central Government</h4>
+                        <p>
+                            The emperor was the central authority,
+                            supported by ministers and officials.
+                        </p>
+                    </div>
+
+                    <div class="admin-item">
+                        <h4>🏛️ Provincial Administration</h4>
+                        <p>
+                            The empire was divided into important
+                            administrative regions.
+                        </p>
+                    </div>
+
+                    <div class="admin-item">
+                        <h4>👥 Local Administration</h4>
+                        <p>
+                            Villages and towns had local officials
+                            responsible for administration.
+                        </p>
+                    </div>
+
+                    <div class="admin-item">
+                        <h4>⚖️ Justice</h4>
+                        <p>
+                            Officials and courts helped maintain
+                            law and order throughout the empire.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ECONOMY ART TIMELINE FACTS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="info-grid">
+
+
+            <!-- ECONOMY -->
+            <div class="info-card">
+
+                <h3>💰 Economy</h3>
+
+                <ul>
+                    <li>Agriculture was the main economic base</li>
+                    <li>Trade connected different regions</li>
+                    <li>Taxes supported the state</li>
+                    <li>Punch-marked coins were used</li>
+                </ul>
+
+            </div>
+
+
+            <!-- ART -->
+            <div class="info-card">
+
+                <h3>🏛️ Art & Architecture</h3>
+
+                <ul>
+                    <li>Ashokan pillars</li>
+                    <li>Stone sculpture</li>
+                    <li>Stupas</li>
+                    <li>Rock-cut architecture</li>
+                    <li>Polished stone surfaces</li>
+                </ul>
+
+            </div>
+
+
+            <!-- CULTURE -->
+            <div class="info-card">
+
+                <h3>☸️ Dhamma</h3>
+
+                <ul>
+                    <li>Moral and ethical conduct</li>
+                    <li>Respect for different traditions</li>
+                    <li>Concern for welfare</li>
+                    <li>Non-violence was emphasized</li>
+                </ul>
+
+            </div>
+
+
+            <!-- FACTS -->
+            <div class="info-card">
+
+                <h3>📚 Quick Facts</h3>
+
+                <ul>
+                    <li>Capital: Pataliputra</li>
+                    <li>Founder: Chandragupta Maurya</li>
+                    <li>Famous ruler: Ashoka</li>
+                    <li>Kalinga War: c. 261 BCE</li>
+                    <li>Empire ended around 185 BCE</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TIMELINE -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="section-label">
+                MAURYAN TIMELINE
+            </div>
+
+            <h2>Important Events</h2>
+
+        </div>
+
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <strong>c. 322 BCE</strong> —
+                Chandragupta Maurya establishes the Maurya Empire.
+            </div>
+
+            <div class="timeline-item">
+                <strong>c. 297 BCE</strong> —
+                Bindusara succeeds Chandragupta.
+            </div>
+
+            <div class="timeline-item">
+                <strong>c. 268 BCE</strong> —
+                Ashoka becomes emperor.
+            </div>
+
+            <div class="timeline-item">
+                <strong>c. 261 BCE</strong> —
+                Kalinga War becomes a major turning point in Ashoka's reign.
+            </div>
+
+            <div class="timeline-item">
+                <strong>After Kalinga</strong> —
+                Ashoka emphasizes Dhamma and welfare in his inscriptions.
+            </div>
+
+            <div class="timeline-item">
+                <strong>c. 232 BCE</strong> —
+                Ashoka dies and the empire later begins to weaken.
+            </div>
+
+            <div class="timeline-item">
+                <strong>c. 185 BCE</strong> —
+                The Maurya dynasty comes to an end.
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUIZ -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="quiz-box">
+
+            <div class="section-label" style="color:#e1b653;">
+                TEST YOUR KNOWLEDGE
+            </div>
+
+            <h2>🧠 Maurya Empire Quiz</h2>
+
+
+            <!-- Q1 -->
+            <div class="question">
+
+                <p>
+                    <strong>1. Who founded the Maurya Empire?</strong>
+                </p>
+
+                <label>
+                    <input type="radio" name="q1" value="0">
+                    Ashoka
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="1">
+                    Chandragupta Maurya
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="0">
+                    Bindusara
+                </label>
+
+            </div>
+
+
+            <!-- Q2 -->
+            <div class="question">
+
+                <p>
+                    <strong>2. What was the Mauryan capital?</strong>
+                </p>
+
+                <label>
+                    <input type="radio" name="q2" value="1">
+                    Pataliputra
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="0">
+                    Mathura
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="0">
+                    Ujjain
+                </label>
+
+            </div>
+
+
+            <!-- Q3 -->
+            <div class="question">
+
+                <p>
+                    <strong>3. Which war changed Ashoka's approach to rule?</strong>
+                </p>
+
+                <label>
+                    <input type="radio" name="q3" value="1">
+                    Kalinga War
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="0">
+                    Battle of Plassey
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="0">
+                    First Battle of Panipat
+                </label>
+
+            </div>
+
+
+            <!-- Q4 -->
+            <div class="question">
+
+                <p>
+                    <strong>4. Which ruler was the son of Chandragupta Maurya?</strong>
+                </p>
+
+                <label>
+                    <input type="radio" name="q4" value="1">
+                    Bindusara
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="0">
+                    Ashoka
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="0">
+                    Brihadratha
+                </label>
+
+            </div>
+
+
+            <!-- Q5 -->
+            <div class="question">
+
+                <p>
+                    <strong>5. What are Ashoka's inscriptions an important source for?</strong>
+                </p>
+
+                <label>
+                    <input type="radio" name="q5" value="1">
+                    Understanding his rule and Dhamma
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="0">
+                    Only his childhood
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="0">
+                    Only Mauryan trade
+                </label>
+
+            </div>
+
+
+            <button class="quiz-btn" onclick="checkQuiz()">
+                Check Score
+            </button>
+
+            <div id="quiz-result"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BACK -->
+<div class="back-area">
+
+    <a href="ancient.html" class="back-btn">
+        ← Back to Ancient India
+    </a>
+
+</div>
+
+
+<!-- FOOTER -->
+<footer class="maurya-footer">
+
+    © 2026 Bharat History Hub | Educational Project
+
+</footer>
+
+
+<!-- QUIZ JAVASCRIPT -->
+<script>
+
+function checkQuiz() {
+
+    let score = 0;
+
+    for (let i = 1; i <= 5; i++) {
+
+        let answer = document.querySelector(
+            'input[name="q' + i + '"]:checked'
+        );
+
+        if (answer && answer.value === "1") {
+            score++;
+        }
+    }
+
+    let result = document.getElementById("quiz-result");
+
+    if (score === 5) {
+
+        result.innerHTML =
+            "🔥 Excellent! You scored 5/5.";
+
+    } else if (score >= 3) {
+
+        result.innerHTML =
+            "👏 Good job! You scored " + score + "/5.";
+
+    } else {
+
+        result.innerHTML =
+            "📖 Keep learning! You scored " + score + "/5.";
+
+    }
+
+}
+
+</script>
+<script src="js/script.js"></script>
+</body>
+</html> 

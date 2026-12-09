@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Medieval India | Bharat History Hub</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f5f1e8;
+            color: #263238;
+            line-height: 1.7;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #172b3a;
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #d9a441;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #e5b85b;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 450px;
+            background:
+                linear-gradient(
+                    rgba(10, 25, 35, 0.48),
+                    rgba(10, 25, 35, 0.75)
+                ),
+                url("images/medieval-india-hero.jpg")
+                center/cover;
+
+            display: flex;
+            align-items: center;
+            padding: 55px 7%;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero-small {
+            color: #e5b85b;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 72px);
+            line-height: 1.05;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 21px;
+            max-width: 750px;
+        }
+
+        .hero-date {
+            margin-top: 12px;
+            color: #f2cf82;
+            font-weight: bold;
+        }
+
+        /* MAIN */
+        .container {
+            width: 92%;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        section {
+            margin: 48px 0;
+        }
+
+        .section-title {
+            color: #203b4d;
+            font-size: 29px;
+            margin-bottom: 22px;
+            border-left: 5px solid #bd7a24;
+            padding-left: 13px;
+        }
+
+        .card {
+            background: white;
+            padding: 26px;
+            border-radius: 14px;
+            border: 1px solid #e1d8c9;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .card p {
+            margin-bottom: 14px;
+        }
+
+        /* INTRO */
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr;
+            gap: 25px;
+        }
+
+        .highlight {
+            background: #fff2d9;
+            border: 1px solid #dfb36c;
+        }
+
+        .highlight h3 {
+            color: #8a4e18;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* PERIOD CARDS */
+        .period-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .period-card {
+            background: white;
+            padding: 23px;
+            border-radius: 13px;
+            border-top: 5px solid #bd7a24;
+            box-shadow: 0 5px 16px rgba(0,0,0,0.07);
+        }
+
+        .period-card h3 {
+            color: #203b4d;
+            margin-bottom: 8px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #fff0d2;
+            color: #865018;
+            padding: 3px 9px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* DYNASTY GRID */
+        .dynasty-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .dynasty-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #dfd6c7;
+            box-shadow: 0 5px 17px rgba(0,0,0,0.08);
+            transition: 0.25s ease;
+        }
+
+        .dynasty-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .dynasty-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .dynasty-content {
+            padding: 20px;
+        }
+
+        .dynasty-content h3 {
+            color: #203b4d;
+            margin-bottom: 8px;
+            font-size: 22px;
+        }
+
+        .dynasty-content p {
+            margin-bottom: 15px;
+        }
+
+        .explore-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #814b1b;
+            color: white;
+            padding: 9px 17px;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .explore-btn:hover {
+            background: #5f3514;
+        }
+
+        /* FEATURES */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .feature {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #c17b22;
+            box-shadow: 0 4px 13px rgba(0,0,0,0.06);
+        }
+
+        .feature h3 {
+            color: #203b4d;
+            margin-bottom: 7px;
+        }
+
+        /* ARCHITECTURE */
+        .architecture-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .architecture-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+        }
+
+        .architecture-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .architecture-content {
+            padding: 18px;
+        }
+
+        .architecture-content h3 {
+            color: #203b4d;
+            margin-bottom: 7px;
+        }
+
+        /* TIMELINE */
+        .timeline {
+            background: #172b3a;
+            color: white;
+            border-radius: 15px;
+            padding: 30px;
+        }
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 110px 25px 1fr;
+            gap: 13px;
+            margin-bottom: 23px;
+        }
+
+        .timeline-year {
+            color: #e5b85b;
+            font-weight: bold;
+        }
+
+        .dot {
+            width: 13px;
+            height: 13px;
+            border-radius: 50%;
+            background: #e5b85b;
+            margin-top: 8px;
+        }
+
+        /* MAP */
+        .map-box {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+        }
+
+        .map-box img {
+            width: 100%;
+            max-height: 550px;
+            object-fit: contain;
+            background: #eee9df;
+            border-radius: 10px;
+            display: block;
+        }
+
+        /* FACTS */
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .fact {
+            background: white;
+            padding: 18px;
+            border-radius: 10px;
+            border-left: 4px solid #c17b22;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        /* QUIZ */
+        .quiz {
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .question {
+            margin-bottom: 25px;
+        }
+
+        .question h3 {
+            color: #203b4d;
+            margin-bottom: 9px;
+        }
+
+        .question label {
+            display: block;
+            padding: 7px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .question label:hover {
+            background: #f3eee5;
+        }
+
+        .submit-btn {
+            background: #814b1b;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        #quizResult {
+            margin-top: 18px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* BACK */
+        .back-btn {
+            display: inline-block;
+            background: #814b1b;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 7px;
+            font-weight: bold;
+            margin: 10px 0 40px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #172b3a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer span {
+            color: #e5b85b;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 950px) {
+
+            .intro-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .dynasty-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .period-grid,
+            .architecture-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .feature-grid,
+            .facts {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 14px;
+            }
+
+            .hero {
+                min-height: 400px;
+                padding: 40px 6%;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .dynasty-grid,
+            .period-grid,
+            .architecture-grid,
+            .feature-grid,
+            .facts {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-item {
+                grid-template-columns: 75px 20px 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">
+        🏛️ Bharat History <span>Hub</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="home.html">Explore</a>
+        <a href="ancient.html">Ancient India</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-small">
+            INDIAN HISTORY
+        </div>
+
+        <h1>
+            Medieval India
+        </h1>
+
+        <p>
+            Explore the kingdoms, sultanates, empires,
+            architecture and cultural developments that
+            shaped medieval India.
+        </p>
+
+        <div class="hero-date">
+            c. 750 CE – 1700 CE
+        </div>
+
+    </div>
+
+</header>
+
+
+<main class="container">
+
+
+<!-- INTRODUCTION -->
+<section>
+
+    <h2 class="section-title">
+        🏰 Introduction
+    </h2>
+
+    <div class="intro-grid">
+
+        <div class="card">
+
+            <p>
+                Medieval Indian history covers a long period of
+                political and cultural change. During this period,
+                many regional kingdoms, Sultanates and empires
+                rose and interacted with one another.
+            </p>
+
+            <p>
+                The period witnessed the growth of the
+                <strong>Delhi Sultanate, Vijayanagara Empire,
+                Bahmani Sultanate, Mughal Empire and Maratha
+                power</strong>, along with many other regional states.
+            </p>
+
+            <p>
+                It was also an important period for architecture,
+                literature, languages, music, religious traditions,
+                trade and administration.
+            </p>
+
+        </div>
+
+        <div class="card highlight">
+
+            <h3>⭐ What makes this period important?</h3>
+
+            <ul>
+                <li>Rise of powerful regional kingdoms.</li>
+                <li>Establishment of the Delhi Sultanate.</li>
+                <li>Growth of the Vijayanagara Empire.</li>
+                <li>Expansion of the Mughal Empire.</li>
+                <li>Development of Indo-Islamic architecture.</li>
+                <li>Growth of regional languages and cultures.</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BROAD PERIODS -->
+<section>
+
+    <h2 class="section-title">
+        ⏳ Major Phases
+    </h2>
+
+    <div class="period-grid">
+
+        <div class="period-card">
+
+            <span class="tag">c. 750–1200 CE</span>
+
+            <h3>Early Medieval India</h3>
+
+            <p>
+                Regional kingdoms became powerful across
+                northern, central and southern India.
+            </p>
+
+        </div>
+
+        <div class="period-card">
+
+            <span class="tag">1206–1526 CE</span>
+
+            <h3>Delhi Sultanate</h3>
+
+            <p>
+                A succession of Sultanate dynasties ruled
+                large parts of northern India from Delhi.
+            </p>
+
+        </div>
+
+        <div class="period-card">
+
+            <span class="tag">1526–1707 CE</span>
+
+            <h3>Mughal Period</h3>
+
+            <p>
+                The Mughal Empire became one of the most
+                powerful states in the Indian subcontinent.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DYNASTIES -->
+<section>
+
+    <h2 class="section-title">
+        👑 Major Kingdoms & Empires
+    </h2>
+
+    <div class="dynasty-grid">
+
+
+        <!-- DELHI -->
+        <div class="dynasty-card">
+
+            <img
+                src="images/delhi-sultanate.jpg"
+                alt="Delhi Sultanate"
+            >
+
+            <div class="dynasty-content">
+
+                <span class="tag">1206–1526 CE</span>
+
+                <h3>🏰 Delhi Sultanate</h3>
+
+                <p>
+                    The Delhi Sultanate consisted of several
+                    dynasties that ruled from Delhi.
+                </p>
+
+                <a
+                    href="delhi-sultanate.html"
+                    class="explore-btn"
+                >
+                    Explore →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- VIJAYANAGARA -->
+        <div class="dynasty-card">
+
+            <img
+                src="images/vijayanagara.jpg"
+                alt="Vijayanagara Empire"
+            >
+
+            <div class="dynasty-content">
+
+                <span class="tag">SOUTH INDIA</span>
+
+                <h3>🏛️ Vijayanagara Empire</h3>
+
+                <p>
+                    A powerful South Indian empire famous for
+                    Hampi, trade, temples and military strength.
+                </p>
+
+                <a
+                    href="vijayanagara.html"
+                    class="explore-btn"
+                >
+                    Explore →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- BAHMANI -->
+        <div class="dynasty-card">
+
+            <img
+                src="images/bahmani.jpg"
+                alt="Bahmani Sultanate"
+            >
+
+            <div class="dynasty-content">
+
+                <span class="tag">DECCAN</span>
+
+                <h3>⚔️ Bahmani Sultanate</h3>
+
+                <p>
+                    An important Deccan Sultanate that emerged
+                    in the 14th century.
+                </p>
+
+                <a
+                    href="bahmani.html"
+                    class="explore-btn"
+                >
+                    Explore →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- MUGHAL -->
+        <div class="dynasty-card">
+
+            <img
+                src="images/mughal-empire.jpg"
+                alt="Mughal Empire"
+            >
+
+            <div class="dynasty-content">
+
+                <span class="tag">1526–1707 CE</span>
+
+                <h3>👑 Mughal Empire</h3>
+
+                <p>
+                    A major empire known for administration,
+                    architecture, painting and cultural synthesis.
+                </p>
+
+                <a
+                    href="mughal.html"
+                    class="explore-btn"
+                >
+                    Explore →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- MARATHA -->
+        <div class="dynasty-card">
+
+            <img
+                src="images/maratha-empire.jpg"
+                alt="Maratha Empire"
+            >
+
+            <div class="dynasty-content">
+
+                <span class="tag">WESTERN INDIA</span>
+
+                <h3>🛡️ Maratha Power</h3>
+
+                <p>
+                    The Marathas became a major political force
+                    in western and central India.
+                </p>
+
+                <a
+                    href="maratha.html"
+                    class="explore-btn"
+                >
+                    Explore →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- SIKH -->
+        <div class="dynasty-card">
+
+            <img
+                src="images/sikh-empire.jpg"
+                alt="Sikh Empire"
+            >
+
+            <div class="dynasty-content">
+
+                <span class="tag">PUNJAB</span>
+
+                <h3>🦁 Sikh Empire</h3>
+
+                <p>
+                    The Sikh Empire became a major power in
+                    northwestern India during the early 19th century.
+                </p>
+
+                <a
+                    href="sikh-empire.html"
+                    class="explore-btn"
+                >
+                    Explore →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- IMPORTANT FEATURES -->
+<section>
+
+    <h2 class="section-title">
+        📚 Major Developments
+    </h2>
+
+    <div class="feature-grid">
+
+        <div class="feature">
+
+            <h3>🏛️ Administration</h3>
+
+            <p>
+                New systems of taxation, military organization
+                and provincial administration developed.
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <h3>⚔️ Warfare</h3>
+
+            <p>
+                Forts, cavalry, artillery and new military
+                techniques played important roles.
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <h3>🌏 Trade</h3>
+
+            <p>
+                Inland and overseas trade connected Indian
+                regions with Central Asia, West Asia and beyond.
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <h3>🎨 Culture</h3>
+
+            <p>
+                Literature, painting, music, architecture and
+                regional traditions developed significantly.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ARCHITECTURE -->
+<section>
+
+    <h2 class="section-title">
+        🕌 Medieval Architecture
+    </h2>
+
+    <div class="architecture-grid">
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/qutub-minar.jpg"
+                alt="Qutub Minar"
+            >
+
+            <div class="architecture-content">
+
+                <h3>🕌 Qutub Minar</h3>
+
+                <p>
+                    One of the best-known monuments associated
+                    with the Delhi Sultanate period.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/hampi.jpg"
+                alt="Hampi"
+            >
+
+            <div class="architecture-content">
+
+                <h3>🏛️ Hampi</h3>
+
+                <p>
+                    The capital region of Vijayanagara is famous
+                    for monumental temples and architectural remains.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/mughal-architecture.jpg"
+                alt="Mughal Architecture"
+            >
+
+            <div class="architecture-content">
+
+                <h3>🏰 Mughal Architecture</h3>
+
+                <p>
+                    Mughal architecture combined Central Asian,
+                    Persian and Indian artistic traditions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CULTURE -->
+<section>
+
+    <h2 class="section-title">
+        🎨 Art, Literature & Culture
+    </h2>
+
+    <div class="intro-grid">
+
+        <div class="card">
+
+            <h3>📖 Literature</h3>
+
+            <p>
+                Persian, Sanskrit and numerous regional languages
+                developed rich literary traditions during the
+                medieval period.
+            </p>
+
+            <h3>🎵 Music</h3>
+
+            <p>
+                Different musical traditions interacted and
+                developed across royal courts and regional centres.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🖼️ Painting</h3>
+
+            <p>
+                Court painting traditions developed under several
+                kingdoms, including Mughal and Rajput courts.
+            </p>
+
+            <h3>🛕 Religion</h3>
+
+            <p>
+                Bhakti and Sufi traditions played important roles
+                in the religious and cultural life of medieval India.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAP -->
+<section>
+
+    <h2 class="section-title">
+        🗺️ Medieval India Map
+    </h2>
+
+    <div class="map-box">
+
+        <img
+            src="images/medieval-india-map.jpg"
+            alt="Medieval India Map"
+        >
+
+    </div>
+
+</section>
+
+
+<!-- TIMELINE -->
+<section>
+
+    <h2 class="section-title">
+        ⏳ Medieval India Timeline
+    </h2>
+
+    <div class="timeline">
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                c. 750 CE
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Regional kingdoms became increasingly powerful
+                across different parts of India.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1206
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                The Delhi Sultanate begins with the establishment
+                of the Mamluk/Slave dynasty.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1336
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                The Vijayanagara Empire is traditionally dated
+                from the foundation of the kingdom in the Deccan-South.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="dot"></div>
+
+            <div class="timeline-year">
+                1347
+            </div>
+
+            <div>
+                The Bahmani Sultanate emerges as an important
+                power in the Deccan.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1526
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Babur defeats Ibrahim Lodi at the First Battle
+                of Panipat and establishes Mughal rule in India.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1556
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Akbar becomes emperor and later greatly expands
+                and consolidates the Mughal Empire.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1674
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Shivaji Maharaj is formally crowned at Raigad,
+                marking an important stage in Maratha state formation.
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUICK FACTS -->
+<section>
+
+    <h2 class="section-title">
+        💡 Quick Facts
+    </h2>
+
+    <div class="facts">
+
+        <div class="fact">
+            <strong>1.</strong>
+            Delhi served as an important political centre for
+            several Sultanate dynasties.
+        </div>
+
+        <div class="fact">
+            <strong>2.</strong>
+            Hampi was the capital region of the Vijayanagara Empire.
+        </div>
+
+        <div class="fact">
+            <strong>3.</strong>
+            The Bahmani Sultanate was an important Deccan state.
+        </div>
+
+        <div class="fact">
+            <strong>4.</strong>
+            The Mughal Empire was founded in India by Babur in 1526.
+        </div>
+
+        <div class="fact">
+            <strong>5.</strong>
+            Bhakti and Sufi traditions influenced medieval Indian culture.
+        </div>
+
+        <div class="fact">
+            <strong>6.</strong>
+            Medieval India saw major developments in architecture,
+            literature and painting.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUIZ -->
+<section>
+
+    <h2 class="section-title">
+        📝 Test Your Knowledge
+    </h2>
+
+    <div class="quiz">
+
+
+        <div class="question">
+
+            <h3>
+                1. Which dynasty began the Delhi Sultanate in 1206?
+            </h3>
+
+            <label>
+                <input type="radio" name="q1" value="a">
+                Mamluk/Slave Dynasty
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="b">
+                Mughal Dynasty
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="c">
+                Lodi Dynasty
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>
+                2. Which city was the famous capital of Vijayanagara?
+            </h3>
+
+            <label>
+                <input type="radio" name="q2" value="a">
+                Hampi
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="b">
+                Delhi
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="c">
+                Agra
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>
+                3. Who founded the Mughal Empire in India?
+            </h3>
+
+            <label>
+                <input type="radio" name="q3" value="a">
+                Akbar
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="b">
+                Babur
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="c">
+                Humayun
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>
+                4. The Bahmani Sultanate was located mainly in which region?
+            </h3>
+
+            <label>
+                <input type="radio" name="q4" value="a">
+                Deccan
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="b">
+                Bengal
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="c">
+                Punjab
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>
+                5. Which traditions strongly influenced medieval
+                Indian religious culture?
+            </h3>
+
+            <label>
+                <input type="radio" name="q5" value="a">
+                Bhakti and Sufi traditions
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="b">
+                Only Greek traditions
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="c">
+                Only Roman traditions
+            </label>
+
+        </div>
+
+
+        <button
+            class="submit-btn"
+            onclick="checkQuiz()"
+        >
+            Submit Quiz
+        </button>
+
+        <div id="quizResult"></div>
+
+    </div>
+
+</section>
+
+
+<!-- BACK -->
+<a
+    href="home.html"
+    class="back-btn"
+>
+    ← Back to Explore
+</a>
+
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+    © 2026 <span>Bharat History Hub</span> |
+    Indian History Learning Project
+
+</footer>
+
+
+<script>
+
+function checkQuiz() {
+
+    const answers = {
+        q1: "a",
+        q2: "a",
+        q3: "b",
+        q4: "a",
+        q5: "a"
+    };
+
+    let score = 0;
+    let attempted = 0;
+
+    for (let question in answers) {
+
+        const selected = document.querySelector(
+            'input[name="' + question + '"]:checked'
+        );
+
+        if (selected) {
+
+            attempted++;
+
+            if (selected.value === answers[question]) {
+                score++;
+            }
+        }
+    }
+
+    const result = document.getElementById("quizResult");
+
+    if (attempted < 5) {
+
+        result.innerHTML =
+            "⚠️ Please answer all 5 questions first.";
+
+        return;
+    }
+
+    result.innerHTML =
+        "🎉 Your Score: " + score + " / 5";
+
+}
+
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Bharat History Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #24222d;
+        }
+
+        .login-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 900px;
+            min-height: 520px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: #fff;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        /* LEFT SIDE */
+
+        .login-info {
+            background: linear-gradient(145deg, #242331, #37334a);
+            color: white;
+            padding: 55px 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .login-info .brand {
+            font-size: 28px;
+            font-weight: bold;
+            color: #f2c75c;
+            margin-bottom: 30px;
+        }
+
+        .login-info h1 {
+            font-size: 42px;
+            margin: 0 0 20px;
+        }
+
+        .login-info p {
+            color: #d6d6d6;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .history-points {
+            margin-top: 25px;
+        }
+
+        .history-points p {
+            margin: 12px 0;
+        }
+
+        /* RIGHT SIDE */
+
+        .login-form {
+            padding: 55px 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .login-form h2 {
+            font-size: 32px;
+            color: #292631;
+            margin-bottom: 8px;
+        }
+
+        .login-form .subtitle {
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 14px;
+            box-sizing: border-box;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .input-group input:focus {
+            border-color: #c99a2e;
+            box-shadow: 0 0 0 3px rgba(201,154,46,0.12);
+        }
+
+        .login-submit {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            background: #c99a2e;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+
+        .login-submit:hover {
+            background: #ad8020;
+        }
+
+        .back-home {
+            text-align: center;
+            margin-top: 22px;
+        }
+
+        .back-home a {
+            color: #b18327;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media (max-width: 750px) {
+
+            .login-container {
+                grid-template-columns: 1fr;
+            }
+
+            .login-info {
+                padding: 35px;
+            }
+
+            .login-info h1 {
+                font-size: 32px;
+            }
+
+            .login-form {
+                padding: 40px 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-page">
+
+        <div class="login-container">
+
+            <!-- LEFT -->
+            <section class="login-info">
+
+                <div class="brand">
+                    🇮🇳 Bharat History Hub
+                </div>
+
+                <h1>Welcome Back!</h1>
+
+                <p>
+                    Continue your journey through India's fascinating history.
+                    Explore civilizations, dynasties, rulers, battles and
+                    India's freedom struggle.
+                </p>
+
+                <div class="history-points">
+                    <p>🏛️ Explore Indian History</p>
+                    <p>📚 Learn About Great Dynasties</p>
+                    <p>🗺️ Discover Historical Maps</p>
+                    <p>🧠 Test Your Knowledge</p>
+                </div>
+
+            </section>
+
+            <!-- RIGHT -->
+            <section class="login-form">
+
+                <h2>Login</h2>
+
+                <p class="subtitle">
+                    Login to continue to Bharat History Hub
+                </p>
+
+                <form>
+
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">Password</label>
+
+                        <div class="password-box">
+    <input
+        type="password"
+        id="password"
+        placeholder="Enter your password"
+        required
+    >
+
+    <button type="button" class="show-password" onclick="togglePassword()">
+        👁
+    </button>
+</div>
+                        >
+                    </div>
+
+                    <button type="submit" class="login-submit">
+                        Login →
+                    </button>
+
+                </form>
+
+                <div class="back-home">
+                    <a href="index.html">← Back to Home</a>
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
+    <script>
+function togglePassword() {
+    const password = document.getElementById("password");
+    const eye = document.querySelector(".show-password");
+
+    if (password.type === "password") {
+        password.type = "text";
+        eye.textContent = "🙈";
+    } else {
+        password.type = "password";
+        eye.textContent = "👁";
+    }
+}
+</script>
+
+</body>
+</html>

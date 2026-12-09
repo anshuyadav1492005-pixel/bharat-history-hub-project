@@ -1,0 +1,2508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Delhi Sultanate | Bharat History Hub</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f5f1e8;
+            color: #263238;
+            line-height: 1.7;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        .navbar {
+            background: #172b3a;
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.25);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #d9a441;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            color: #e5b85b;
+        }
+
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 470px;
+
+            background:
+                linear-gradient(
+                    rgba(10,20,30,0.48),
+                    rgba(10,20,30,0.78)
+                ),
+                url("images/delhi-sultanate-hero.jpg")
+                center/cover;
+
+            display: flex;
+            align-items: center;
+
+            padding: 60px 7%;
+
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero-small {
+            color: #e7bd63;
+            letter-spacing: 4px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 75px);
+            line-height: 1.05;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 780px;
+        }
+
+        .hero-date {
+            margin-top: 15px;
+            color: #f2d28b;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+
+        /* ================= CONTAINER ================= */
+
+        .container {
+            width: 92%;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        section {
+            margin: 55px 0;
+        }
+
+        .section-title {
+            color: #203b4d;
+            font-size: 30px;
+            margin-bottom: 23px;
+
+            border-left: 5px solid #bd7a24;
+            padding-left: 14px;
+        }
+
+
+        /* ================= CARDS ================= */
+
+        .card {
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            border: 1px solid #e1d8c9;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .card p {
+            margin-bottom: 14px;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr;
+            gap: 25px;
+        }
+
+        .highlight {
+            background: #fff2d9;
+            border: 1px solid #dfb36c;
+        }
+
+        .highlight h3 {
+            color: #8a4e18;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+
+        /* ================= DYNASTY OVERVIEW ================= */
+
+        .dynasty-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+        }
+
+        .dynasty-box {
+            background: white;
+            padding: 22px 15px;
+            text-align: center;
+            border-radius: 13px;
+            border-top: 5px solid #b96f1d;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .dynasty-box h3 {
+            color: #203b4d;
+            margin-bottom: 7px;
+        }
+
+        .dynasty-box p {
+            font-size: 14px;
+        }
+
+
+        /* ================= DYNASTY SECTIONS ================= */
+
+        .dynasty-section {
+            background: white;
+            border-radius: 17px;
+            overflow: hidden;
+            box-shadow: 0 6px 22px rgba(0,0,0,0.09);
+            margin-bottom: 35px;
+            border: 1px solid #e0d7c9;
+        }
+
+        .dynasty-header {
+            background: #203b4d;
+            color: white;
+            padding: 22px 28px;
+        }
+
+        .dynasty-header h2 {
+            font-size: 28px;
+            margin-bottom: 4px;
+        }
+
+        .dynasty-header span {
+            color: #e5b85b;
+            font-weight: bold;
+        }
+
+        .dynasty-body {
+            padding: 28px;
+        }
+
+        .dynasty-body-grid {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 30px;
+        }
+
+
+        /* ================= RULERS ================= */
+
+        .ruler-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+            margin-top: 22px;
+        }
+
+        .ruler-card {
+            background: #faf8f3;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #ddd3c4;
+        }
+
+        .ruler-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .ruler-info {
+            padding: 15px;
+        }
+
+        .ruler-info h3 {
+            color: #203b4d;
+            margin-bottom: 6px;
+        }
+
+        .ruler-info p {
+            font-size: 14px;
+        }
+
+
+        /* ================= IMAGE CARDS ================= */
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .image-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .image-content {
+            padding: 18px;
+        }
+
+        .image-content h3 {
+            color: #203b4d;
+            margin-bottom: 6px;
+        }
+
+
+        /* ================= TWO COLUMN ================= */
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+
+        /* ================= FACT BOXES ================= */
+
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 17px;
+        }
+
+        .fact {
+            background: white;
+            padding: 20px;
+            border-left: 5px solid #bd7a24;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+        }
+
+
+        /* ================= TIMELINE ================= */
+
+        .timeline {
+            background: #172b3a;
+            color: white;
+            padding: 32px;
+            border-radius: 17px;
+        }
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 105px 25px 1fr;
+            gap: 15px;
+            margin-bottom: 27px;
+        }
+
+        .timeline-year {
+            color: #e5b85b;
+            font-weight: bold;
+        }
+
+        .dot {
+            width: 14px;
+            height: 14px;
+            background: #e5b85b;
+            border-radius: 50%;
+            margin-top: 8px;
+        }
+
+
+        /* ================= MAP ================= */
+
+        .map-box {
+            background: white;
+            padding: 16px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .map-box img {
+            width: 100%;
+            max-height: 600px;
+            object-fit: contain;
+            background: #eee9df;
+            border-radius: 10px;
+            display: block;
+        }
+
+
+        /* ================= ARCHITECTURE ================= */
+
+        .architecture-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .architecture-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+        }
+
+        .architecture-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .architecture-content {
+            padding: 18px;
+        }
+
+        .architecture-content h3 {
+            color: #203b4d;
+            margin-bottom: 7px;
+        }
+
+
+        /* ================= ADMINISTRATION ================= */
+
+        .admin-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 17px;
+        }
+
+        .admin-card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            border-top: 4px solid #bd7a24;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+        }
+
+        .admin-card h3 {
+            color: #203b4d;
+            margin-bottom: 8px;
+        }
+
+
+        /* ================= QUIZ ================= */
+
+        .quiz {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .question {
+            margin-bottom: 27px;
+        }
+
+        .question h3 {
+            color: #203b4d;
+            margin-bottom: 10px;
+        }
+
+        .question label {
+            display: block;
+            padding: 8px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .question label:hover {
+            background: #f3eee5;
+        }
+
+        .submit-btn {
+            background: #814b1b;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        #quizResult {
+            margin-top: 18px;
+            font-size: 19px;
+            font-weight: bold;
+        }
+
+
+        /* ================= BACK BUTTON ================= */
+
+        .back-btn {
+            display: inline-block;
+            background: #814b1b;
+            color: white;
+            text-decoration: none;
+            padding: 12px 22px;
+            border-radius: 7px;
+            font-weight: bold;
+            margin: 5px 0 45px;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #172b3a;
+            color: white;
+            text-align: center;
+            padding: 28px;
+        }
+
+        footer span {
+            color: #e5b85b;
+        }
+
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 1050px) {
+
+            .dynasty-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .ruler-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .admin-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+
+        @media (max-width: 800px) {
+
+            .intro-grid,
+            .two-column,
+            .dynasty-body-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .image-grid,
+            .architecture-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .facts-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 13px;
+            }
+
+            .hero {
+                min-height: 410px;
+                padding: 45px 6%;
+            }
+
+            .hero h1 {
+                font-size: 45px;
+            }
+
+            .dynasty-grid,
+            .ruler-grid,
+            .image-grid,
+            .architecture-grid,
+            .facts-grid,
+            .admin-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-item {
+                grid-template-columns: 75px 18px 1fr;
+                gap: 9px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        🏛️ Bharat History <span>Hub</span>
+    </div>
+
+    <div class="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="home.html">Explore</a>
+
+        <a href="ancient.html">Ancient</a>
+
+        <a href="medieval.html">Medieval</a>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ================= HERO ================= -->
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-small">
+            MEDIEVAL INDIA
+        </div>
+
+        <h1>
+            Delhi Sultanate
+        </h1>
+
+        <p>
+            Explore the five major dynasties that ruled from
+            Delhi, their important rulers, administration,
+            military campaigns, architecture and cultural
+            developments.
+        </p>
+
+        <div class="hero-date">
+            1206 CE – 1526 CE
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<main class="container">
+
+
+
+<!-- ================= INTRODUCTION ================= -->
+
+<section>
+
+    <h2 class="section-title">
+        🏰 Introduction
+    </h2>
+
+    <div class="intro-grid">
+
+        <div class="card">
+
+            <p>
+                The <strong>Delhi Sultanate</strong> was a series
+                of Muslim dynasties that ruled large parts of
+                northern India from Delhi between the 13th and
+                early 16th centuries.
+            </p>
+
+            <p>
+                The Sultanate was established in
+                <strong>1206 CE</strong> after the death of
+                Muhammad of Ghor and the rise of his former
+                military commanders in northern India.
+            </p>
+
+            <p>
+                Five major dynasties are traditionally associated
+                with the Delhi Sultanate:
+                <strong>Mamluk, Khilji, Tughlaq, Sayyid and Lodi.</strong>
+            </p>
+
+            <p>
+                The period witnessed major developments in
+                administration, military organization,
+                architecture, trade, agriculture, literature
+                and urban centres.
+            </p>
+
+        </div>
+
+
+        <div class="card highlight">
+
+            <h3>⭐ Quick Overview</h3>
+
+            <ul>
+
+                <li>Period: 1206–1526 CE</li>
+
+                <li>Main political centre: Delhi</li>
+
+                <li>Five major dynasties</li>
+
+                <li>Persian became an important court language</li>
+
+                <li>Expansion of Indo-Islamic architecture</li>
+
+                <li>Growth of important cities and markets</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FIVE DYNASTIES ================= -->
+
+<section>
+
+    <h2 class="section-title">
+        👑 Five Major Dynasties
+    </h2>
+
+    <div class="dynasty-grid">
+
+
+        <div class="dynasty-box">
+
+            <h3>1. Mamluk</h3>
+
+            <p>
+                1206–1290 CE
+            </p>
+
+            <p>
+                Also known as the Slave Dynasty.
+            </p>
+
+        </div>
+
+
+        <div class="dynasty-box">
+
+            <h3>2. Khilji</h3>
+
+            <p>
+                1290–1320 CE
+            </p>
+
+            <p>
+                Known for expansion and military campaigns.
+            </p>
+
+        </div>
+
+
+        <div class="dynasty-box">
+
+            <h3>3. Tughlaq</h3>
+
+            <p>
+                1320–1414 CE
+            </p>
+
+            <p>
+                Known for ambitious administrative experiments.
+            </p>
+
+        </div>
+
+
+        <div class="dynasty-box">
+
+            <h3>4. Sayyid</h3>
+
+            <p>
+                1414–1451 CE
+            </p>
+
+            <p>
+                A comparatively weaker Sultanate phase.
+            </p>
+
+        </div>
+
+
+        <div class="dynasty-box">
+
+            <h3>5. Lodi</h3>
+
+            <p>
+                1451–1526 CE
+            </p>
+
+            <p>
+                The final dynasty of the Delhi Sultanate.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- ================= MAMLUK DYNASTY ======================== -->
+<!-- ========================================================= -->
+
+<section>
+
+    <div class="dynasty-section">
+
+        <div class="dynasty-header">
+
+            <h2>
+                🏰 1. Mamluk / Slave Dynasty
+            </h2>
+
+            <span>
+                1206–1290 CE
+            </span>
+
+        </div>
+
+
+        <div class="dynasty-body">
+
+            <div class="dynasty-body-grid">
+
+                <div>
+
+                    <h3>About the Dynasty</h3>
+
+                    <p>
+                        The Mamluk dynasty was the first dynasty
+                        of the Delhi Sultanate. Many of its rulers
+                        had originally been military slaves who
+                        rose to positions of great political power.
+                    </p>
+
+                    <p>
+                        The dynasty strengthened the Sultanate's
+                        political base in northern India and
+                        developed Delhi as an important centre of
+                        administration.
+                    </p>
+
+                </div>
+
+
+                <div class="card highlight">
+
+                    <h3>Important Features</h3>
+
+                    <ul>
+
+                        <li>Foundation of Delhi Sultanate</li>
+
+                        <li>Consolidation of northern India</li>
+
+                        <li>Growth of Delhi</li>
+
+                        <li>Early Indo-Islamic architecture</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <h3 style="margin-top:30px;">
+                Important Rulers
+            </h3>
+
+
+            <div class="ruler-grid">
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/qutbuddin-aibak.jpg"
+                        alt="Qutbuddin Aibak"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Qutbuddin Aibak</h3>
+
+                        <p>
+                            Founder of the Delhi Sultanate
+                            and the first ruler of the Mamluk
+                            dynasty.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/iltutmish.jpg"
+                        alt="Iltutmish"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Iltutmish</h3>
+
+                        <p>
+                            Consolidated the Sultanate and
+                            strengthened Delhi as its political
+                            centre.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/razia-sultan.jpg"
+                        alt="Razia Sultan"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Razia Sultan</h3>
+
+                        <p>
+                            Daughter of Iltutmish and the first
+                            and only woman to rule the Delhi
+                            Sultanate in her own right.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/balban.jpg"
+                        alt="Balban"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Ghiyasuddin Balban</h3>
+
+                        <p>
+                            Strengthened royal authority and
+                            focused on maintaining order within
+                            the Sultanate.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- ================= KHILJI DYNASTY ======================== -->
+<!-- ========================================================= -->
+
+<section>
+
+    <div class="dynasty-section">
+
+        <div class="dynasty-header">
+
+            <h2>
+                ⚔️ 2. Khilji Dynasty
+            </h2>
+
+            <span>
+                1290–1320 CE
+            </span>
+
+        </div>
+
+
+        <div class="dynasty-body">
+
+            <div class="two-column">
+
+                <div>
+
+                    <h3>Rise of the Khiljis</h3>
+
+                    <p>
+                        The Khiljis came to power in 1290.
+                        The dynasty became particularly powerful
+                        under Alauddin Khilji.
+                    </p>
+
+                    <p>
+                        Alauddin Khilji expanded the Sultanate
+                        into large parts of the Indian
+                        subcontinent through a series of
+                        military campaigns.
+                    </p>
+
+                </div>
+
+
+                <div class="card highlight">
+
+                    <h3>Major Achievements</h3>
+
+                    <ul>
+
+                        <li>Expansion of the Sultanate</li>
+
+                        <li>Defence against Mongol invasions</li>
+
+                        <li>Market and price regulations</li>
+
+                        <li>Military reforms</li>
+
+                        <li>Expansion towards the Deccan</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <h3 style="margin-top:30px;">
+                Important Rulers
+            </h3>
+
+
+            <div class="ruler-grid">
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/jalaluddin-khilji.jpg"
+                        alt="Jalaluddin Khilji"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Jalaluddin Khilji</h3>
+
+                        <p>
+                            Founder of the Khilji dynasty and
+                            its first Sultan.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/alauddin-khilji.jpg"
+                        alt="Alauddin Khilji"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Alauddin Khilji</h3>
+
+                        <p>
+                            One of the most powerful rulers of
+                            the Delhi Sultanate.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/malik-kafur.jpg"
+                        alt="Malik Kafur"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Malik Kafur</h3>
+
+                        <p>
+                            A prominent general associated with
+                            Alauddin Khilji's southern campaigns.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- ================= TUGHLAQ DYNASTY ======================= -->
+<!-- ========================================================= -->
+
+<section>
+
+    <div class="dynasty-section">
+
+        <div class="dynasty-header">
+
+            <h2>
+                🏛️ 3. Tughlaq Dynasty
+            </h2>
+
+            <span>
+                1320–1414 CE
+            </span>
+
+        </div>
+
+
+        <div class="dynasty-body">
+
+            <div class="two-column">
+
+                <div>
+
+                    <h3>About the Tughlaqs</h3>
+
+                    <p>
+                        The Tughlaq dynasty ruled the Delhi
+                        Sultanate during a period of ambitious
+                        expansion and major administrative
+                        experiments.
+                    </p>
+
+                    <p>
+                        Muhammad bin Tughlaq is particularly
+                        remembered for several bold but
+                        controversial policies.
+                    </p>
+
+                </div>
+
+
+                <div class="card highlight">
+
+                    <h3>Important Events</h3>
+
+                    <ul>
+
+                        <li>Transfer of capital to Daulatabad</li>
+
+                        <li>Token currency experiment</li>
+
+                        <li>Expansion of the Sultanate</li>
+
+                        <li>Construction of Tughlaqabad</li>
+
+                        <li>Later administrative decline</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <h3 style="margin-top:30px;">
+                Important Rulers
+            </h3>
+
+
+            <div class="ruler-grid">
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/ghiyasuddin-tughlaq.jpg"
+                        alt="Ghiyasuddin Tughlaq"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Ghiyasuddin Tughlaq</h3>
+
+                        <p>
+                            Founder of the Tughlaq dynasty.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/muhammad-bin-tughlaq.jpg"
+                        alt="Muhammad bin Tughlaq"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Muhammad bin Tughlaq</h3>
+
+                        <p>
+                            Known for ambitious administrative
+                            and economic experiments.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/firoz-shah-tughlaq.jpg"
+                        alt="Firoz Shah Tughlaq"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Firoz Shah Tughlaq</h3>
+
+                        <p>
+                            Focused on public works, irrigation,
+                            buildings and administrative measures.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- ================= SAYYID DYNASTY ======================== -->
+<!-- ========================================================= -->
+
+<section>
+
+    <div class="dynasty-section">
+
+        <div class="dynasty-header">
+
+            <h2>
+                🕌 4. Sayyid Dynasty
+            </h2>
+
+            <span>
+                1414–1451 CE
+            </span>
+
+        </div>
+
+
+        <div class="dynasty-body">
+
+            <div class="two-column">
+
+                <div>
+
+                    <h3>About the Sayyids</h3>
+
+                    <p>
+                        The Sayyid dynasty ruled Delhi after
+                        the weakening of the Tughlaq dynasty.
+                    </p>
+
+                    <p>
+                        The authority of the Delhi Sultanate
+                        during this period was considerably
+                        weaker than it had been during earlier
+                        phases.
+                    </p>
+
+                </div>
+
+
+                <div class="card highlight">
+
+                    <h3>Important Rulers</h3>
+
+                    <ul>
+
+                        <li>Khizr Khan</li>
+
+                        <li>Mubarak Shah</li>
+
+                        <li>Muhammad Shah</li>
+
+                        <li>Alam Shah</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="ruler-grid">
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/khizr-khan.jpg"
+                        alt="Khizr Khan"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Khizr Khan</h3>
+
+                        <p>
+                            Founder of the Sayyid dynasty.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/mubarak-shah-sayyid.jpg"
+                        alt="Mubarak Shah"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Mubarak Shah</h3>
+
+                        <p>
+                            One of the stronger rulers of the
+                            Sayyid dynasty.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- ================= LODI DYNASTY ========================== -->
+<!-- ========================================================= -->
+
+<section>
+
+    <div class="dynasty-section">
+
+        <div class="dynasty-header">
+
+            <h2>
+                🛡️ 5. Lodi Dynasty
+            </h2>
+
+            <span>
+                1451–1526 CE
+            </span>
+
+        </div>
+
+
+        <div class="dynasty-body">
+
+            <div class="two-column">
+
+                <div>
+
+                    <h3>About the Lodis</h3>
+
+                    <p>
+                        The Lodis were of Afghan origin and formed
+                        the final ruling dynasty of the Delhi
+                        Sultanate.
+                    </p>
+
+                    <p>
+                        Their rule ended in 1526 when Babur
+                        defeated Ibrahim Lodi at the First Battle
+                        of Panipat.
+                    </p>
+
+                </div>
+
+
+                <div class="card highlight">
+
+                    <h3>Important Contributions</h3>
+
+                    <ul>
+
+                        <li>Expansion of Afghan political influence</li>
+
+                        <li>Development of Agra</li>
+
+                        <li>Important garden-tomb architecture</li>
+
+                        <li>Final phase of Delhi Sultanate</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <h3 style="margin-top:30px;">
+                Important Lodi Rulers
+            </h3>
+
+
+            <div class="ruler-grid">
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/bahlul-lodi.jpg"
+                        alt="Bahlul Lodi"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Bahlul Lodi</h3>
+
+                        <p>
+                            Founder of the Lodi dynasty.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/sikandar-lodi.jpg"
+                        alt="Sikandar Lodi"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Sikandar Lodi</h3>
+
+                        <p>
+                            Strengthened the kingdom and developed
+                            Agra as an important centre.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ruler-card">
+
+                    <img
+                        src="images/ibrahim-lodi.jpg"
+                        alt="Ibrahim Lodi"
+                    >
+
+                    <div class="ruler-info">
+
+                        <h3>Ibrahim Lodi</h3>
+
+                        <p>
+                            The last Sultan of the Delhi Sultanate.
+                            He was defeated by Babur in 1526.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= ADMINISTRATION ================= -->
+
+<section>
+
+    <h2 class="section-title">
+        ⚖️ Administration
+    </h2>
+
+    <div class="admin-grid">
+
+
+        <div class="admin-card">
+
+            <h3>👑 Sultan</h3>
+
+            <p>
+                The Sultan was the central political authority
+                and supervised administration and military affairs.
+            </p>
+
+        </div>
+
+
+        <div class="admin-card">
+
+            <h3>🏹 Military</h3>
+
+            <p>
+                Cavalry and military commanders were important
+                to the expansion and defence of the Sultanate.
+            </p>
+
+        </div>
+
+
+        <div class="admin-card">
+
+            <h3>🌾 Revenue</h3>
+
+            <p>
+                Agricultural revenue was a major source of
+                income for the state.
+            </p>
+
+        </div>
+
+
+        <div class="admin-card">
+
+            <h3>📜 Iqta</h3>
+
+            <p>
+                Iqta assignments were used to organize revenue
+                collection and support officials and military
+                personnel.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= ECONOMY ================= -->
+
+<section>
+
+    <h2 class="section-title">
+        💰 Economy & Trade
+    </h2>
+
+    <div class="two-column">
+
+        <div class="card">
+
+            <h3>🌾 Agriculture</h3>
+
+            <p>
+                Agriculture formed the economic foundation of
+                the Sultanate. Land revenue was an important
+                source of state income.
+            </p>
+
+            <h3>🏪 Markets</h3>
+
+            <p>
+                Large cities such as Delhi developed active
+                markets and commercial networks.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>🐎 Trade</h3>
+
+            <p>
+                Horses, textiles, spices and other goods were
+                traded across different regions.
+            </p>
+
+            <h3>🌍 Connections</h3>
+
+            <p>
+                Delhi and other cities were connected with
+                Central Asia and wider Indian Ocean trade networks.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= ARCHITECTURE ================= -->
+
+<section>
+
+    <h2 class="section-title">
+        🕌 Architecture & Monuments
+    </h2>
+
+    <div class="architecture-grid">
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/qutub-minar.jpg"
+                alt="Qutub Minar"
+            >
+
+            <div class="architecture-content">
+
+                <h3>Qutub Minar</h3>
+
+                <p>
+                    A famous monument complex associated with
+                    the early Delhi Sultanate.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/alai-darwaza.jpg"
+                alt="Alai Darwaza"
+            >
+
+            <div class="architecture-content">
+
+                <h3>Alai Darwaza</h3>
+
+                <p>
+                    An important monument built during the
+                    reign of Alauddin Khilji.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/tughlaqabad-fort.jpg"
+                alt="Tughlaqabad Fort"
+            >
+
+            <div class="architecture-content">
+
+                <h3>Tughlaqabad Fort</h3>
+
+                <p>
+                    A massive fortified complex associated with
+                    Ghiyasuddin Tughlaq.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/lodi-tomb.jpg"
+                alt="Lodi Tomb"
+            >
+
+            <div class="architecture-content">
+
+                <h3>Lodi Tombs</h3>
+
+                <p>
+                    Tomb architecture from the Lodi period
+                    influenced later Indo-Islamic architectural
+                    development.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/siri-fort.jpg"
+                alt="Siri Fort"
+            >
+
+            <div class="architecture-content">
+
+                <h3>Siri</h3>
+
+                <p>
+                    A fortified city developed during the
+                    Khilji period.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/firoz-shah-kotla.jpg"
+                alt="Firoz Shah Kotla"
+            >
+
+            <div class="architecture-content">
+
+                <h3>Firoz Shah Kotla</h3>
+
+                <p>
+                    A major complex constructed during the
+                    reign of Firoz Shah Tughlaq.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CULTURE ================= -->
+
+<section>
+
+    <h2 class="section-title">
+        🎨 Culture & Society
+    </h2>
+
+    <div class="intro-grid">
+
+        <div class="card">
+
+            <h3>📖 Literature</h3>
+
+            <p>
+                Persian became an important language of
+                administration and court culture.
+            </p>
+
+            <h3>🎵 Music</h3>
+
+            <p>
+                Musical traditions developed through interaction
+                between different cultural communities.
+            </p>
+
+            <h3>🗣️ Languages</h3>
+
+            <p>
+                Regional languages continued to develop alongside
+                Persian and other languages.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>🕌 Religion</h3>
+
+            <p>
+                Islam became an important part of the political
+                and cultural landscape while Hindu, Jain and
+                other religious traditions continued across India.
+            </p>
+
+            <h3>🤝 Bhakti & Sufi Traditions</h3>
+
+            <p>
+                Bhakti and Sufi traditions played an important
+                role in the religious and social life of medieval
+                India.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= MAP ================= -->
+
+<section>
+
+    <h2 class="section-title">
+        🗺️ Delhi Sultanate Map
+    </h2>
+
+    <div class="map-box">
+
+        <img
+            src="images/delhi-sultanate-map.jpg"
+            alt="Delhi Sultanate Map"
+        >
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= TIMELINE ================= -->
+
+<section>
+
+    <h2 class="section-title">
+        ⏳ Delhi Sultanate Timeline
+    </h2>
+
+
+    <div class="timeline">
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1206
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Qutbuddin Aibak establishes independent rule
+                in northern India, marking the beginning of the
+                Delhi Sultanate.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1211
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Iltutmish becomes Sultan and consolidates the
+                Sultanate.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1236
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Razia Sultan becomes ruler of Delhi.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1290
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                The Khilji dynasty comes to power.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1296
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Alauddin Khilji becomes Sultan and later
+                greatly expands the Sultanate.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1320
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Ghiyasuddin Tughlaq establishes the Tughlaq dynasty.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1325
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Muhammad bin Tughlaq becomes Sultan.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1351
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Firoz Shah Tughlaq becomes Sultan.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1414
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Khizr Khan establishes the Sayyid dynasty.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1451
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Bahlul Lodi establishes the Lodi dynasty.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                1526
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Babur defeats Ibrahim Lodi at the First Battle
+                of Panipat. The Delhi Sultanate comes to an end
+                and Mughal rule begins.
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= QUICK FACTS ================= -->
+
+<section>
+
+    <h2 class="section-title">
+        💡 Quick Facts
+    </h2>
+
+
+    <div class="facts-grid">
+
+
+        <div class="fact">
+
+            <strong>1.</strong>
+
+            The Delhi Sultanate lasted from 1206 to 1526 CE.
+        </div>
+
+
+        <div class="fact">
+
+            <strong>2.</strong>
+
+            Five major dynasties ruled Delhi during this period.
+        </div>
+
+
+        <div class="fact">
+
+            <strong>3.</strong>
+
+            Iltutmish played an important role in consolidating
+            the Sultanate.
+        </div>
+
+
+        <div class="fact">
+
+            <strong>4.</strong>
+
+            Alauddin Khilji expanded the Sultanate significantly.
+        </div>
+
+
+        <div class="fact">
+
+            <strong>5.</strong>
+
+            Muhammad bin Tughlaq is remembered for several
+            ambitious administrative experiments.
+        </div>
+
+
+        <div class="fact">
+
+            <strong>6.</strong>
+
+            The Lodi dynasty was the final dynasty of the
+            Delhi Sultanate.
+        </div>
+
+
+        <div class="fact">
+
+            <strong>7.</strong>
+
+            Qutub Minar is one of the most famous monuments
+            associated with the Sultanate period.
+        </div>
+
+
+        <div class="fact">
+
+            <strong>8.</strong>
+
+            Persian was an important language of administration
+            and court culture.
+        </div>
+
+
+        <div class="fact">
+
+            <strong>9.</strong>
+
+            The First Battle of Panipat in 1526 ended the
+            Delhi Sultanate.
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= QUIZ ================= -->
+
+<section>
+
+    <h2 class="section-title">
+        📝 Test Your Knowledge
+    </h2>
+
+
+    <div class="quiz">
+
+
+        <!-- Q1 -->
+
+        <div class="question">
+
+            <h3>
+                1. Who is generally regarded as the founder
+                of the Delhi Sultanate?
+            </h3>
+
+            <label>
+                <input type="radio" name="q1" value="a">
+                Qutbuddin Aibak
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="b">
+                Alauddin Khilji
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="c">
+                Ibrahim Lodi
+            </label>
+
+        </div>
+
+
+        <!-- Q2 -->
+
+        <div class="question">
+
+            <h3>
+                2. Which dynasty ruled Delhi from 1290 to 1320?
+            </h3>
+
+            <label>
+                <input type="radio" name="q2" value="a">
+                Khilji
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="b">
+                Tughlaq
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="c">
+                Lodi
+            </label>
+
+        </div>
+
+
+        <!-- Q3 -->
+
+        <div class="question">
+
+            <h3>
+                3. Who introduced the famous token currency
+                experiment?
+            </h3>
+
+            <label>
+                <input type="radio" name="q3" value="a">
+                Iltutmish
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="b">
+                Muhammad bin Tughlaq
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="c">
+                Balban
+            </label>
+
+        </div>
+
+
+        <!-- Q4 -->
+
+        <div class="question">
+
+            <h3>
+                4. Who was the last Sultan of the Delhi Sultanate?
+            </h3>
+
+            <label>
+                <input type="radio" name="q4" value="a">
+                Sikandar Lodi
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="b">
+                Ibrahim Lodi
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="c">
+                Bahlul Lodi
+            </label>
+
+        </div>
+
+
+        <!-- Q5 -->
+
+        <div class="question">
+
+            <h3>
+                5. In which battle did Babur defeat Ibrahim Lodi?
+            </h3>
+
+            <label>
+                <input type="radio" name="q5" value="a">
+                First Battle of Panipat
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="b">
+                Battle of Plassey
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="c">
+                Battle of Haldighati
+            </label>
+
+        </div>
+
+
+        <!-- Q6 -->
+
+        <div class="question">
+
+            <h3>
+                6. Which dynasty was the final dynasty of
+                the Delhi Sultanate?
+            </h3>
+
+            <label>
+                <input type="radio" name="q6" value="a">
+                Sayyid
+            </label>
+
+            <label>
+                <input type="radio" name="q6" value="b">
+                Lodi
+            </label>
+
+            <label>
+                <input type="radio" name="q6" value="c">
+                Tughlaq
+            </label>
+
+        </div>
+
+
+        <!-- Q7 -->
+
+        <div class="question">
+
+            <h3>
+                7. Which monument is associated with the
+                Delhi Sultanate?
+            </h3>
+
+            <label>
+                <input type="radio" name="q7" value="a">
+                Qutub Minar
+            </label>
+
+            <label>
+                <input type="radio" name="q7" value="b">
+                Gateway of India
+            </label>
+
+            <label>
+                <input type="radio" name="q7" value="c">
+                Victoria Memorial
+            </label>
+
+        </div>
+
+
+        <button
+            class="submit-btn"
+            onclick="checkQuiz()"
+        >
+            Submit Quiz
+        </button>
+
+
+        <div id="quizResult"></div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= BACK ================= -->
+
+<a
+    href="medieval.html"
+    class="back-btn"
+>
+    ← Back to Medieval India
+</a>
+
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    © 2026 <span>Bharat History Hub</span> |
+    Indian History Learning Project
+
+</footer>
+
+
+
+<!-- ================= QUIZ SCRIPT ================= -->
+
+<script>
+
+function checkQuiz() {
+
+    const answers = {
+
+        q1: "a",
+        q2: "a",
+        q3: "b",
+        q4: "b",
+        q5: "a",
+        q6: "b",
+        q7: "a"
+
+    };
+
+    let score = 0;
+    let attempted = 0;
+
+    for (let question in answers) {
+
+        const selected =
+            document.querySelector(
+                'input[name="' + question + '"]:checked'
+            );
+
+        if (selected) {
+
+            attempted++;
+
+            if (selected.value === answers[question]) {
+
+                score++;
+
+            }
+
+        }
+
+    }
+
+
+    const result =
+        document.getElementById("quizResult");
+
+
+    if (attempted < 7) {
+
+        result.innerHTML =
+            "⚠️ Please answer all 7 questions first.";
+
+        return;
+
+    }
+
+
+    if (score === 7) {
+
+        result.innerHTML =
+            "🏆 Excellent! Perfect Score: 7 / 7";
+
+    }
+
+    else if (score >= 5) {
+
+        result.innerHTML =
+            "🔥 Very Good! Your Score: " +
+            score + " / 7";
+
+    }
+
+    else if (score >= 3) {
+
+        result.innerHTML =
+            "👍 Good effort! Your Score: " +
+            score + " / 7";
+
+    }
+
+    else {
+
+        result.innerHTML =
+            "📚 Keep studying! Your Score: " +
+            score + " / 7";
+
+    }
+
+}
+
+</script>
+
+
+</body>
+</html>

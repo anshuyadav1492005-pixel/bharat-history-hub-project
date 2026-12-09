@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vijayanagara Empire | Bharat History Hub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f7f4ee;
+            color: #2c2925;
+            line-height: 1.7;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        header {
+            background: #111;
+            color: white;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.25);
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            letter-spacing: 0.3px;
+        }
+
+        .logo span {
+            color: #d89b4a;
+        }
+
+        nav {
+            display: flex;
+            gap: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #d89b4a;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 70px 20px;
+            background:
+                linear-gradient(rgba(0,0,0,0.52), rgba(0,0,0,0.58)),
+                url("images/vijayanagara-hero.jpg") center/cover no-repeat;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .eyebrow {
+            color: #e5b66b;
+            font-size: 17px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 58px;
+            margin-bottom: 12px;
+            text-shadow: 2px 3px 8px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin: 8px 0;
+        }
+
+        .period {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 10px 22px;
+            border: 1px solid rgba(255,255,255,0.7);
+            border-radius: 30px;
+            background: rgba(0,0,0,0.35);
+        }
+
+        /* ================= MAIN ================= */
+
+        main {
+            width: 90%;
+            max-width: 1200px;
+            margin: 55px auto;
+        }
+
+        section {
+            margin-bottom: 65px;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #283d58;
+            border-left: 5px solid #d89b4a;
+            padding-left: 15px;
+            margin-bottom: 25px;
+        }
+
+        .section-title span {
+            color: #b87932;
+        }
+
+        .intro-box {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            font-size: 18px;
+        }
+
+        .intro-box p {
+            margin-bottom: 15px;
+        }
+
+        /* ================= INFO CARDS ================= */
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            border-top: 4px solid #d89b4a;
+        }
+
+        .info-card h3 {
+            color: #283d58;
+            margin-bottom: 8px;
+        }
+
+        .info-card p {
+            color: #555;
+        }
+
+        /* ================= RULERS ================= */
+
+        .ruler-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .ruler-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .ruler-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 28px rgba(0,0,0,0.15);
+        }
+
+        /* IMPORTANT:
+           contain is used so faces/heads are NOT cropped.
+        */
+
+        .ruler-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .ruler-content {
+            padding: 22px;
+        }
+
+        .ruler-content h3 {
+            font-size: 23px;
+            color: #283d58;
+            margin-bottom: 8px;
+        }
+
+        .ruler-date {
+            color: #b87932;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        /* ================= CONTENT CARDS ================= */
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .content-card {
+            background: white;
+            padding: 28px;
+            border-radius: 16px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .content-card h3 {
+            color: #283d58;
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .content-card ul {
+            padding-left: 22px;
+        }
+
+        .content-card li {
+            margin-bottom: 8px;
+        }
+
+        /* ================= FEATURE IMAGE CARDS ================= */
+
+        .site-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .site-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.09);
+        }
+
+        .site-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .site-content {
+            padding: 22px;
+        }
+
+        .site-content h3 {
+            color: #283d58;
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        /* ================= KRISHNADEVARAYA ================= */
+
+        .highlight {
+            background: linear-gradient(135deg, #fffaf0, #f4ead8);
+            border-left: 6px solid #d89b4a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+        }
+
+        .highlight h3 {
+            color: #8b5424;
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        /* ================= MAP ================= */
+
+        .map-box {
+            background: white;
+            padding: 20px;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .map-box img {
+            width: 100%;
+            max-height: 500px;
+            object-fit: contain;
+            background: #eee9df;
+            border-radius: 12px;
+            display: block;
+        }
+
+        .map-caption {
+            padding: 15px;
+            color: #666;
+            font-style: italic;
+        }
+
+        /* ================= TIMELINE ================= */
+
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .timeline::before {
+            content: "";
+            position: absolute;
+            left: 22px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #d89b4a;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 65px;
+            margin-bottom: 30px;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 13px;
+            top: 4px;
+            width: 21px;
+            height: 21px;
+            border-radius: 50%;
+            background: #283d58;
+            border: 4px solid #f7f4ee;
+            box-shadow: 0 0 0 2px #d89b4a;
+        }
+
+        .timeline-item h3 {
+            color: #283d58;
+            margin-bottom: 5px;
+        }
+
+        /* ================= FACTS ================= */
+
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .fact {
+            background: white;
+            padding: 20px;
+            border-radius: 13px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+        }
+
+        .fact strong {
+            color: #b87932;
+        }
+
+        /* ================= QUIZ ================= */
+
+        .quiz-box {
+            background: #1d2d3d;
+            color: white;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .quiz-box h2 {
+            color: #e5b66b;
+            margin-bottom: 25px;
+        }
+
+        .question {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .question p {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .question label {
+            display: block;
+            margin: 7px 0;
+            cursor: pointer;
+        }
+
+        .quiz-button {
+            background: #d89b4a;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .quiz-button:hover {
+            background: #e6b86d;
+        }
+
+        #quiz-result {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* ================= BACK BUTTON ================= */
+
+        .back-area {
+            text-align: center;
+            margin: 60px 0 20px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #283d58;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #d89b4a;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #111;
+            color: #ddd;
+            text-align: center;
+            padding: 30px 15px;
+            margin-top: 60px;
+        }
+
+        footer strong {
+            color: #d89b4a;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 950px) {
+            .info-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .ruler-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .site-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 45px;
+            }
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                min-height: 430px;
+            }
+
+            .hero h1 {
+                font-size: 37px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+
+            .info-grid,
+            .ruler-grid,
+            .content-grid,
+            .site-grid,
+            .facts {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                width: 94%;
+            }
+
+            .section-title {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+    <div class="logo">🏛️ Bharat History <span>Hub</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="home.html">Explore</a>
+        <a href="ancient.html">Ancient</a>
+        <a href="medieval.html">Medieval</a>
+    </nav>
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">MEDIEVAL INDIA</div>
+
+        <h1>Vijayanagara Empire</h1>
+
+        <p>One of the great kingdoms of South India</p>
+
+        <div class="period">
+            c. 14th – 17th Century CE
+        </div>
+
+    </div>
+
+</section>
+
+
+<main>
+
+
+<!-- ================= INTRODUCTION ================= -->
+
+<section>
+
+    <h2 class="section-title">🏛️ Introduction</h2>
+
+    <div class="intro-box">
+
+        <p>
+            The Vijayanagara Empire was one of the most important political and
+            cultural powers of medieval South India. It was founded in the
+            14th century by Harihara I and Bukka Raya I, traditionally associated
+            with the Sangama dynasty.
+        </p>
+
+        <p>
+            The capital at Vijayanagara, located around present-day Hampi in
+            Karnataka, developed into a major centre of political power,
+            commerce, religion, architecture and culture.
+        </p>
+
+        <p>
+            The empire became particularly powerful under rulers such as
+            Deva Raya II and Krishnadevaraya. Its influence extended across
+            large parts of southern India, although the extent of control
+            changed over time.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= AT A GLANCE ================= -->
+
+<section>
+
+    <h2 class="section-title">📌 At a Glance</h2>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+            <h3>Founded</h3>
+            <p>c. 1336 CE</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Founders</h3>
+            <p>Harihara I & Bukka Raya I</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Capital</h3>
+            <p>Vijayanagara (Hampi)</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Major Region</h3>
+            <p>Southern India</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= IMPORTANT RULERS ================= -->
+
+<section>
+
+    <h2 class="section-title">👑 Important Rulers</h2>
+
+    <div class="ruler-grid">
+
+
+        <!-- HARIHARA -->
+
+        <div class="ruler-card">
+
+            <img src="images/harihara-i.jpg"
+                 alt="Harihara I">
+
+            <div class="ruler-content">
+
+                <div class="ruler-date">14th Century CE</div>
+
+                <h3>Harihara I</h3>
+
+                <p>
+                    One of the founders of the Vijayanagara Empire.
+                    He helped establish the early political foundations
+                    of the new kingdom.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUKKA -->
+
+        <div class="ruler-card">
+
+            <img src="images/bukka-raya-i.jpg"
+                 alt="Bukka Raya I">
+
+            <div class="ruler-content">
+
+                <div class="ruler-date">14th Century CE</div>
+
+                <h3>Bukka Raya I</h3>
+
+                <p>
+                    Successor of Harihara I who expanded the kingdom
+                    and strengthened its political position in South India.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- DEVA RAYA II -->
+
+        <div class="ruler-card">
+
+            <img src="images/deva-raya-ii.jpg"
+                 alt="Deva Raya II">
+
+            <div class="ruler-content">
+
+                <div class="ruler-date">c. 1424–1446 CE</div>
+
+                <h3>Deva Raya II</h3>
+
+                <p>
+                    One of the prominent rulers of the Sangama dynasty.
+                    His reign witnessed military activity, administrative
+                    development and cultural growth.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- KRISHNADEVARAYA -->
+
+        <div class="ruler-card">
+
+            <img src="images/krishnadevaraya.jpg"
+                 alt="Krishnadevaraya">
+
+            <div class="ruler-content">
+
+                <div class="ruler-date">c. 1509–1529 CE</div>
+
+                <h3>Krishnadevaraya</h3>
+
+                <p>
+                    The most famous ruler of the Tuluva dynasty.
+                    His reign is associated with military success,
+                    prosperity, literature and temple building.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ACHYUTA -->
+
+        <div class="ruler-card">
+
+            <img src="images/achyuta-deva-raya.jpg"
+                 alt="Achyuta Deva Raya">
+
+            <div class="ruler-content">
+
+                <div class="ruler-date">c. 1529–1542 CE</div>
+
+                <h3>Achyuta Deva Raya</h3>
+
+                <p>
+                    Successor of Krishnadevaraya who continued to rule
+                    during a period of changing political conditions
+                    in South India.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- LATER VIJAYANAGARA -->
+
+        <div class="ruler-card">
+
+            <img src="images/vijayanagara-later-rulers.jpg"
+                 alt="Later Vijayanagara Rulers">
+
+            <div class="ruler-content">
+
+                <div class="ruler-date">16th–17th Century CE</div>
+
+                <h3>Later Rulers</h3>
+
+                <p>
+                    Later rulers faced growing challenges from neighbouring
+                    Deccan states and internal political changes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= RISE ================= -->
+
+<section>
+
+    <h2 class="section-title">⚔️ Rise of the Empire</h2>
+
+    <div class="content-grid">
+
+        <div class="content-card">
+
+            <h3>Foundation</h3>
+
+            <p>
+                The empire emerged in the 14th century during a period of
+                political change in the Deccan and South India. Harihara I
+                and Bukka Raya I established the Vijayanagara state.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Strategic Location</h3>
+
+            <p>
+                The capital was established in the Tungabhadra River region.
+                Its geographical setting provided natural defensive advantages
+                and access to important routes.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Expansion</h3>
+
+            <p>
+                Vijayanagara rulers competed with several neighbouring powers,
+                including the Bahmani Sultanate and later Deccan Sultanates.
+                Control over territory changed through wars and political
+                alliances.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Political Organisation</h3>
+
+            <p>
+                The empire relied on a network of local chiefs, military
+                commanders and provincial authorities. The Nayaka system
+                became particularly important in the administration of
+                different regions.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= KRISHNADEVARAYA ================= -->
+
+<section>
+
+    <h2 class="section-title">👑 Krishnadevaraya & His Reign</h2>
+
+    <div class="highlight">
+
+        <h3>The Height of Vijayanagara Power</h3>
+
+        <p>
+            Krishnadevaraya ruled from approximately 1509 to 1529 CE and
+            belonged to the Tuluva dynasty. His reign is widely regarded
+            as an important period in Vijayanagara's political and cultural
+            history.
+        </p>
+
+        <br>
+
+        <p>
+            He conducted military campaigns in different parts of South India
+            and strengthened the empire's position. His reign also witnessed
+            major temple construction, literary activity and economic growth.
+        </p>
+
+        <br>
+
+        <p>
+            Krishnadevaraya was associated with the famous Telugu work
+            <strong>Amuktamalyada</strong> and supported scholars and poets
+            at his court.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WARS ================= -->
+
+<section>
+
+    <h2 class="section-title">⚔️ Wars & Military Power</h2>
+
+    <div class="content-grid">
+
+        <div class="content-card">
+
+            <h3>Conflict with Bahmani & Deccan Powers</h3>
+
+            <p>
+                Vijayanagara frequently competed with northern Deccan powers
+                over strategic territories and resources. The Raichur Doab,
+                between the Krishna and Tungabhadra rivers, was an important
+                zone of conflict.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Battle of Raichur</h3>
+
+            <p>
+                In 1520, Krishnadevaraya defeated the Adil Shahi forces of
+                Bijapur at the Battle of Raichur. The victory strengthened
+                Vijayanagara's position in the region.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Military Organisation</h3>
+
+            <ul>
+                <li>Infantry and cavalry</li>
+                <li>War elephants</li>
+                <li>Fortified settlements</li>
+                <li>Regional military commanders</li>
+                <li>Use of firearms and artillery increased over time</li>
+            </ul>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Battle of Talikota</h3>
+
+            <p>
+                In 1565, Vijayanagara forces were defeated by an alliance of
+                Deccan Sultanates at the Battle of Talikota. The political
+                centre at Vijayanagara was subsequently devastated, although
+                Vijayanagara political traditions continued under later rulers.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= HAMPI ================= -->
+
+<section>
+
+    <h2 class="section-title">🏰 Hampi & Architecture</h2>
+
+    <div class="site-grid">
+
+
+        <div class="site-card">
+
+            <img src="images/hampi-virupaksha.jpg"
+                 alt="Virupaksha Temple">
+
+            <div class="site-content">
+
+                <h3>Virupaksha Temple</h3>
+
+                <p>
+                    One of the major temples of Hampi, dedicated to
+                    Virupaksha, a form of Shiva. The temple complex
+                    developed over several periods.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="site-card">
+
+            <img src="images/hampi-vittala.jpg"
+                 alt="Vittala Temple">
+
+            <div class="site-content">
+
+                <h3>Vittala Temple</h3>
+
+                <p>
+                    Famous for its elaborate architecture, sculptural
+                    decoration and the celebrated stone chariot.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="site-card">
+
+            <img src="images/hampi-bazaar.jpg"
+                 alt="Hampi Bazaar">
+
+            <div class="site-content">
+
+                <h3>Hampi Bazaar</h3>
+
+                <p>
+                    The area around the Virupaksha Temple contains remains
+                    of long market streets that reflect the commercial life
+                    of the Vijayanagara capital.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="site-card">
+
+            <img src="images/lotus-mahal.jpg"
+                 alt="Lotus Mahal">
+
+            <div class="site-content">
+
+                <h3>Lotus Mahal</h3>
+
+                <p>
+                    An elegant structure in the Zenana Enclosure at Hampi,
+                    known for its distinctive architectural design.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="site-card">
+
+            <img src="images/elephant-stables.jpg"
+                 alt="Elephant Stables">
+
+            <div class="site-content">
+
+                <h3>Elephant Stables</h3>
+
+                <p>
+                    A large surviving structure at Hampi traditionally
+                    associated with housing royal elephants.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="site-card">
+
+            <img src="images/hampi-royal-enclosure.jpg"
+                 alt="Royal Enclosure Hampi">
+
+            <div class="site-content">
+
+                <h3>Royal Enclosure</h3>
+
+                <p>
+                    The Royal Enclosure contains remains of important
+                    structures associated with the political and ceremonial
+                    centre of Vijayanagara.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ART & CULTURE ================= -->
+
+<section>
+
+    <h2 class="section-title">🎭 Art, Literature & Culture</h2>
+
+    <div class="content-grid">
+
+        <div class="content-card">
+
+            <h3>Temple Architecture</h3>
+
+            <p>
+                Vijayanagara architecture is known for monumental temple
+                complexes, large gateways called gopurams, pillared halls
+                and elaborate stone carvings.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Literature</h3>
+
+            <p>
+                Sanskrit and regional languages including Telugu, Kannada
+                and Tamil flourished under different rulers and courts.
+                Krishnadevaraya himself was a notable Telugu literary figure.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Music & Performing Arts</h3>
+
+            <p>
+                Royal courts and temples supported musical and performing
+                traditions. South Indian cultural traditions developed
+                significantly during this period.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Religious Life</h3>
+
+            <p>
+                Shaiva and Vaishnava traditions were prominent, while the
+                empire also contained diverse religious communities and
+                traditions.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TRADE ================= -->
+
+<section>
+
+    <h2 class="section-title">💰 Trade & Economy</h2>
+
+    <div class="content-grid">
+
+        <div class="content-card">
+
+            <h3>Agriculture</h3>
+
+            <p>
+                Agriculture formed the foundation of the economy. Irrigation
+                tanks, canals and reservoirs supported cultivation in several
+                regions.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Internal Trade</h3>
+
+            <p>
+                Large markets existed in the capital and other urban centres.
+                Textiles, spices, precious stones, metals and agricultural
+                products were traded.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Overseas Trade</h3>
+
+            <p>
+                Vijayanagara maintained commercial connections with Indian
+                Ocean trading networks. Foreign merchants visited important
+                ports and markets.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h3>Coins</h3>
+
+            <p>
+                Gold coins known as <strong>varahas</strong> or pagodas were
+                important in Vijayanagara's monetary system. Coin designs
+                often carried religious imagery.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MAP ================= -->
+
+<section>
+
+    <h2 class="section-title">🗺️ Vijayanagara Empire Map</h2>
+
+    <div class="map-box">
+
+        <img src="images/vijayanagara-map.jpg"
+             alt="Map of Vijayanagara Empire">
+
+        <div class="map-caption">
+            Approximate representation of the Vijayanagara sphere of influence
+            during its major period.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DECLINE ================= -->
+
+<section>
+
+    <h2 class="section-title">📉 Decline & Later History</h2>
+
+    <div class="intro-box">
+
+        <p>
+            The political history of Vijayanagara changed significantly after
+            the Battle of Talikota in 1565. The capital at Vijayanagara was
+            heavily damaged and the political centre shifted.
+        </p>
+
+        <p>
+            Later rulers continued the Vijayanagara tradition from other
+            centres. The Aravidu dynasty became associated with the later
+            phase of the empire.
+        </p>
+
+        <p>
+            Although the empire's political power eventually declined,
+            Vijayanagara's influence on South Indian architecture, temple
+            culture, literature and regional political traditions remained
+            significant.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TIMELINE ================= -->
+
+<section>
+
+    <h2 class="section-title">📜 Timeline</h2>
+
+    <div class="timeline">
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <h3>c. 1336 CE — Foundation</h3>
+
+            <p>
+                Harihara I and Bukka Raya I establish the Vijayanagara state.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <h3>14th Century — Expansion</h3>
+
+            <p>
+                Vijayanagara expands its political influence across parts
+                of southern India.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <h3>c. 1424–1446 — Deva Raya II</h3>
+
+            <p>
+                The empire experiences political and cultural development
+                under Deva Raya II.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <h3>1509 — Krishnadevaraya</h3>
+
+            <p>
+                Krishnadevaraya becomes ruler and begins one of the most
+                celebrated reigns in Vijayanagara history.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <h3>1520 — Battle of Raichur</h3>
+
+            <p>
+                Krishnadevaraya defeats the forces of Bijapur at Raichur.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <h3>1565 — Battle of Talikota</h3>
+
+            <p>
+                Vijayanagara suffers a major defeat against an alliance
+                of Deccan Sultanates.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <h3>Later Period — Aravidu Dynasty</h3>
+
+            <p>
+                Vijayanagara political traditions continue under later
+                rulers from different centres.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= QUICK FACTS ================= -->
+
+<section>
+
+    <h2 class="section-title">⭐ Quick Facts</h2>
+
+    <div class="facts">
+
+        <div class="fact">
+            <strong>1.</strong> Vijayanagara means "City of Victory."
+        </div>
+
+        <div class="fact">
+            <strong>2.</strong> Hampi is the modern name commonly used for
+            the ruins of the Vijayanagara capital.
+        </div>
+
+        <div class="fact">
+            <strong>3.</strong> Krishnadevaraya belonged to the Tuluva dynasty.
+        </div>
+
+        <div class="fact">
+            <strong>4.</strong> The Battle of Talikota took place in 1565.
+        </div>
+
+        <div class="fact">
+            <strong>5.</strong> The Raichur Doab was an important strategic
+            region contested by Vijayanagara and Deccan powers.
+        </div>
+
+        <div class="fact">
+            <strong>6.</strong> Vijayanagara architecture is especially
+            associated with monumental temples and gopurams.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= QUIZ ================= -->
+
+<section>
+
+    <div class="quiz-box">
+
+        <h2>🧠 Test Your Knowledge</h2>
+
+
+        <div class="question">
+
+            <p>1. Who were traditionally regarded as the founders of the Vijayanagara Empire?</p>
+
+            <label>
+                <input type="radio" name="q1" value="a">
+                Harihara I and Bukka Raya I
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="b">
+                Krishnadevaraya and Achyuta Deva Raya
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="c">
+                Deva Raya II and Bukka Raya II
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <p>2. Which city is associated with the capital of Vijayanagara?</p>
+
+            <label>
+                <input type="radio" name="q2" value="a">
+                Delhi
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="b">
+                Hampi
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="c">
+                Pataliputra
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <p>3. Who was the famous ruler of the Tuluva dynasty?</p>
+
+            <label>
+                <input type="radio" name="q3" value="a">
+                Krishnadevaraya
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="b">
+                Harihara I
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="c">
+                Bukka Raya I
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <p>4. The Battle of Talikota took place in which year?</p>
+
+            <label>
+                <input type="radio" name="q4" value="a">
+                1520
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="b">
+                1565
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="c">
+                1600
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <p>5. Which temple is famous for the stone chariot at Hampi?</p>
+
+            <label>
+                <input type="radio" name="q5" value="a">
+                Vittala Temple
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="b">
+                Sanchi Temple
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="c">
+                Brihadisvara Temple
+            </label>
+
+        </div>
+
+
+        <button class="quiz-button" onclick="checkQuiz()">
+            Submit Quiz
+        </button>
+
+        <div id="quiz-result"></div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BACK ================= -->
+
+<div class="back-area">
+
+    <a href="medieval.html" class="back-btn">
+        ← Back to Medieval India
+    </a>
+
+</div>
+
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        🏛️ <strong>Bharat History Hub</strong>
+    </p>
+
+    <p>
+        Explore India's past through history, rulers, architecture and culture.
+    </p>
+
+</footer>
+
+
+<!-- ================= QUIZ SCRIPT ================= -->
+
+<script>
+
+function checkQuiz() {
+
+    let score = 0;
+
+    const answers = {
+        q1: "a",
+        q2: "b",
+        q3: "a",
+        q4: "b",
+        q5: "a"
+    };
+
+    for (let question in answers) {
+
+        const selected =
+            document.querySelector(
+                'input[name="' + question + '"]:checked'
+            );
+
+        if (selected && selected.value === answers[question]) {
+            score++;
+        }
+    }
+
+    const result = document.getElementById("quiz-result");
+
+    result.innerHTML =
+        "Your Score: " + score + " / 5";
+
+}
+
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

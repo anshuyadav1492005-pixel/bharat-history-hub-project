@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Bharat History Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .about-page {
+            min-height: 100vh;
+            padding: 100px 8% 70px;
+            background: #f5f2ed;
+        }
+
+        .about-hero {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .about-hero span {
+            color: #c28b22;
+            font-weight: 700;
+            letter-spacing: 3px;
+            font-size: 14px;
+        }
+
+        .about-hero h1 {
+            font-size: 52px;
+            margin: 15px 0;
+            color: #24212b;
+        }
+
+        .about-hero h1 strong {
+            color: #c28b22;
+        }
+
+        .about-hero p {
+            color: #666;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .about-grid {
+            max-width: 1100px;
+            margin: 60px auto 0;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .about-card {
+            background: white;
+            padding: 32px 25px;
+            border-radius: 18px;
+            border: 1px solid #e5d7ad;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+        }
+
+        .about-card .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .about-card h2 {
+            color: #292631;
+            margin-bottom: 12px;
+        }
+
+        .about-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .mission {
+            max-width: 1000px;
+            margin: 55px auto 0;
+            padding: 40px;
+            background: #252331;
+            color: white;
+            border-radius: 22px;
+            text-align: center;
+        }
+
+        .mission h2 {
+            color: #f2c75c;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .mission p {
+            line-height: 1.8;
+            color: #ddd;
+        }
+
+        @media (max-width: 800px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-hero h1 {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            🇮🇳 Bharat History Hub
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="home.html">Explore</a>
+            <a href="about.html" class="active">About</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <!-- ABOUT -->
+    <main class="about-page">
+
+        <section class="about-hero">
+            <span>ABOUT BHARAT HISTORY HUB</span>
+
+            <h1>
+                Discover the <strong>History of India</strong>
+            </h1>
+
+            <p>
+                Bharat History Hub is an interactive educational platform
+                designed to make Indian history easier, visual, and more
+                interesting to learn.
+            </p>
+        </section>
+
+        <section class="about-grid">
+
+            <div class="about-card">
+                <div class="icon">🏛️</div>
+                <h2>Ancient India</h2>
+                <p>
+                    Explore the Indus Valley Civilization, Vedic Period,
+                    Mahajanapadas, Mauryas, Guptas and other ancient kingdoms.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="icon">⚔️</div>
+                <h2>Medieval India</h2>
+                <p>
+                    Learn about major dynasties, rulers, battles, empires,
+                    monuments and cultural developments of medieval India.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="icon">🇮🇳</div>
+                <h2>Modern India</h2>
+                <p>
+                    Discover the freedom movement, important events and
+                    contributions of India's freedom fighters.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="mission">
+            <h2>Our Mission</h2>
+
+            <p>
+                Our mission is to provide students with a simple and
+                interactive way to understand Indian history. Through
+                historical information, images, maps, timelines and quizzes,
+                Bharat History Hub aims to make learning history engaging
+                and memorable.
+            </p>
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>History Quiz | Bharat History Hub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f4f0e8;
+            color: #18283a;
+        }
+
+        /* HEADER */
+        header {
+            background: #101b2b;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #e89a3a;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e89a3a;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 75px 20px;
+            background:
+                linear-gradient(rgba(15,28,45,0.82), rgba(15,28,45,0.82)),
+                url("images/modern-india-hero.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero small {
+            letter-spacing: 4px;
+            color: #f0b15c;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            font-size: 19px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* MAIN */
+        .container {
+            width: 90%;
+            max-width: 950px;
+            margin: auto;
+        }
+
+        .quiz-info {
+            text-align: center;
+            padding: 45px 20px 20px;
+        }
+
+        .quiz-info h2 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .quiz-info p {
+            color: #666;
+            font-size: 17px;
+        }
+
+        /* QUIZ */
+        .quiz-box {
+            background: white;
+            margin: 30px auto 70px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+        }
+
+        .question {
+            margin-bottom: 35px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .question:last-of-type {
+            border-bottom: none;
+        }
+
+        .question h3 {
+            font-size: 21px;
+            margin-bottom: 15px;
+            color: #162a40;
+        }
+
+        .option {
+            display: block;
+            background: #f6f3ed;
+            padding: 12px 15px;
+            margin: 9px 0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .option:hover {
+            background: #eee3d1;
+        }
+
+        .option input {
+            margin-right: 10px;
+        }
+
+        /* BUTTON */
+        .submit-btn {
+            display: block;
+            margin: 10px auto 0;
+            background: #162a40;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 30px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background: #c87522;
+        }
+
+        /* RESULT */
+        #result {
+            text-align: center;
+            margin-top: 25px;
+            padding: 20px;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* BACK */
+        .back {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .back a {
+            text-decoration: none;
+            background: #162a40;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 25px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #101b2b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .quiz-box {
+                padding: 25px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        🏛️ Bharat History <span>Hub</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="home.html">Explore</a>
+        <a href="modern.html">Modern</a>
+        <a href="freedom.html">Freedom Movement</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <small>BHARAT HISTORY HUB</small>
+
+    <h1>History Quiz</h1>
+
+    <p>
+        Test your knowledge of Indian history,
+        important rulers, empires, movements and
+        the freedom struggle.
+    </p>
+
+</section>
+
+
+<!-- INFO -->
+
+<div class="quiz-info">
+
+    <h2>🧠 Test Your Knowledge</h2>
+
+    <p>
+        Answer all 10 questions and check your score.
+    </p>
+
+</div>
+
+
+<!-- QUIZ -->
+
+<div class="container">
+
+<form class="quiz-box" id="quizForm">
+
+
+<!-- Q1 -->
+
+<div class="question">
+
+    <h3>1. Which civilization is associated with cities such as Harappa and Mohenjo-daro?</h3>
+
+    <label class="option">
+        <input type="radio" name="q1" value="0">
+        Vedic Civilization
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q1" value="1">
+        Indus Valley Civilization
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q1" value="0">
+        Gupta Empire
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q1" value="0">
+        Maurya Empire
+    </label>
+
+</div>
+
+
+<!-- Q2 -->
+
+<div class="question">
+
+    <h3>2. Who founded the Maurya Empire?</h3>
+
+    <label class="option">
+        <input type="radio" name="q2" value="1">
+        Chandragupta Maurya
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q2" value="0">
+        Ashoka
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q2" value="0">
+        Bindusara
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q2" value="0">
+        Samudragupta
+    </label>
+
+</div>
+
+
+<!-- Q3 -->
+
+<div class="question">
+
+    <h3>3. Which Mauryan ruler is associated with the Kalinga War?</h3>
+
+    <label class="option">
+        <input type="radio" name="q3" value="0">
+        Chandragupta Maurya
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q3" value="0">
+        Bindusara
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q3" value="1">
+        Ashoka
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q3" value="0">
+        Pushyamitra Shunga
+    </label>
+
+</div>
+
+
+<!-- Q4 -->
+
+<div class="question">
+
+    <h3>4. Which Gupta ruler is known for extensive military campaigns described in the Allahabad Pillar inscription?</h3>
+
+    <label class="option">
+        <input type="radio" name="q4" value="0">
+        Chandragupta I
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q4" value="1">
+        Samudragupta
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q4" value="0">
+        Kumaragupta I
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q4" value="0">
+        Skandagupta
+    </label>
+
+</div>
+
+
+<!-- Q5 -->
+
+<div class="question">
+
+    <h3>5. In which year was the Indian National Congress founded?</h3>
+
+    <label class="option">
+        <input type="radio" name="q5" value="0">
+        1857
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q5" value="1">
+        1885
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q5" value="0">
+        1905
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q5" value="0">
+        1919
+    </label>
+
+</div>
+
+
+<!-- Q6 -->
+
+<div class="question">
+
+    <h3>6. The Non-Cooperation Movement was launched in:</h3>
+
+    <label class="option">
+        <input type="radio" name="q6" value="0">
+        1905
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q6" value="1">
+        1920
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q6" value="0">
+        1930
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q6" value="0">
+        1942
+    </label>
+
+</div>
+
+
+<!-- Q7 -->
+
+<div class="question">
+
+    <h3>7. The Salt March was associated with which movement?</h3>
+
+    <label class="option">
+        <input type="radio" name="q7" value="1">
+        Civil Disobedience Movement
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q7" value="0">
+        Swadeshi Movement
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q7" value="0">
+        Quit India Movement
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q7" value="0">
+        Home Rule Movement
+    </label>
+
+</div>
+
+
+<!-- Q8 -->
+
+<div class="question">
+
+    <h3>8. The Quit India Movement was launched in:</h3>
+
+    <label class="option">
+        <input type="radio" name="q8" value="0">
+        1919
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q8" value="0">
+        1930
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q8" value="1">
+        1942
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q8" value="0">
+        1947
+    </label>
+
+</div>
+
+
+<!-- Q9 -->
+
+<div class="question">
+
+    <h3>9. Who was closely associated with the Indian National Army (INA)?</h3>
+
+    <label class="option">
+        <input type="radio" name="q9" value="0">
+        Dadabhai Naoroji
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q9" value="1">
+        Subhas Chandra Bose
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q9" value="0">
+        Gopal Krishna Gokhale
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q9" value="0">
+        Surendranath Banerjee
+    </label>
+
+</div>
+
+
+<!-- Q10 -->
+
+<div class="question">
+
+    <h3>10. India became independent on:</h3>
+
+    <label class="option">
+        <input type="radio" name="q10" value="1">
+        15 August 1947
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q10" value="0">
+        26 January 1950
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q10" value="0">
+        9 August 1942
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q10" value="0">
+        15 August 1950
+    </label>
+
+</div>
+
+
+<button type="button" class="submit-btn" onclick="checkQuiz()">
+    Submit Quiz
+</button>
+
+<div id="result" class="hidden"></div>
+
+</form>
+
+</div>
+
+
+<!-- BACK -->
+
+<div class="back">
+    <a href="home.html">← Back to Explore</a>
+</div>
+
+
+<footer>
+    © 2026 Bharat History Hub | Educational Project
+</footer>
+
+
+<script>
+
+function checkQuiz() {
+
+    let score = 0;
+    let answered = 0;
+
+    for (let i = 1; i <= 10; i++) {
+
+        const answer = document.querySelector(
+            'input[name="q' + i + '"]:checked'
+        );
+
+        if (answer) {
+            answered++;
+
+            if (answer.value === "1") {
+                score++;
+            }
+        }
+    }
+
+    const result = document.getElementById("result");
+
+    result.classList.remove("hidden");
+
+    if (answered < 10) {
+
+        result.innerHTML =
+            "⚠️ Please answer all 10 questions.";
+
+        result.style.background = "#fff0d9";
+
+        return;
+    }
+
+    let message = "";
+
+    if (score === 10) {
+        message = "🏆 Outstanding! Perfect Score!";
+    }
+    else if (score >= 8) {
+        message = "🔥 Excellent! Great knowledge of Indian History!";
+    }
+    else if (score >= 6) {
+        message = "👏 Good job! Keep learning!";
+    }
+    else if (score >= 4) {
+        message = "📚 Not bad! Revise and try again.";
+    }
+    else {
+        message = "💪 Keep studying! You can improve your score.";
+    }
+
+    result.innerHTML =
+        "Your Score: " + score + " / 10<br><br>" + message;
+
+    result.style.background = "#eaf4ea";
+
+}
+
+</script>
+
+</body>
+</html>

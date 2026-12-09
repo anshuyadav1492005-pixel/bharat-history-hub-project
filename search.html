@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Search History - Bharat History Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111827;
+            color: white;
+        }
+
+        .search-page {
+            min-height: 100vh;
+            padding-bottom: 60px;
+        }
+
+        .search-header {
+            text-align: center;
+            padding: 70px 20px 35px;
+        }
+
+        .search-header span {
+            color: #f4c542;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .search-header h1 {
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .search-header p {
+            color: #cbd5e1;
+            font-size: 17px;
+        }
+
+        .search-box {
+            width: min(700px, 90%);
+            margin: 20px auto 45px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 17px 20px;
+            border-radius: 30px;
+            border: 1px solid #555;
+            outline: none;
+            font-size: 16px;
+        }
+
+        .search-box button {
+            padding: 0 28px;
+            border: none;
+            border-radius: 30px;
+            background: #f4c542;
+            color: #111;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .search-box button:hover {
+            background: #ffd95c;
+        }
+
+        .results {
+            width: min(1000px, 90%);
+            margin: auto;
+        }
+
+        .result-card {
+            background: #1f2937;
+            border: 1px solid #374151;
+            border-radius: 18px;
+            padding: 22px;
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+
+        .result-card:hover {
+            transform: translateY(-3px);
+            border-color: #f4c542;
+        }
+
+        .result-card h3 {
+            margin: 0 0 8px;
+            color: #f4c542;
+        }
+
+        .result-card p {
+            color: #cbd5e1;
+            margin-bottom: 15px;
+        }
+
+        .result-card a {
+            display: inline-block;
+            text-decoration: none;
+            background: white;
+            color: #111;
+            padding: 9px 18px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        .no-result {
+            text-align: center;
+            color: #cbd5e1;
+            font-size: 18px;
+            padding: 30px;
+        }
+
+        .back-btn {
+            display: block;
+            width: fit-content;
+            margin: 40px auto;
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="search-page">
+
+    <div class="search-header">
+        <span>DISCOVER • SEARCH • LEARN</span>
+
+        <h1>Search Indian History</h1>
+
+        <p>
+            Search for dynasties, rulers, historical periods and important events.
+        </p>
+    </div>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search e.g. Maurya, Ashoka, Gupta..."
+            onkeyup="searchHistory()"
+        >
+
+        <button onclick="searchHistory()">
+            Search
+        </button>
+
+    </div>
+
+    <div class="results" id="results"></div>
+
+    <a href="index.html" class="back-btn">
+        ← Back to Home
+    </a>
+
+</div>
+
+<script>
+
+const historyData = [
+
+    {
+        title: "Indus Valley Civilization",
+        description: "Learn about Harappa, Mohenjo-daro, cities, culture and achievements.",
+        keywords: "indus harappa mohenjo civilization ancient",
+        page: "indus.html"
+    },
+
+    {
+        title: "Vedic Period",
+        description: "Explore the early Vedic and later Vedic periods of ancient India.",
+        keywords: "vedic rigveda samaveda yajurveda atharvaveda",
+        page: "vedic.html"
+    },
+
+    {
+        title: "Mahajanapadas",
+        description: "Learn about the sixteen Mahajanapadas and the rise of Magadha.",
+        keywords: "mahajanapada magadha ancient kingdoms",
+        page: "mahajanapadas.html"
+    },
+
+    {
+        title: "Maurya Empire",
+        description: "Explore Chandragupta Maurya, Bindusara, Ashoka and the Mauryan Empire.",
+        keywords: "maurya chandragupta bindusara ashoka ashok empire",
+        page: "maurya.html"
+    },
+
+    {
+        title: "Shunga Dynasty",
+        description: "Learn about the Shunga dynasty and its role in ancient Indian history.",
+        keywords: "shunga pushyamitra ancient",
+        page: "shunga.html"
+    },
+
+    {
+        title: "Satavahana Dynasty",
+        description: "Explore Gautamiputra Satakarni, trade, culture and the Satavahanas.",
+        keywords: "satavahana satakarni gautamiputra dakshinapatha",
+        page: "satavahana.html"
+    },
+
+    {
+        title: "Kushan Empire",
+        description: "Learn about Kujula Kadphises, Kanishka, Gandhara art and Silk Road connections.",
+        keywords: "kushan kanishka gandhara silk road",
+        page: "kushan.html"
+    },
+
+    {
+        title: "Gupta Empire",
+        description: "Explore Samudragupta, Chandragupta II, science, literature and art.",
+        keywords: "gupta samudragupta chandraguptra aryabhata kalidasa",
+        page: "gupta.html"
+    },
+
+    {
+        title: "Modern India",
+        description: "Explore British rule, the freedom movement and India's independence.",
+        keywords: "modern british freedom independence 1857 gandhi",
+        page: "modern.html"
+    },
+
+    {
+        title: "Mughal Empire",
+        description: "Learn about the Mughal Empire, rulers, administration and culture.",
+        keywords: "mughal babur akbar shahjahan aurangzeb",
+        page: "mughal.html"
+    },
+
+    {
+        title: "Maratha Empire",
+        description: "Explore the Maratha Empire and its historical development.",
+        keywords: "maratha shivaji peshwa empire",
+        page: "maratha.html"
+    },
+
+    {
+        title: "Vijayanagara Empire",
+        description: "Learn about Vijayanagara, Hampi and the Deccan history.",
+        keywords: "vijayanagara hampi krishnadevaraya",
+        page: "vijayanagara.html"
+    },
+
+    {
+        title: "Sikh Empire",
+        description: "Explore the Sikh Empire and Maharaja Ranjit Singh.",
+        keywords: "sikh empire ranjit singh punjab",
+        page: "sikh-empire.html"
+    }
+
+];
+
+
+function searchHistory() {
+
+    const input = document
+        .getElementById("searchInput")
+        .value
+        .toLowerCase()
+        .trim();
+
+    const results = document.getElementById("results");
+
+    results.innerHTML = "";
+
+    if (input === "") {
+        results.innerHTML =
+            '<div class="no-result">Start typing to search Indian history 🔎</div>';
+
+        return;
+    }
+
+    const matches = historyData.filter(item =>
+        item.title.toLowerCase().includes(input) ||
+        item.description.toLowerCase().includes(input) ||
+        item.keywords.toLowerCase().includes(input)
+    );
+
+    if (matches.length === 0) {
+
+        results.innerHTML =
+            '<div class="no-result">No historical topic found.</div>';
+
+        return;
+    }
+
+    matches.forEach(item => {
+
+        results.innerHTML += `
+            <div class="result-card">
+
+                <h3>${item.title}</h3>
+
+                <p>${item.description}</p>
+
+                <a href="${item.page}">
+                    Explore →
+                </a>
+
+            </div>
+        `;
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>

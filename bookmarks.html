@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bookmarks - Bharat History Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            margin: 0;
+            background: #111827;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .bookmark-page {
+            min-height: 100vh;
+            padding-bottom: 60px;
+        }
+
+        .bookmark-header {
+            text-align: center;
+            padding: 70px 20px 40px;
+        }
+
+        .bookmark-header span {
+            color: #f4c542;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .bookmark-header h1 {
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .bookmark-header p {
+            color: #cbd5e1;
+        }
+
+        #bookmarkList {
+            width: min(900px, 90%);
+            margin: auto;
+        }
+
+        .bookmark-card {
+            background: #1f2937;
+            border: 1px solid #374151;
+            border-radius: 18px;
+            padding: 22px;
+            margin-bottom: 15px;
+        }
+
+        .bookmark-card h3 {
+            color: #f4c542;
+            margin-top: 0;
+        }
+
+        .bookmark-card p {
+            color: #cbd5e1;
+        }
+
+        .bookmark-card a {
+            display: inline-block;
+            padding: 9px 18px;
+            background: white;
+            color: #111;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-right: 8px;
+        }
+
+        .remove-btn {
+            padding: 9px 18px;
+            border: none;
+            border-radius: 20px;
+            background: #ef4444;
+            color: white;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .empty {
+            text-align: center;
+            padding: 50px 20px;
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        .back-btn {
+            display: block;
+            width: fit-content;
+            margin: 40px auto;
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="bookmark-page">
+
+    <div class="bookmark-header">
+        <span>SAVED • HISTORY • LEARN</span>
+
+        <h1>🔖 My Bookmarks</h1>
+
+        <p>Your saved historical topics will appear here.</p>
+    </div>
+
+    <div id="bookmarkList"></div>
+
+    <a href="index.html" class="back-btn">
+        ← Back to Home
+    </a>
+
+</div>
+
+<script>
+
+function loadBookmarks() {
+
+    const bookmarks =
+        JSON.parse(localStorage.getItem("bharatBookmarks")) || [];
+
+    const list = document.getElementById("bookmarkList");
+
+    list.innerHTML = "";
+
+    if (bookmarks.length === 0) {
+
+        list.innerHTML = `
+            <div class="empty">
+                No bookmarks yet 🔖
+                <br><br>
+                Explore Indian history and save your favourite topics.
+            </div>
+        `;
+
+        return;
+    }
+
+    bookmarks.forEach((item, index) => {
+
+        list.innerHTML += `
+            <div class="bookmark-card">
+
+                <h3>${item.title}</h3>
+
+                <p>${item.description}</p>
+
+                <a href="${item.page}">
+                    Read Topic →
+                </a>
+
+                <button
+                    class="remove-btn"
+                    onclick="removeBookmark(${index})">
+                    Remove
+                </button>
+
+            </div>
+        `;
+
+    });
+}
+
+
+function removeBookmark(index) {
+
+    let bookmarks =
+        JSON.parse(localStorage.getItem("bharatBookmarks")) || [];
+
+    bookmarks.splice(index, 1);
+
+    localStorage.setItem(
+        "bharatBookmarks",
+        JSON.stringify(bookmarks)
+    );
+
+    loadBookmarks();
+}
+
+
+loadBookmarks();
+
+</script>
+
+</body>
+</html>

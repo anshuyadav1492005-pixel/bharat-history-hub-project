@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshavardhana Empire | Bharat History Hub</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f5f1e8;
+            color: #263238;
+            line-height: 1.7;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #092433;
+            color: white;
+            padding: 14px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #d99a28;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #e5a72c;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 440px;
+            background:
+                linear-gradient(rgba(4, 24, 35, 0.55), rgba(4, 24, 35, 0.65)),
+                url("images/harshavardhana-hero.jpg") center/cover;
+            display: flex;
+            align-items: center;
+            padding: 50px 7%;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero-small {
+            color: #e5a72c;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 6vw, 68px);
+            line-height: 1.05;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .date {
+            color: #f0c46a;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* MAIN */
+        .container {
+            width: 92%;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        section {
+            margin: 45px 0;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #17384b;
+            font-size: 28px;
+            margin-bottom: 22px;
+            border-left: 5px solid #c98227;
+            padding-left: 12px;
+        }
+
+        /* ABOUT */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            padding: 25px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            border: 1px solid #e4ddd0;
+        }
+
+        .card p {
+            margin-bottom: 12px;
+        }
+
+        .why-box {
+            background: #fff3df;
+            border: 1px solid #e3ad68;
+        }
+
+        .why-box h3 {
+            color: #8c4d17;
+            margin-bottom: 10px;
+        }
+
+        /* GLANCE */
+        .glance {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .glance-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border-top: 4px solid #b86b1b;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+        }
+
+        .glance-card strong {
+            display: block;
+            color: #8a4b18;
+            margin-bottom: 5px;
+        }
+
+        /* KING */
+        .king-grid {
+            display: grid;
+            grid-template-columns: 330px 1fr;
+            gap: 25px;
+            align-items: start;
+        }
+
+        .ruler-image {
+            width: 100%;
+            height: 330px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+            border-radius: 12px;
+        }
+
+        .quote {
+            margin-top: 18px;
+            padding: 15px;
+            background: #fff5e7;
+            border-left: 4px solid #c98227;
+            font-style: italic;
+        }
+
+        /* TWO / THREE COLUMNS */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .three-column {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 9px;
+        }
+
+        /* EVENTS */
+        .event-list {
+            display: grid;
+            gap: 13px;
+        }
+
+        .event {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 15px;
+            align-items: start;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #c98227;
+        }
+
+        .event-year {
+            font-weight: bold;
+            color: #8a4b18;
+        }
+
+        /* IMAGE CARDS */
+        .site-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+        }
+
+        .site-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .site-card-content {
+            padding: 18px;
+        }
+
+        .site-card h3 {
+            color: #17384b;
+            margin-bottom: 7px;
+        }
+
+        /* MAP */
+        .map-box {
+            background: white;
+            padding: 15px;
+            border-radius: 14px;
+            box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+        }
+
+        .map-box img {
+            width: 100%;
+            max-height: 500px;
+            object-fit: contain;
+            display: block;
+            background: #eee9df;
+            border-radius: 10px;
+        }
+
+        /* TIMELINE */
+        .timeline {
+            background: #092433;
+            color: white;
+            padding: 28px;
+            border-radius: 14px;
+        }
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 100px 25px 1fr;
+            gap: 12px;
+            margin-bottom: 20px;
+            align-items: start;
+        }
+
+        .timeline-year {
+            color: #e6a62e;
+            font-weight: bold;
+        }
+
+        .dot {
+            width: 13px;
+            height: 13px;
+            border-radius: 50%;
+            background: #e6a62e;
+            margin-top: 7px;
+        }
+
+        /* FACTS */
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .fact {
+            background: white;
+            padding: 17px;
+            border-radius: 10px;
+            border-left: 4px solid #d28a26;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        /* QUIZ */
+        .quiz {
+            background: white;
+            padding: 28px;
+            border-radius: 14px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .question {
+            margin-bottom: 23px;
+        }
+
+        .question h3 {
+            margin-bottom: 10px;
+            color: #17384b;
+        }
+
+        .question label {
+            display: block;
+            padding: 7px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        .question label:hover {
+            background: #f4eee3;
+        }
+
+        .submit-btn {
+            background: #8d4d17;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .submit-btn:hover {
+            background: #693810;
+        }
+
+        #quizResult {
+            margin-top: 18px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* BACK BUTTON */
+        .back-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #8d4d17;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 7px;
+            font-weight: bold;
+            margin: 15px 0 40px;
+        }
+
+        .back-btn:hover {
+            background: #693810;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #092433;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+
+        footer span {
+            color: #e5a72c;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .about-grid,
+            .king-grid,
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .glance {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .three-column,
+            .facts {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .nav-links {
+                gap: 12px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                min-height: 390px;
+                padding: 35px 6%;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .glance,
+            .three-column,
+            .facts {
+                grid-template-columns: 1fr;
+            }
+
+            .event {
+                grid-template-columns: 1fr;
+                gap: 5px;
+            }
+
+            .timeline-item {
+                grid-template-columns: 75px 20px 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">🏛️ Bharat History <span>Hub</span></div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="ancient.html">Ancient India</a>
+        <a href="test.html">Test</a>
+    </div>
+</nav>
+
+
+<!-- HERO -->
+<header class="hero">
+    <div class="hero-content">
+        <div class="hero-small">ANCIENT INDIA</div>
+
+        <h1>Harshavardhana Empire</h1>
+
+        <p>A great ruler, a united kingdom, a legacy of culture</p>
+
+        <div class="date">c. 606 – 647 CE</div>
+    </div>
+</header>
+
+
+<main class="container">
+
+    <!-- ABOUT -->
+    <section>
+        <h2 class="section-title">🏛️ About the Harshavardhana Empire</h2>
+
+        <div class="about-grid">
+
+            <div class="card">
+                <p>
+                    Harshavardhana, also known as Harsha, was one of the
+                    most important rulers of northern India during the
+                    seventh century CE.
+                </p>
+
+                <p>
+                    He belonged to the Pushyabhuti, or Vardhana, dynasty
+                    and established his political centre at
+                    <strong>Kannauj</strong>.
+                </p>
+
+                <p>
+                    After the decline of the Gupta Empire, northern India
+                    was divided among several regional powers. Harsha
+                    succeeded in bringing a large part of northern and
+                    northwestern India under his authority.
+                </p>
+
+                <p>
+                    Harsha is remembered for his military ability,
+                    administration, patronage of learning and literature,
+                    and support for different religious traditions.
+                </p>
+            </div>
+
+            <div class="card why-box">
+                <h3>⭐ Why is Harsha important?</h3>
+
+                <p>
+                    Harsha played an important role in restoring political
+                    stability in parts of northern India after the decline
+                    of the Gupta Empire.
+                </p>
+
+                <p>
+                    His reign is also associated with education,
+                    literature, cultural exchange and religious tolerance.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- AT A GLANCE -->
+    <section>
+        <h2 class="section-title">⭐ Harshavardhana at a Glance</h2>
+
+        <div class="glance">
+
+            <div class="glance-card">
+                <strong>👑 Dynasty</strong>
+                Pushyabhuti / Vardhana Dynasty
+            </div>
+
+            <div class="glance-card">
+                <strong>📅 Period</strong>
+                c. 606 – 647 CE
+            </div>
+
+            <div class="glance-card">
+                <strong>📍 Capital</strong>
+                Kannauj
+            </div>
+
+            <div class="glance-card">
+                <strong>📚 Famous For</strong>
+                Administration, culture,
+                learning and religious tolerance
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- THE KING -->
+    <section>
+        <h2 class="section-title">👑 The King</h2>
+
+        <div class="king-grid">
+
+            <div class="card">
+                <img
+                    src="images/harshavardhana-portrait.jpg"
+                    alt="Harshavardhana"
+                    class="ruler-image"
+                >
+            </div>
+
+            <div class="card">
+                <h2>Harshavardhana</h2>
+
+                <p>
+                    Harsha became ruler of Thanesar after the death of his
+                    brother Rajyavardhana and later made Kannauj an important
+                    centre of his power.
+                </p>
+
+                <p>
+                    He was an energetic ruler who combined military
+                    leadership with patronage of learning and the arts.
+                </p>
+
+                <p>
+                    Harsha is also associated with support for Buddhism,
+                    while respecting other religious traditions including
+                    Hinduism and Jainism.
+                </p>
+
+                <div class="quote">
+                    “Harsha's reign became an important chapter in the
+                    political and cultural history of early medieval India.”
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- IMPORTANT EVENTS -->
+    <section>
+        <h2 class="section-title">📖 Important Events</h2>
+
+        <div class="event-list">
+
+            <div class="event">
+                <div class="event-year">606 CE</div>
+                <div>
+                    Harshavardhana becomes ruler after the death of his
+                    brother Rajyavardhana.
+                </div>
+            </div>
+
+            <div class="event">
+                <div class="event-year">606–620s</div>
+                <div>
+                    Harsha expands his influence across large parts of
+                    northern India.
+                </div>
+            </div>
+
+            <div class="event">
+                <div class="event-year">c. 620s</div>
+                <div>
+                    Harsha's southern expansion is checked by the
+                    Chalukya ruler Pulakeshin II near the Narmada.
+                </div>
+            </div>
+
+            <div class="event">
+                <div class="event-year">643 CE</div>
+                <div>
+                    A major religious assembly is associated with Harsha
+                    at Prayaga (Allahabad).
+                </div>
+            </div>
+
+            <div class="event">
+                <div class="event-year">647 CE</div>
+                <div>
+                    Harshavardhana dies, after which his empire gradually
+                    loses its political unity.
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ADMINISTRATION -->
+    <section>
+        <div class="two-column">
+
+            <div class="card">
+                <h2 class="section-title">🏛️ Administration & Society</h2>
+
+                <ul>
+                    <li>The king was the highest political authority.</li>
+                    <li>
+                        Ministers and officials assisted the ruler in
+                        administration.
+                    </li>
+                    <li>
+                        Local rulers and regional authorities played an
+                        important role.
+                    </li>
+                    <li>
+                        Agriculture was an important source of revenue.
+                    </li>
+                    <li>
+                        Trade and towns contributed to economic activity.
+                    </li>
+                    <li>
+                        Society consisted of people belonging to different
+                        regions, occupations and religious traditions.
+                    </li>
+                </ul>
+            </div>
+
+
+            <div class="card">
+                <h2 class="section-title">🕉️ Religious Policy</h2>
+
+                <p>
+                    Harsha is often described as a ruler who supported
+                    different religious traditions.
+                </p>
+
+                <p>
+                    He showed particular interest in Buddhism during the
+                    later part of his reign, while continuing to respect
+                    Hindu traditions.
+                </p>
+
+                <p>
+                    His patronage of religious assemblies and scholars
+                    contributed to the cultural life of his kingdom.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- EXPANSION -->
+    <section>
+        <h2 class="section-title">⚔️ Expansion & Military Power</h2>
+
+        <div class="card">
+
+            <p>
+                Harsha inherited a kingdom centred around Thanesar and
+                expanded his political influence after establishing
+                himself at Kannauj.
+            </p>
+
+            <p>
+                His power extended over large areas of northern India,
+                although his authority was not equally strong everywhere.
+            </p>
+
+            <p>
+                His southern ambitions faced resistance from
+                <strong>Pulakeshin II</strong>, the Chalukya ruler.
+                The Narmada region became an important boundary between
+                their spheres of influence.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- LITERATURE -->
+    <section>
+        <h2 class="section-title">📚 Literature & Culture</h2>
+
+        <div class="two-column">
+
+            <div class="card">
+                <img
+                    src="images/harsha-literature.jpg"
+                    alt="Harshavardhana Literature"
+                    class="ruler-image"
+                >
+            </div>
+
+            <div class="card">
+                <h2>Harsha — The Writer and Patron</h2>
+
+                <p>
+                    Harshavardhana was associated with Sanskrit literature
+                    and is traditionally credited with several works.
+                </p>
+
+                <ul>
+                    <li><strong>Ratnavali</strong></li>
+                    <li><strong>Priyadarshika</strong></li>
+                    <li><strong>Nagananda</strong></li>
+                </ul>
+
+                <p>
+                    His court also supported scholars and writers.
+                    One of the best-known figures associated with his court
+                    was <strong>Bana Bhatta</strong>.
+                </p>
+
+                <div class="quote">
+                    Bana Bhatta wrote <strong>Harshacharita</strong>,
+                    an important literary source about Harsha's life and
+                    reign.
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ART & ARCHITECTURE -->
+    <section>
+        <h2 class="section-title">🏯 Art & Architecture</h2>
+
+        <div class="three-column">
+
+            <div class="site-card">
+                <img
+                    src="images/harsha-buddhist-monument.jpg"
+                    alt="Buddhist Monument"
+                >
+
+                <div class="site-card-content">
+                    <h3>☸️ Buddhist Monuments</h3>
+                    <p>
+                        Harsha supported Buddhist institutions and
+                        religious activities during his reign.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="site-card">
+                <img
+                    src="images/harsha-temple.jpg"
+                    alt="Temple Architecture"
+                >
+
+                <div class="site-card-content">
+                    <h3>🏛️ Temple Architecture</h3>
+                    <p>
+                        The period saw the continuation and development
+                        of temple-building traditions in northern India.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="site-card">
+                <img
+                    src="images/harsha-art.jpg"
+                    alt="Harsha Period Art"
+                >
+
+                <div class="site-card-content">
+                    <h3>🎨 Art & Sculpture</h3>
+                    <p>
+                        Religious art, sculpture and literary culture
+                        flourished during the wider cultural environment
+                        of Harsha's age.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CHINESE TRAVELLER -->
+    <section>
+        <h2 class="section-title">🌏 Harsha and Xuanzang</h2>
+
+        <div class="card">
+
+            <p>
+                The Chinese Buddhist pilgrim and scholar
+                <strong>Xuanzang</strong> visited India during Harsha's
+                reign.
+            </p>
+
+            <p>
+                Xuanzang spent considerable time in northern India and
+                provided valuable descriptions of Indian society,
+                administration, religious institutions and places of
+                learning.
+            </p>
+
+            <p>
+                His account is an important historical source for
+                understanding seventh-century India.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- MAP -->
+    <section>
+        <h2 class="section-title">🗺️ Harsha's Empire</h2>
+
+        <div class="map-box">
+            <img
+                src="images/harsha-map.jpg"
+                alt="Map of Harshavardhana Empire"
+            >
+        </div>
+    </section>
+
+
+    <!-- QUICK FACTS + TIMELINE -->
+    <section>
+        <div class="two-column">
+
+            <div>
+                <h2 class="section-title">💡 Quick Facts</h2>
+
+                <div class="facts">
+
+                    <div class="fact">
+                        <strong>1.</strong>
+                        Harsha belonged to the Pushyabhuti dynasty.
+                    </div>
+
+                    <div class="fact">
+                        <strong>2.</strong>
+                        Kannauj became the main centre of his power.
+                    </div>
+
+                    <div class="fact">
+                        <strong>3.</strong>
+                        His reign dates approximately to 606–647 CE.
+                    </div>
+
+                    <div class="fact">
+                        <strong>4.</strong>
+                        Xuanzang visited India during his reign.
+                    </div>
+
+                    <div class="fact">
+                        <strong>5.</strong>
+                        Bana Bhatta was associated with his court.
+                    </div>
+
+                    <div class="fact">
+                        <strong>6.</strong>
+                        His empire declined after his death.
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div>
+                <h2 class="section-title">⏳ Timeline</h2>
+
+                <div class="timeline">
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">606 CE</div>
+                        <div class="dot"></div>
+                        <div>Harsha becomes ruler.</div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">606–620s</div>
+                        <div class="dot"></div>
+                        <div>
+                            Expansion of Harsha's political influence.
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">c. 620s</div>
+                        <div class="dot"></div>
+                        <div>
+                            Conflict with Pulakeshin II near the Narmada.
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">643 CE</div>
+                        <div class="dot"></div>
+                        <div>
+                            Major religious assembly at Prayaga.
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">647 CE</div>
+                        <div class="dot"></div>
+                        <div>
+                            Death of Harshavardhana.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- QUIZ -->
+    <section>
+        <h2 class="section-title">📝 Test Your Knowledge</h2>
+
+        <div class="quiz">
+
+            <div class="question">
+                <h3>1. What was the main capital associated with Harsha?</h3>
+
+                <label>
+                    <input type="radio" name="q1" value="a">
+                    Pataliputra
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="b">
+                    Kannauj
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="c">
+                    Ujjain
+                </label>
+            </div>
+
+
+            <div class="question">
+                <h3>2. Which dynasty did Harshavardhana belong to?</h3>
+
+                <label>
+                    <input type="radio" name="q2" value="a">
+                    Maurya
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="b">
+                    Gupta
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="c">
+                    Pushyabhuti
+                </label>
+            </div>
+
+
+            <div class="question">
+                <h3>3. Who visited India during Harsha's reign?</h3>
+
+                <label>
+                    <input type="radio" name="q3" value="a">
+                    Xuanzang
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="b">
+                    Megasthenes
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="c">
+                    Fa-Hien
+                </label>
+            </div>
+
+
+            <div class="question">
+                <h3>4. Who was a famous writer associated with Harsha's court?</h3>
+
+                <label>
+                    <input type="radio" name="q4" value="a">
+                    Kalidasa
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="b">
+                    Bana Bhatta
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="c">
+                    Aryabhata
+                </label>
+            </div>
+
+
+            <div class="question">
+                <h3>5. Who checked Harsha's expansion towards the south?</h3>
+
+                <label>
+                    <input type="radio" name="q5" value="a">
+                    Pulakeshin II
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="b">
+                    Samudragupta
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="c">
+                    Ashoka
+                </label>
+            </div>
+
+
+            <button class="submit-btn" onclick="checkQuiz()">
+                Submit Quiz
+            </button>
+
+            <div id="quizResult"></div>
+
+        </div>
+    </section>
+
+
+    <!-- BACK -->
+    <a href="ancient.html" class="back-btn">
+        ← Back to Ancient India
+    </a>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+    © 2026 <span>Bharat History Hub</span> |
+    Indian History Learning Project
+</footer>
+
+
+<script>
+function checkQuiz() {
+
+    const answers = {
+        q1: "b",
+        q2: "c",
+        q3: "a",
+        q4: "b",
+        q5: "a"
+    };
+
+    let score = 0;
+    let attempted = 0;
+
+    for (let question in answers) {
+
+        const selected = document.querySelector(
+            'input[name="' + question + '"]:checked'
+        );
+
+        if (selected) {
+            attempted++;
+
+            if (selected.value === answers[question]) {
+                score++;
+            }
+        }
+    }
+
+    const result = document.getElementById("quizResult");
+
+    if (attempted < 5) {
+        result.innerHTML =
+            "⚠️ Please answer all 5 questions first.";
+        return;
+    }
+
+    result.innerHTML =
+        "🎉 Your Score: " + score + " / 5";
+}
+</script>
+
+</body>
+</html>

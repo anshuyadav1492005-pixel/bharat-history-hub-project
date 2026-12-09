@@ -1,0 +1,2345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Maratha Empire | Bharat History Hub</title>
+
+<style>
+
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Georgia, "Times New Roman", serif;
+    background:#f6f2eb;
+    color:#29251f;
+    line-height:1.75;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#151515;
+    color:white;
+    box-shadow:0 4px 20px rgba(0,0,0,.25);
+}
+
+.navbar{
+    max-width:1250px;
+    margin:auto;
+    min-height:76px;
+    padding:0 25px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.logo{
+    font-size:27px;
+    font-weight:bold;
+    white-space:nowrap;
+}
+
+.logo span{
+    color:#d89432;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.nav-links a{
+    color:#fff;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#e2a54a;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:570px;
+    position:relative;
+
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(15,12,9,.72),rgba(15,12,9,.78)),
+    url("images/maratha-hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    width:min(1150px,92%);
+    margin:auto;
+    color:white;
+    padding:80px 20px;
+}
+
+.eyebrow{
+    color:#e5a444;
+    font-size:16px;
+    letter-spacing:4px;
+    font-weight:bold;
+    margin-bottom:18px;
+}
+
+.hero h1{
+    font-size:clamp(48px,7vw,86px);
+    line-height:1.05;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#e3a34a;
+}
+
+.hero-subtitle{
+    font-size:23px;
+    max-width:780px;
+    color:#eee;
+}
+
+.hero-meta{
+    margin-top:30px;
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+}
+
+.meta-box{
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.3);
+    padding:12px 18px;
+    border-radius:30px;
+    backdrop-filter:blur(5px);
+}
+
+/* =========================
+   PAGE
+========================= */
+
+.container{
+    width:min(1150px,92%);
+    margin:auto;
+}
+
+section{
+    padding:80px 0;
+}
+
+.section-heading{
+    margin-bottom:42px;
+}
+
+.section-heading .small-title{
+    color:#b66f20;
+    font-weight:bold;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    font-size:14px;
+}
+
+.section-heading h2{
+    font-size:42px;
+    margin-top:8px;
+    color:#2c2924;
+}
+
+.section-heading p{
+    max-width:760px;
+    color:#665f55;
+    margin-top:12px;
+    font-size:17px;
+}
+
+/* =========================
+   INTRO
+========================= */
+
+.intro-grid{
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+    gap:35px;
+    align-items:stretch;
+}
+
+.text-card{
+    background:white;
+    padding:38px;
+    border-radius:18px;
+    box-shadow:0 8px 30px rgba(45,35,20,.08);
+    border:1px solid #e8dfd2;
+}
+
+.text-card p{
+    margin-bottom:18px;
+}
+
+.highlight-card{
+    background:#211d18;
+    color:white;
+    padding:38px;
+    border-radius:18px;
+    position:relative;
+    overflow:hidden;
+}
+
+.highlight-card::after{
+    content:"⚔";
+    position:absolute;
+    right:-15px;
+    bottom:-35px;
+    font-size:180px;
+    opacity:.08;
+}
+
+.highlight-card h3{
+    color:#e6a64c;
+    font-size:25px;
+    margin-bottom:20px;
+}
+
+.highlight-list{
+    list-style:none;
+}
+
+.highlight-list li{
+    padding:11px 0;
+    border-bottom:1px solid rgba(255,255,255,.13);
+}
+
+/* =========================
+   STAT CARDS
+========================= */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.stat{
+    background:white;
+    padding:28px 20px;
+    text-align:center;
+    border-radius:15px;
+    border-top:4px solid #b97929;
+    box-shadow:0 7px 25px rgba(0,0,0,.07);
+}
+
+.stat strong{
+    display:block;
+    font-size:30px;
+    color:#a8661f;
+}
+
+.stat span{
+    color:#625b52;
+}
+
+/* =========================
+   SHIVAJI PROFILE
+========================= */
+
+.profile-grid{
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:35px;
+    align-items:center;
+}
+
+.profile-image{
+    background:white;
+    border-radius:20px;
+    padding:15px;
+    box-shadow:0 12px 35px rgba(0,0,0,.12);
+}
+
+.profile-image img{
+    width:100%;
+    height:480px;
+    object-fit:contain;
+    background:#eee8df;
+    border-radius:14px;
+}
+
+.profile-content h3{
+    font-size:34px;
+    margin-bottom:5px;
+}
+
+.profile-title{
+    color:#b16c22;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.profile-content p{
+    margin-bottom:18px;
+}
+
+/* =========================
+   RULER CARDS
+========================= */
+
+.rulers{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.ruler-card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 28px rgba(0,0,0,.09);
+    border:1px solid #e7ded2;
+    transition:.3s;
+}
+
+.ruler-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.ruler-card img{
+    width:100%;
+    height:280px;
+    object-fit:contain;
+    background:#eee9e0;
+    padding:8px;
+}
+
+.ruler-info{
+    padding:24px;
+}
+
+.ruler-info h3{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+.ruler-info .period{
+    color:#b36c20;
+    font-weight:bold;
+    font-size:14px;
+    margin-bottom:12px;
+}
+
+/* =========================
+   ASHTA PRADHAN
+========================= */
+
+.ministers{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.minister{
+    background:#fff;
+    border-radius:14px;
+    padding:23px;
+    border-left:4px solid #b8782a;
+    box-shadow:0 6px 22px rgba(0,0,0,.06);
+}
+
+.minister h3{
+    font-size:20px;
+    margin-bottom:7px;
+}
+
+.minister p{
+    color:#625c54;
+    font-size:15px;
+}
+
+/* =========================
+   IMAGE FEATURE
+========================= */
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+}
+
+.feature-card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 28px rgba(0,0,0,.08);
+}
+
+.feature-card img{
+    width:100%;
+    height:310px;
+    object-fit:contain;
+    background:#eee8df;
+    padding:10px;
+}
+
+.feature-content{
+    padding:28px;
+}
+
+.feature-content h3{
+    font-size:27px;
+    margin-bottom:10px;
+}
+
+/* =========================
+   BATTLES
+========================= */
+
+.battles{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+.battle{
+    background:white;
+    padding:28px;
+    border-radius:16px;
+    border-left:5px solid #9e5e1c;
+    box-shadow:0 7px 25px rgba(0,0,0,.07);
+}
+
+.battle h3{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+.battle .date{
+    color:#b06c22;
+    font-weight:bold;
+    margin-bottom:12px;
+}
+
+/* =========================
+   MAP
+========================= */
+
+.map-box{
+    background:white;
+    padding:18px;
+    border-radius:20px;
+    box-shadow:0 10px 35px rgba(0,0,0,.1);
+}
+
+.map-box img{
+    width:100%;
+    max-height:620px;
+    object-fit:contain;
+    background:#eee8df;
+    border-radius:14px;
+}
+
+/* =========================
+   TIMELINE
+========================= */
+
+.timeline{
+    position:relative;
+    max-width:950px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    bottom:0;
+    width:3px;
+    background:#bd7a2c;
+    transform:translateX(-50%);
+}
+
+.timeline-item{
+    width:50%;
+    padding:20px 40px;
+    position:relative;
+}
+
+.timeline-item:nth-child(odd){
+    text-align:right;
+}
+
+.timeline-item:nth-child(even){
+    margin-left:50%;
+}
+
+.timeline-dot{
+    position:absolute;
+    top:27px;
+    width:17px;
+    height:17px;
+    background:#bd7a2c;
+    border-radius:50%;
+    border:4px solid #f6f2eb;
+}
+
+.timeline-item:nth-child(odd) .timeline-dot{
+    right:-9px;
+}
+
+.timeline-item:nth-child(even) .timeline-dot{
+    left:-9px;
+}
+
+.timeline-content{
+    background:white;
+    padding:22px;
+    border-radius:14px;
+    box-shadow:0 6px 20px rgba(0,0,0,.07);
+}
+
+.timeline-content strong{
+    color:#a5641e;
+}
+
+/* =========================
+   FACTS
+========================= */
+
+.facts{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+.fact{
+    background:white;
+    padding:22px 25px;
+    border-radius:14px;
+    box-shadow:0 6px 20px rgba(0,0,0,.06);
+}
+
+.fact span{
+    color:#a96820;
+    font-weight:bold;
+}
+
+/* =========================
+   QUIZ
+========================= */
+
+.quiz{
+    background:#211d18;
+    color:white;
+    border-radius:22px;
+    padding:45px;
+}
+
+.quiz h2{
+    color:#e3a24b;
+    margin-bottom:30px;
+}
+
+.question{
+    margin-bottom:28px;
+}
+
+.question h3{
+    margin-bottom:12px;
+}
+
+.options{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+.option{
+    background:#332d26;
+    border:1px solid #574b3e;
+    padding:12px 15px;
+    border-radius:9px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.option:hover{
+    background:#443a30;
+}
+
+.option.correct{
+    background:#285b38;
+}
+
+.option.wrong{
+    background:#713d38;
+}
+
+#score{
+    font-size:22px;
+    color:#e3a24b;
+    margin-top:25px;
+    font-weight:bold;
+}
+
+/* =========================
+   SOURCES
+========================= */
+
+.sources{
+    background:#eee7dc;
+}
+
+.sources-box{
+    background:white;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 7px 25px rgba(0,0,0,.06);
+}
+
+.sources-box ol{
+    padding-left:25px;
+}
+
+.sources-box li{
+    margin:8px 0;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#151515;
+    color:#ddd;
+    text-align:center;
+    padding:35px 20px;
+}
+
+footer strong{
+    color:#dfa044;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .nav-links{
+        gap:12px;
+        font-size:14px;
+    }
+
+    .intro-grid,
+    .profile-grid,
+    .feature-grid{
+        grid-template-columns:1fr;
+    }
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .rulers{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .ministers{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+@media(max-width:650px){
+
+    .navbar{
+        flex-direction:column;
+        padding:18px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero{
+        min-height:500px;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .stats,
+    .rulers,
+    .ministers,
+    .battles,
+    .facts,
+    .options{
+        grid-template-columns:1fr;
+    }
+
+    .timeline::before{
+        left:8px;
+    }
+
+    .timeline-item,
+    .timeline-item:nth-child(even){
+        width:100%;
+        margin-left:0;
+        text-align:left;
+        padding-left:35px;
+        padding-right:0;
+    }
+
+    .timeline-item:nth-child(odd) .timeline-dot,
+    .timeline-item:nth-child(even) .timeline-dot{
+        left:0;
+        right:auto;
+    }
+
+    .quiz{
+        padding:28px 20px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+<div class="navbar">
+
+<div class="logo">
+🏛️ Bharat History <span>Hub</span>
+</div>
+
+<nav class="nav-links">
+<a href="index.html">Home</a>
+<a href="home.html">Explore</a>
+<a href="medieval.html">Medieval</a>
+<a href="ancient.html">Ancient</a>
+</nav>
+
+</div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="eyebrow">
+MEDIEVAL & EARLY MODERN INDIA
+</div>
+
+<h1>
+Maratha <span>Empire</span>
+</h1>
+
+<p class="hero-subtitle">
+From the vision of Swarajya under Chhatrapati Shivaji Maharaj
+to the powerful Maratha Confederacy, the Marathas played a major
+role in the political history of the Indian subcontinent.
+</p>
+
+<div class="hero-meta">
+
+<div class="meta-box">
+📅 17th–19th Century
+</div>
+
+<div class="meta-box">
+🏰 Swarajya
+</div>
+
+<div class="meta-box">
+⚔️ Military Innovation
+</div>
+
+<div class="meta-box">
+👑 Chhatrapatis & Peshwas
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     INTRODUCTION
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Introduction</div>
+
+<h2>The Rise of Maratha Power</h2>
+
+<p>
+The Maratha political tradition emerged in the western Deccan
+and developed into one of the most influential powers in
+18th-century India.
+</p>
+
+</div>
+
+
+<div class="intro-grid">
+
+<div class="text-card">
+
+<p>
+The rise of Maratha power is closely associated with
+<strong>Chhatrapati Shivaji Maharaj</strong>, who established
+an independent kingdom in the western Deccan and promoted the
+idea of <strong>Swarajya</strong>.
+</p>
+
+<p>
+Shivaji developed a strong network of forts, an effective
+administrative structure and a highly mobile military system.
+His campaigns were particularly effective in the difficult
+terrain of the Western Ghats.
+</p>
+
+<p>
+After Shivaji's death, Maratha power passed through several
+phases. The eighteenth century saw the increasing political
+importance of the <strong>Peshwas</strong>, while Maratha
+chiefs expanded their influence across large parts of India.
+</p>
+
+<p>
+The later Maratha polity developed into a confederacy involving
+important houses such as the Scindias, Holkars, Gaekwads and
+Bhonsles.
+</p>
+
+</div>
+
+
+<div class="highlight-card">
+
+<h3>Why the Marathas Matter</h3>
+
+<ul class="highlight-list">
+
+<li>🏰 Extensive network of forts</li>
+
+<li>⚔️ Highly mobile military forces</li>
+
+<li>🌄 Effective use of Deccan terrain</li>
+
+<li>👑 Development of Swarajya</li>
+
+<li>🚢 Important naval initiatives</li>
+
+<li>📜 Distinct administrative institutions</li>
+
+<li>🗺️ Major political influence in 18th-century India</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     AT A GLANCE
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">At a Glance</div>
+
+<h2>Maratha Empire in Numbers & Ideas</h2>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<strong>1674</strong>
+<span>Shivaji's Coronation</span>
+</div>
+
+<div class="stat">
+<strong>Swarajya</strong>
+<span>Idea of Self-Rule</span>
+</div>
+
+<div class="stat">
+<strong>Peshwas</strong>
+<span>Major Political Leadership</span>
+</div>
+
+<div class="stat">
+<strong>Deccan</strong>
+<span>Core Region of Origin</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     SHIVAJI
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Founder & Vision</div>
+
+<h2>Chhatrapati Shivaji Maharaj</h2>
+
+</div>
+
+<div class="profile-grid">
+
+<div class="profile-image">
+
+<img src="images/shivaji-maharaj.jpg"
+alt="Chhatrapati Shivaji Maharaj">
+
+</div>
+
+
+<div class="profile-content">
+
+<h3>Shivaji Maharaj</h3>
+
+<div class="profile-title">
+Founder of an independent Maratha kingdom
+</div>
+
+<p>
+Shivaji was born in 1630 at Shivneri, according to the
+traditional chronology. He gradually built an independent
+political base in the western Deccan.
+</p>
+
+<p>
+His state-building efforts included the capture and construction
+of forts, organization of military forces, revenue administration
+and establishment of institutions for governance.
+</p>
+
+<p>
+In <strong>1674</strong>, Shivaji was formally crowned at
+Raigad. The coronation symbolized the establishment of an
+independent sovereign kingdom.
+</p>
+
+<p>
+His military methods included rapid movement, knowledge of
+mountain terrain and coordinated use of forts. His naval
+initiatives also reflected the strategic importance of the
+Konkan coast.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     SHIVAJI'S ADMINISTRATION
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Governance</div>
+
+<h2>Administration of Swarajya</h2>
+
+<p>
+Shivaji developed institutions to manage military affairs,
+revenue, justice, correspondence and foreign relations.
+</p>
+
+</div>
+
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<img src="images/maratha-fort.jpg"
+alt="Maratha Fort">
+
+<div class="feature-content">
+
+<h3>🏰 Fort Administration</h3>
+
+<p>
+Forts formed an important part of the Maratha military and
+administrative system. Hill forts provided defensive positions,
+storage facilities and strategic control over routes.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="feature-card">
+
+<img src="images/maratha-administration.jpg"
+alt="Maratha Administration">
+
+<div class="feature-content">
+
+<h3>📜 Revenue & Administration</h3>
+
+<p>
+Revenue collection was organized through officials and local
+administrative structures. Land assessment and collection
+were important elements of the state's finances.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     ASHTA PRADHAN
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Administration</div>
+
+<h2>Ashta Pradhan</h2>
+
+<p>
+The Ashta Pradhan was a council of important ministers associated
+with Shivaji's administration.
+</p>
+
+</div>
+
+
+<div class="ministers">
+
+<div class="minister">
+<h3>Peshwa</h3>
+<p>Prime minister and important coordinating official.</p>
+</div>
+
+<div class="minister">
+<h3>Amatya</h3>
+<p>Associated with finance and state accounts.</p>
+</div>
+
+<div class="minister">
+<h3>Mantri</h3>
+<p>Associated with records and court affairs.</p>
+</div>
+
+<div class="minister">
+<h3>Sumant</h3>
+<p>Associated with foreign affairs and diplomacy.</p>
+</div>
+
+<div class="minister">
+<h3>Senapati</h3>
+<p>Responsible for military organization and command.</p>
+</div>
+
+<div class="minister">
+<h3>Nyayadhish</h3>
+<p>Associated with judicial matters.</p>
+</div>
+
+<div class="minister">
+<h3>Panditrao</h3>
+<p>Associated with religious and charitable matters.</p>
+</div>
+
+<div class="minister">
+<h3>Amatya / Dabir</h3>
+<p>Ministerial responsibilities evolved with administrative needs.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     IMPORTANT RULERS
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Leadership</div>
+
+<h2>Important Maratha Leaders</h2>
+
+<p>
+The Maratha political system changed considerably after Shivaji,
+with Chhatrapatis and later Peshwas playing different roles.
+</p>
+
+</div>
+
+
+<div class="rulers">
+
+
+<div class="ruler-card">
+
+<img src="images/shivaji-maharaj.jpg"
+alt="Shivaji Maharaj">
+
+<div class="ruler-info">
+
+<h3>Chhatrapati Shivaji Maharaj</h3>
+
+<div class="period">1630–1680</div>
+
+<p>
+Established an independent Maratha kingdom and was crowned
+at Raigad in 1674.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="ruler-card">
+
+<img src="images/sambhaji-maharaj.jpg"
+alt="Sambhaji Maharaj">
+
+<div class="ruler-info">
+
+<h3>Chhatrapati Sambhaji Maharaj</h3>
+
+<div class="period">1681–1689</div>
+
+<p>
+Succeeded Shivaji and continued resistance against the Mughal
+Empire during a period of intense conflict.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="ruler-card">
+
+<img src="images/rajaram-maharaj.jpg"
+alt="Rajaram Maharaj">
+
+<div class="ruler-info">
+
+<h3>Chhatrapati Rajaram</h3>
+
+<div class="period">1689–1700</div>
+
+<p>
+Led the Maratha resistance during the later phase of the
+Mughal-Maratha conflict.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="ruler-card">
+
+<img src="images/tarabai.jpg"
+alt="Tarabai">
+
+<div class="ruler-info">
+
+<h3>Maharani Tarabai</h3>
+
+<div class="period">18th Century</div>
+
+<p>
+Played a major leadership role in continuing Maratha resistance
+during the Mughal-Maratha wars.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="ruler-card">
+
+<img src="images/shahu-maharaj.jpg"
+alt="Shahu Maharaj">
+
+<div class="ruler-info">
+
+<h3>Chhatrapati Shahu</h3>
+
+<div class="period">1708–1749</div>
+
+<p>
+His reign saw the growing political importance of the Peshwas.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="ruler-card">
+
+<img src="images/bajirao-i.jpg"
+alt="Bajirao I">
+
+<div class="ruler-info">
+
+<h3>Peshwa Bajirao I</h3>
+
+<div class="period">1720–1740</div>
+
+<p>
+Expanded Maratha influence across northern and central India
+through a series of campaigns.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     MILITARY
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Military System</div>
+
+<h2>Warfare, Forts & Mobility</h2>
+
+<p>
+Maratha military organization combined cavalry, infantry,
+fortifications and knowledge of regional geography.
+</p>
+
+</div>
+
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<img src="images/maratha-army.jpg"
+alt="Maratha Army">
+
+<div class="feature-content">
+
+<h3>⚔️ Mobile Warfare</h3>
+
+<p>
+Fast-moving cavalry and knowledge of terrain allowed Maratha
+forces to conduct rapid campaigns over long distances.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="feature-card">
+
+<img src="images/maratha-forts.jpg"
+alt="Maratha Forts">
+
+<div class="feature-content">
+
+<h3>🏰 Fort Network</h3>
+
+<p>
+Forts such as Raigad, Pratapgad, Sinhagad and Rajgad became
+important military and political centres.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     NAVY
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Maritime Power</div>
+
+<h2>The Maratha Navy</h2>
+
+</div>
+
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<img src="images/maratha-navy.jpg"
+alt="Maratha Navy">
+
+<div class="feature-content">
+
+<h3>🚢 Naval Development</h3>
+
+<p>
+The Marathas developed naval forces to protect coastal interests
+and challenge maritime powers operating along the western coast.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="feature-card">
+
+<img src="images/sindhudurg-fort.jpg"
+alt="Sindhudurg Fort">
+
+<div class="feature-content">
+
+<h3>🌊 Sindhudurg</h3>
+
+<p>
+Sindhudurg, built during Shivaji's reign, represents the
+importance of coastal fortifications in Maratha strategy.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     IMPORTANT BATTLES
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Military History</div>
+
+<h2>Important Battles & Conflicts</h2>
+
+</div>
+
+
+<div class="battles">
+
+<div class="battle">
+
+<h3>Battle of Pratapgad</h3>
+
+<div class="date">1659</div>
+
+<p>
+The conflict between Shivaji and Afzal Khan became an important
+episode in the early expansion of Shivaji's power.
+</p>
+
+</div>
+
+
+<div class="battle">
+
+<h3>Battle of Surat</h3>
+
+<div class="date">1664</div>
+
+<p>
+Shivaji's attack on Surat demonstrated the mobility of Maratha
+forces and targeted an important commercial centre.
+</p>
+
+</div>
+
+
+<div class="battle">
+
+<h3>Battle of Sinhagad</h3>
+
+<div class="date">1670</div>
+
+<p>
+The capture of Kondhana, later known as Sinhagad, became one of
+the memorable episodes of the Maratha struggle.
+</p>
+
+</div>
+
+
+<div class="battle">
+
+<h3>Battle of Salher</h3>
+
+<div class="date">1672</div>
+
+<p>
+The Marathas achieved an important victory against Mughal forces
+at Salher.
+</p>
+
+</div>
+
+
+<div class="battle">
+
+<h3>Battle of Palkhed</h3>
+
+<div class="date">1728</div>
+
+<p>
+Bajirao I's campaign against the Nizam demonstrated the
+effectiveness of rapid Maratha military movement.
+</p>
+
+</div>
+
+
+<div class="battle">
+
+<h3>Third Battle of Panipat</h3>
+
+<div class="date">1761</div>
+
+<p>
+The Marathas fought Ahmad Shah Durrani's forces in one of the
+major battles of eighteenth-century India.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     MARATHA MAP
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Geography</div>
+
+<h2>Maratha Expansion</h2>
+
+<p>
+Maratha influence expanded far beyond the western Deccan during
+the eighteenth century.
+</p>
+
+</div>
+
+
+<div class="map-box">
+
+<img src="images/maratha-map.jpg"
+alt="Map of Maratha Empire">
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     PESHWA PERIOD
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">18th Century</div>
+
+<h2>The Age of the Peshwas</h2>
+
+</div>
+
+
+<div class="text-card">
+
+<p>
+After the accession of Chhatrapati Shahu, the office of the
+Peshwa became increasingly important in the Maratha political
+system.
+</p>
+
+<p>
+<strong>Baji Rao I</strong> expanded Maratha influence into
+Malwa and towards the northern parts of India. His successor,
+<strong>Balaji Baji Rao</strong>, presided over a period of
+further expansion before the setback at Panipat in 1761.
+</p>
+
+<p>
+During the later eighteenth century, the Maratha polity operated
+increasingly as a confederacy of powerful regional houses.
+The Scindias, Holkars, Gaekwads and Bhonsles became important
+centres of political power.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CONFEDERACY
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Political Structure</div>
+
+<h2>The Maratha Confederacy</h2>
+
+</div>
+
+
+<div class="rulers">
+
+
+<div class="ruler-card">
+
+<img src="images/scindia.jpg"
+alt="Scindia">
+
+<div class="ruler-info">
+
+<h3>Scindias</h3>
+
+<p>
+The Scindia family became a major political power based in
+central and northern India.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="ruler-card">
+
+<img src="images/holkar.jpg"
+alt="Holkar">
+
+<div class="ruler-info">
+
+<h3>Holkars</h3>
+
+<p>
+The Holkar house became an important centre of Maratha power
+in Malwa.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="ruler-card">
+
+<img src="images/gaekwad.jpg"
+alt="Gaekwad">
+
+<div class="ruler-info">
+
+<h3>Gaekwads</h3>
+
+<p>
+The Gaekwad family established strong political influence
+in Gujarat.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     PANIPAT
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Turning Point</div>
+
+<h2>Third Battle of Panipat — 1761</h2>
+
+</div>
+
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<img src="images/panipat-1761.jpg"
+alt="Third Battle of Panipat">
+
+<div class="feature-content">
+
+<h3>⚔️ A Major Conflict</h3>
+
+<p>
+The Maratha army under Sadashivrao Bhau confronted the forces
+of Ahmad Shah Durrani at Panipat on 14 January 1761.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="text-card">
+
+<p>
+The battle resulted in a major Maratha defeat and substantial
+loss of manpower among the forces involved.
+</p>
+
+<p>
+However, the defeat did not end Maratha political activity.
+Maratha power was reorganized during the following decades,
+and the confederacy continued to be an important force in
+Indian politics.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     DECLINE
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Later History</div>
+
+<h2>Decline of Maratha Political Power</h2>
+
+</div>
+
+
+<div class="text-card">
+
+<p>
+The late eighteenth and early nineteenth centuries were marked
+by internal political competition, changing alliances and
+increasing British influence.
+</p>
+
+<p>
+The Maratha-British conflicts resulted in major changes in the
+political balance of the Indian subcontinent.
+</p>
+
+<p>
+The <strong>Third Anglo-Maratha War (1817–1818)</strong>
+ended the Peshwa's political authority and marked the end of
+Maratha dominance as a major imperial power.
+</p>
+
+<p>
+Several Maratha princely states survived under British
+paramountcy, but the earlier political structure had
+fundamentally changed.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     TIMELINE
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Chronology</div>
+
+<h2>Maratha Empire Timeline</h2>
+
+</div>
+
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<strong>1630</strong>
+
+<h3>Birth of Shivaji</h3>
+
+<p>
+Shivaji is traditionally dated to 1630 at Shivneri.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<strong>1645</strong>
+
+<h3>Early Swarajya Activity</h3>
+
+<p>
+Shivaji's early political activities developed around the
+western Deccan.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<strong>1659</strong>
+
+<h3>Pratapgad</h3>
+
+<p>
+The conflict with Afzal Khan became a major episode in
+Shivaji's rise.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<strong>1664</strong>
+
+<h3>Surat Campaign</h3>
+
+<p>
+Maratha forces attacked the important commercial centre of
+Surat.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<strong>1674</strong>
+
+<h3>Coronation at Raigad</h3>
+
+<p>
+Shivaji was formally crowned Chhatrapati.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<strong>1680</strong>
+
+<h3>Death of Shivaji</h3>
+
+<p>
+Shivaji died at Raigad, after which the Maratha state entered
+a new phase.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<strong>1708</strong>
+
+<h3>Shahu's Reign</h3>
+
+<p>
+Shahu became Chhatrapati and the Peshwas gained increasing
+political importance.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<strong>1720</strong>
+
+<h3>Bajirao I Becomes Peshwa</h3>
+
+<p>
+Bajirao I began a period of major Maratha expansion.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<strong>1761</strong>
+
+<h3>Third Battle of Panipat</h3>
+
+<p>
+Maratha forces suffered a major defeat against Ahmad Shah Durrani.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-content">
+
+<strong>1817–1818</strong>
+
+<h3>Third Anglo-Maratha War</h3>
+
+<p>
+The Peshwa's political authority ended after the conflict
+with the British.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     QUICK FACTS
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">Quick Revision</div>
+
+<h2>Important Facts</h2>
+
+</div>
+
+
+<div class="facts">
+
+<div class="fact">
+<span>Founder associated with:</span>
+Chhatrapati Shivaji Maharaj
+</div>
+
+<div class="fact">
+<span>Capital centres:</span>
+Raigad and later Pune became important political centres.
+</div>
+
+<div class="fact">
+<span>Famous system:</span>
+Ashta Pradhan
+</div>
+
+<div class="fact">
+<span>Important fort:</span>
+Raigad
+</div>
+
+<div class="fact">
+<span>Major 18th-century office:</span>
+Peshwa
+</div>
+
+<div class="fact">
+<span>Major turning point:</span>
+Third Battle of Panipat, 1761
+</div>
+
+<div class="fact">
+<span>Major naval fort:</span>
+Sindhudurg
+</div>
+
+<div class="fact">
+<span>End of Peshwa authority:</span>
+1818
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     QUIZ
+========================= -->
+
+<section>
+
+<div class="container">
+
+<div class="quiz">
+
+<h2>🧠 Test Your Knowledge</h2>
+
+
+<div class="question">
+
+<h3>1. Who was crowned at Raigad in 1674?</h3>
+
+<div class="options">
+
+<div class="option" onclick="answer(this,false)">Bajirao I</div>
+
+<div class="option" onclick="answer(this,true)">Shivaji Maharaj</div>
+
+<div class="option" onclick="answer(this,false)">Shahu Maharaj</div>
+
+<div class="option" onclick="answer(this,false)">Sambhaji Maharaj</div>
+
+</div>
+
+</div>
+
+
+<div class="question">
+
+<h3>2. What was the name of Shivaji's council of ministers?</h3>
+
+<div class="options">
+
+<div class="option" onclick="answer(this,true)">Ashta Pradhan</div>
+
+<div class="option" onclick="answer(this,false)">Navaratna</div>
+
+<div class="option" onclick="answer(this,false)">Diwan-i-Khas</div>
+
+<div class="option" onclick="answer(this,false)">Mansabdari</div>
+
+</div>
+
+</div>
+
+
+<div class="question">
+
+<h3>3. The Third Battle of Panipat took place in:</h3>
+
+<div class="options">
+
+<div class="option" onclick="answer(this,false)">1757</div>
+
+<div class="option" onclick="answer(this,true)">1761</div>
+
+<div class="option" onclick="answer(this,false)">1775</div>
+
+<div class="option" onclick="answer(this,false)">1818</div>
+
+</div>
+
+</div>
+
+
+<div class="question">
+
+<h3>4. Who became an important Peshwa in 1720?</h3>
+
+<div class="options">
+
+<div class="option" onclick="answer(this,true)">Bajirao I</div>
+
+<div class="option" onclick="answer(this,false)">Balaji Vishwanath</div>
+
+<div class="option" onclick="answer(this,false)">Madhavrao I</div>
+
+<div class="option" onclick="answer(this,false)">Nana Phadnavis</div>
+
+</div>
+
+</div>
+
+
+<div class="question">
+
+<h3>5. Which fort is associated with Shivaji's coronation?</h3>
+
+<div class="options">
+
+<div class="option" onclick="answer(this,false)">Sinhagad</div>
+
+<div class="option" onclick="answer(this,false)">Pratapgad</div>
+
+<div class="option" onclick="answer(this,true)">Raigad</div>
+
+<div class="option" onclick="answer(this,false)">Sindhudurg</div>
+
+</div>
+
+</div>
+
+
+<div id="score">
+Score: 0 / 5
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     SOURCES
+========================= -->
+
+<section class="sources">
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="small-title">References</div>
+
+<h2>Sources for Further Study</h2>
+
+</div>
+
+
+<div class="sources-box">
+
+<ol>
+
+<li>NCERT History Textbooks</li>
+
+<li>Ministry of Culture, Government of India</li>
+
+<li>Archaeological Survey of India</li>
+
+<li>State Board History Textbooks</li>
+
+<li>Jadunath Sarkar — Shivaji and His Times</li>
+
+<li>Standard works on Maratha history and the Peshwa period</li>
+
+<li>Historical inscriptions, archival records and museum resources</li>
+
+</ol>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+<p>
+<strong>🇮🇳 Bharat History Hub</strong>
+</p>
+
+<p>
+Explore India's past. Understand its history.
+</p>
+
+<p>
+© 2026 Bharat History Hub
+</p>
+
+</footer>
+
+
+<script>
+
+let score = 0;
+
+let answered = 0;
+
+function answer(element, correct){
+
+    if(element.parentElement.dataset.done === "true"){
+        return;
+    }
+
+    element.parentElement.dataset.done = "true";
+
+    answered++;
+
+    if(correct){
+
+        element.classList.add("correct");
+
+        score++;
+
+    }else{
+
+        element.classList.add("wrong");
+
+    }
+
+    document.getElementById("score").innerText =
+        "Score: " + score + " / 5";
+
+}
+
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

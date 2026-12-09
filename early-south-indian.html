@@ -1,0 +1,1422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Early South Indian Kingdoms | Bharat History Hub</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f5f1e8;
+            color: #263238;
+            line-height: 1.7;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #092433;
+            color: white;
+            padding: 14px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #d99a28;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #e5a72c;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 440px;
+            background:
+                linear-gradient(rgba(4,24,35,0.48), rgba(4,24,35,0.68)),
+                url("images/early-south-indian-hero.jpg") center/cover;
+            display: flex;
+            align-items: center;
+            padding: 50px 7%;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero-small {
+            color: #e5a72c;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 67px);
+            line-height: 1.05;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .date {
+            color: #f0c46a;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* MAIN */
+        .container {
+            width: 92%;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        section {
+            margin: 45px 0;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #17384b;
+            font-size: 28px;
+            margin-bottom: 22px;
+            border-left: 5px solid #c98227;
+            padding-left: 12px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            padding: 25px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            border: 1px solid #e4ddd0;
+        }
+
+        .card p {
+            margin-bottom: 13px;
+        }
+
+        /* ABOUT */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 25px;
+        }
+
+        .why-box {
+            background: #fff3df;
+            border: 1px solid #e3ad68;
+        }
+
+        .why-box h3 {
+            color: #8c4d17;
+            margin-bottom: 10px;
+        }
+
+        /* GLANCE */
+        .glance {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .glance-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border-top: 4px solid #b86b1b;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+        }
+
+        .glance-card strong {
+            display: block;
+            color: #8a4b18;
+            margin-bottom: 5px;
+        }
+
+        /* KINGDOM GRID */
+        .kingdom-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .kingdom-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+            border: 1px solid #e4ddd0;
+            transition: transform 0.25s ease;
+        }
+
+        .kingdom-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .kingdom-card img {
+            width: 100%;
+            height: 225px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .kingdom-content {
+            padding: 18px;
+        }
+
+        .kingdom-content h3 {
+            color: #17384b;
+            margin-bottom: 7px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #fff0d7;
+            color: #8a4b18;
+            padding: 3px 9px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 9px;
+        }
+
+        /* TWO COLUMN */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        /* THREE COLUMN */
+        .three-column {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 9px;
+        }
+
+        /* KINGDOM DETAILS */
+        .detail-card {
+            background: white;
+            border-radius: 14px;
+            padding: 25px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            border-top: 5px solid #b86b1b;
+        }
+
+        .detail-card h2 {
+            color: #17384b;
+            margin-bottom: 12px;
+        }
+
+        .detail-card h3 {
+            color: #8a4b18;
+            margin-top: 18px;
+            margin-bottom: 7px;
+        }
+
+        /* TRADE */
+        .trade-box {
+            background: #fff7e9;
+            border: 1px solid #e4bd82;
+            border-radius: 14px;
+            padding: 25px;
+        }
+
+        /* IMAGE CARDS */
+        .site-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+        }
+
+        .site-card img {
+            width: 100%;
+            height: 235px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .site-card-content {
+            padding: 18px;
+        }
+
+        .site-card h3 {
+            color: #17384b;
+            margin-bottom: 7px;
+        }
+
+        /* MAP */
+        .map-box {
+            background: white;
+            padding: 15px;
+            border-radius: 14px;
+            box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+        }
+
+        .map-box img {
+            width: 100%;
+            max-height: 520px;
+            object-fit: contain;
+            display: block;
+            background: #eee9df;
+            border-radius: 10px;
+        }
+
+        /* TIMELINE */
+        .timeline {
+            background: #092433;
+            color: white;
+            padding: 28px;
+            border-radius: 14px;
+        }
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 105px 25px 1fr;
+            gap: 12px;
+            margin-bottom: 20px;
+            align-items: start;
+        }
+
+        .timeline-year {
+            color: #e6a62e;
+            font-weight: bold;
+        }
+
+        .dot {
+            width: 13px;
+            height: 13px;
+            border-radius: 50%;
+            background: #e6a62e;
+            margin-top: 7px;
+        }
+
+        /* FACTS */
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .fact {
+            background: white;
+            padding: 17px;
+            border-radius: 10px;
+            border-left: 4px solid #d28a26;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        /* QUIZ */
+        .quiz {
+            background: white;
+            padding: 28px;
+            border-radius: 14px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .question {
+            margin-bottom: 23px;
+        }
+
+        .question h3 {
+            margin-bottom: 10px;
+            color: #17384b;
+        }
+
+        .question label {
+            display: block;
+            padding: 7px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        .question label:hover {
+            background: #f4eee3;
+        }
+
+        .submit-btn {
+            background: #8d4d17;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .submit-btn:hover {
+            background: #693810;
+        }
+
+        #quizResult {
+            margin-top: 18px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* BACK */
+        .back-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #8d4d17;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 7px;
+            font-weight: bold;
+            margin: 15px 0 40px;
+        }
+
+        .back-btn:hover {
+            background: #693810;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #092433;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+
+        footer span {
+            color: #e5a72c;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 950px) {
+
+            .about-grid,
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .kingdom-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .glance {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .three-column,
+            .facts {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 14px;
+            }
+
+            .hero {
+                min-height: 390px;
+                padding: 35px 6%;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .kingdom-grid,
+            .glance,
+            .three-column,
+            .facts {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-item {
+                grid-template-columns: 75px 20px 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">
+        🏛️ Bharat History <span>Hub</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="ancient.html">Ancient India</a>
+        <a href="test.html">Test</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-small">
+            ANCIENT INDIA
+        </div>
+
+        <h1>
+            Early South Indian Kingdoms
+        </h1>
+
+        <p>
+            The rise of powerful dynasties in the southern peninsula
+        </p>
+
+        <div class="date">
+            c. 300 BCE – 750 CE
+        </div>
+
+    </div>
+
+</header>
+
+
+<main class="container">
+
+
+<!-- ABOUT -->
+<section>
+
+    <h2 class="section-title">
+        🏛️ About the Early South Indian Kingdoms
+    </h2>
+
+    <div class="about-grid">
+
+        <div class="card">
+
+            <p>
+                Early South India was home to several important
+                kingdoms and dynasties that shaped the political,
+                economic and cultural history of the southern
+                peninsula.
+            </p>
+
+            <p>
+                The <strong>Cheras, Cholas and Pandyas</strong> are
+                mentioned in early Tamil traditions and Sangam
+                literature, while the <strong>Pallavas</strong>
+                later became a major power in northern Tamil Nadu
+                and neighbouring regions.
+            </p>
+
+            <p>
+                These kingdoms were closely connected with agriculture,
+                trade, ports, literature, religion, art and temple
+                traditions.
+            </p>
+
+        </div>
+
+
+        <div class="card why-box">
+
+            <h3>
+                ⭐ Why are they important?
+            </h3>
+
+            <ul>
+                <li>Developed powerful regional kingdoms.</li>
+                <li>Encouraged maritime trade.</li>
+                <li>Supported Tamil literature and culture.</li>
+                <li>Developed important temple traditions.</li>
+                <li>Maintained contacts with foreign regions.</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAJOR KINGDOMS -->
+<section>
+
+    <h2 class="section-title">
+        👑 Major Kingdoms
+    </h2>
+
+    <div class="glance">
+
+        <div class="glance-card">
+            <strong>⚔️ Chera</strong>
+            Western and southwestern regions,
+            especially the Kerala area.
+        </div>
+
+        <div class="glance-card">
+            <strong>🐘 Chola</strong>
+            Kaveri region and parts of
+            the Tamil country.
+        </div>
+
+        <div class="glance-card">
+            <strong>🐟 Pandya</strong>
+            Southern Tamil Nadu,
+            with Madurai as an important centre.
+        </div>
+
+        <div class="glance-card">
+            <strong>🏛️ Pallava</strong>
+            Northern Tamil Nadu and
+            southern Andhra regions.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- KINGDOM CARDS -->
+<section>
+
+    <h2 class="section-title">
+        🏺 The Kingdoms
+    </h2>
+
+    <div class="kingdom-grid">
+
+
+        <!-- CHERA -->
+        <div class="kingdom-card">
+
+            <img
+                src="images/chera.jpg"
+                alt="Chera Kingdom"
+            >
+
+            <div class="kingdom-content">
+
+                <span class="tag">WESTERN SOUTH INDIA</span>
+
+                <h3>⚔️ Cheras</h3>
+
+                <p>
+                    The Cheras were associated with the western
+                    and southwestern parts of the peninsula,
+                    particularly the Kerala region.
+                </p>
+
+                <p>
+                    Their prosperity was closely connected with
+                    maritime trade and the export of spices and
+                    other valuable goods.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- CHOLA -->
+        <div class="kingdom-card">
+
+            <img
+                src="images/chola.jpg"
+                alt="Chola Kingdom"
+            >
+
+            <div class="kingdom-content">
+
+                <span class="tag">KAVERI REGION</span>
+
+                <h3>🐘 Cholas</h3>
+
+                <p>
+                    The Cholas were an important Tamil dynasty
+                    associated with the Kaveri region.
+                </p>
+
+                <p>
+                    Early Chola traditions are preserved in
+                    Sangam literature, while the later Cholas
+                    developed one of the largest South Indian
+                    empires.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PANDYA -->
+        <div class="kingdom-card">
+
+            <img
+                src="images/pandya.jpg"
+                alt="Pandya Kingdom"
+            >
+
+            <div class="kingdom-content">
+
+                <span class="tag">SOUTHERN TAMIL NADU</span>
+
+                <h3>🐟 Pandyas</h3>
+
+                <p>
+                    The Pandyas ruled the southern part of the
+                    Tamil country and were closely associated
+                    with Madurai.
+                </p>
+
+                <p>
+                    They were known for trade, pearls, literature
+                    and their contribution to Tamil culture.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PALLAVA -->
+        <div class="kingdom-card">
+
+            <img
+                src="images/pallava.jpg"
+                alt="Pallava Kingdom"
+            >
+
+            <div class="kingdom-content">
+
+                <span class="tag">NORTHERN TAMIL NADU</span>
+
+                <h3>🏛️ Pallavas</h3>
+
+                <p>
+                    The Pallavas became a major power in northern
+                    Tamil Nadu and parts of southern Andhra Pradesh.
+                </p>
+
+                <p>
+                    They are particularly famous for their
+                    rock-cut architecture and monumental temples.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CHERA & PANDYA -->
+<section>
+
+    <div class="two-column">
+
+        <div class="detail-card">
+
+            <h2>⚔️ Chera Kingdom</h2>
+
+            <p>
+                The Cheras controlled parts of the western coast
+                and the Kerala region. Their geographical position
+                helped them participate in maritime trade.
+            </p>
+
+            <h3>🌊 Trade</h3>
+
+            <p>
+                Ports such as Muziris are associated with long-distance
+                trade with the Roman world and other regions.
+            </p>
+
+            <h3>📚 Culture</h3>
+
+            <p>
+                Chera rulers and chiefs appear in early Tamil
+                literary traditions and Sangam literature.
+            </p>
+
+        </div>
+
+
+        <div class="detail-card">
+
+            <h2>🐟 Pandya Kingdom</h2>
+
+            <p>
+                The Pandyas were based in southern Tamil Nadu,
+                with Madurai becoming an important political and
+                cultural centre.
+            </p>
+
+            <h3>💎 Economy</h3>
+
+            <p>
+                The region was famous for pearl fisheries,
+                agriculture and maritime trade.
+            </p>
+
+            <h3>📚 Literature</h3>
+
+            <p>
+                The Pandya region played an important role in the
+                development and patronage of Tamil literary culture.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CHOLA & PALLAVA -->
+<section>
+
+    <div class="two-column">
+
+        <div class="detail-card">
+
+            <h2>🐘 Chola Kingdom</h2>
+
+            <p>
+                The Cholas were one of the major Tamil powers.
+                The Kaveri region became an important centre of
+                agriculture and political activity.
+            </p>
+
+            <h3>🌾 Agriculture</h3>
+
+            <p>
+                The fertile Kaveri delta supported intensive
+                agriculture and helped sustain powerful states.
+            </p>
+
+            <h3>🏯 Architecture</h3>
+
+            <p>
+                The later Cholas became famous for monumental
+                temples and bronze sculpture, especially the
+                tradition associated with Nataraja.
+            </p>
+
+        </div>
+
+
+        <div class="detail-card">
+
+            <h2>🏛️ Pallava Kingdom</h2>
+
+            <p>
+                The Pallavas became a major political power in
+                northern Tamil Nadu and neighbouring areas.
+            </p>
+
+            <h3>🏯 Architecture</h3>
+
+            <p>
+                Pallava rulers supported rock-cut and structural
+                temple architecture.
+            </p>
+
+            <h3>📍 Important Centre</h3>
+
+            <p>
+                Kanchipuram was an important Pallava political,
+                religious and cultural centre.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TRADE -->
+<section>
+
+    <h2 class="section-title">
+        🌊 Trade & Maritime Economy
+    </h2>
+
+    <div class="trade-box">
+
+        <p>
+            South Indian kingdoms benefited from their position
+            along important land and maritime routes.
+        </p>
+
+        <ul>
+
+            <li>
+                Trade connected South India with the Roman world,
+                Southeast Asia and other regions.
+            </li>
+
+            <li>
+                Ports played an important role in the movement
+                of spices, pearls, textiles and other goods.
+            </li>
+
+            <li>
+                Maritime connections encouraged cultural as well
+                as economic exchange.
+            </li>
+
+            <li>
+                Agriculture remained an important foundation of
+                the regional economy.
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- CULTURE -->
+<section>
+
+    <h2 class="section-title">
+        🎨 Culture & Contributions
+    </h2>
+
+    <div class="three-column">
+
+
+        <div class="site-card">
+
+            <img
+                src="images/south-indian-temple.jpg"
+                alt="South Indian Temple Architecture"
+            >
+
+            <div class="site-card-content">
+
+                <h3>🏯 Temple Architecture</h3>
+
+                <p>
+                    South Indian rulers supported the development
+                    of rock-cut and structural temple traditions.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="site-card">
+
+            <img
+                src="images/south-indian-art.jpg"
+                alt="South Indian Art"
+            >
+
+            <div class="site-card-content">
+
+                <h3>🎨 Art & Sculpture</h3>
+
+                <p>
+                    Sculpture and religious art became important
+                    expressions of South Indian cultural traditions.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="site-card">
+
+            <img
+                src="images/tamil-literature.jpg"
+                alt="Tamil Literature"
+            >
+
+            <div class="site-card-content">
+
+                <h3>📚 Tamil Literature</h3>
+
+                <p>
+                    Sangam literature provides valuable information
+                    about early Tamil society, rulers, warfare,
+                    trade and culture.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SANGAM -->
+<section>
+
+    <h2 class="section-title">
+        📜 Sangam Literature
+    </h2>
+
+    <div class="card">
+
+        <p>
+            Sangam literature is one of the most important sources
+            for understanding early Tamil society and the kingdoms
+            of the southern peninsula.
+        </p>
+
+        <p>
+            It contains references to kings, chiefs, warriors,
+            poets, traders, agriculture, warfare and everyday life.
+        </p>
+
+        <p>
+            The Chera, Chola and Pandya traditions are particularly
+            prominent in this literary heritage.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- MAP -->
+<section>
+
+    <h2 class="section-title">
+        🗺️ Early South Indian Kingdoms — Map
+    </h2>
+
+    <div class="map-box">
+
+        <img
+            src="images/early-south-indian-map.jpg"
+            alt="Map of Early South Indian Kingdoms"
+        >
+
+    </div>
+
+</section>
+
+
+<!-- TIMELINE -->
+<section>
+
+    <h2 class="section-title">
+        ⏳ Timeline
+    </h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                c. 3rd BCE
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Chola and Pandya kingdoms are known from
+                Ashokan references; early southern polities
+                were already established.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                Early CE
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Chera, Chola and Pandya kingdoms flourish
+                in the wider Sangam-age cultural environment.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                4th–6th CE
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                New regional powers emerge and the political
+                landscape of South India changes.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                6th–7th CE
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                Pallava power becomes prominent in northern
+                Tamil Nadu and Kanchipuram develops as an
+                important centre.
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                7th–8th CE
+            </div>
+
+            <div class="dot"></div>
+
+            <div>
+                South Indian political and cultural traditions
+                continue to develop, preparing the ground for
+                later medieval kingdoms.
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUICK FACTS -->
+<section>
+
+    <h2 class="section-title">
+        💡 Quick Facts
+    </h2>
+
+    <div class="facts">
+
+        <div class="fact">
+            <strong>1.</strong>
+            Chera, Chola and Pandya traditions are associated
+            with early Tamil history.
+        </div>
+
+        <div class="fact">
+            <strong>2.</strong>
+            Madurai was an important Pandya centre.
+        </div>
+
+        <div class="fact">
+            <strong>3.</strong>
+            Kanchipuram became an important Pallava centre.
+        </div>
+
+        <div class="fact">
+            <strong>4.</strong>
+            Maritime trade connected South India with distant regions.
+        </div>
+
+        <div class="fact">
+            <strong>5.</strong>
+            Sangam literature is an important source for early
+            Tamil history.
+        </div>
+
+        <div class="fact">
+            <strong>6.</strong>
+            South India developed distinctive traditions of
+            temple architecture and sculpture.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUIZ -->
+<section>
+
+    <h2 class="section-title">
+        📝 Test Your Knowledge
+    </h2>
+
+    <div class="quiz">
+
+
+        <div class="question">
+
+            <h3>
+                1. Which kingdom was associated with Madurai?
+            </h3>
+
+            <label>
+                <input type="radio" name="q1" value="a">
+                Chera
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="b">
+                Pandya
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="c">
+                Pallava
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>
+                2. Which city was an important Pallava centre?
+            </h3>
+
+            <label>
+                <input type="radio" name="q2" value="a">
+                Kanchipuram
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="b">
+                Madurai
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="c">
+                Pataliputra
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>
+                3. Which literary tradition is important for early
+                Tamil history?
+            </h3>
+
+            <label>
+                <input type="radio" name="q3" value="a">
+                Sangam literature
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="b">
+                Arthashastra
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="c">
+                Rajatarangini
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>
+                4. Which kingdom was closely associated with the
+                western Kerala region?
+            </h3>
+
+            <label>
+                <input type="radio" name="q4" value="a">
+                Chera
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="b">
+                Chola
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="c">
+                Pallava
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>
+                5. What was an important feature of South Indian
+                economic life?
+            </h3>
+
+            <label>
+                <input type="radio" name="q5" value="a">
+                Maritime trade
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="b">
+                Arctic hunting
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="c">
+                Desert caravan trade only
+            </label>
+
+        </div>
+
+
+        <button class="submit-btn" onclick="checkQuiz()">
+            Submit Quiz
+        </button>
+
+        <div id="quizResult"></div>
+
+    </div>
+
+</section>
+
+
+<!-- BACK -->
+<a href="ancient.html" class="back-btn">
+    ← Back to Ancient India
+</a>
+
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+    © 2026 <span>Bharat History Hub</span> |
+    Indian History Learning Project
+
+</footer>
+
+
+<script>
+
+function checkQuiz() {
+
+    const answers = {
+        q1: "b",
+        q2: "a",
+        q3: "a",
+        q4: "a",
+        q5: "a"
+    };
+
+    let score = 0;
+    let attempted = 0;
+
+    for (let question in answers) {
+
+        const selected = document.querySelector(
+            'input[name="' + question + '"]:checked'
+        );
+
+        if (selected) {
+
+            attempted++;
+
+            if (selected.value === answers[question]) {
+                score++;
+            }
+
+        }
+
+    }
+
+    const result = document.getElementById("quizResult");
+
+    if (attempted < 5) {
+
+        result.innerHTML =
+            "⚠️ Please answer all 5 questions first.";
+
+        return;
+    }
+
+    result.innerHTML =
+        "🎉 Your Score: " + score + " / 5";
+
+}
+
+</script>
+
+</body>
+</html>

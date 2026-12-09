@@ -1,0 +1,1547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bahmani Sultanate | Bharat History Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+
+        /* ================================
+           BAHMANI SULTANATE - UNIQUE THEME
+        ================================= */
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f5efe3;
+            color: #252525;
+            line-height: 1.7;
+        }
+
+        /* NAVBAR */
+
+        .bahmani-nav {
+            background: #17120f;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,.25);
+        }
+
+        .brand {
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        .brand span {
+            color: #d79a32;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            color: #d79a32;
+        }
+
+        /* HERO */
+
+        .bahmani-hero {
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            padding: 70px 8%;
+            background:
+                linear-gradient(rgba(20,14,10,.78), rgba(20,14,10,.82)),
+                url("images/bahmani-hero.jpg") center/cover;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero-label {
+            color: #e2ad4d;
+            letter-spacing: 4px;
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .bahmani-hero h1 {
+            font-size: clamp(45px, 7vw, 82px);
+            line-height: 1.05;
+            margin-bottom: 20px;
+        }
+
+        .hero-line {
+            width: 100px;
+            height: 5px;
+            background: #d79a32;
+            margin: 20px 0;
+        }
+
+        .hero-period {
+            font-size: 22px;
+            color: #ead9b5;
+        }
+
+        .hero-description {
+            max-width: 680px;
+            margin-top: 20px;
+            font-size: 18px;
+            color: #f4eee3;
+        }
+
+        /* COMMON */
+
+        .section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 75px 25px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title small {
+            color: #a06a18;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .section-title h2 {
+            font-size: 40px;
+            margin-top: 8px;
+            color: #33231a;
+        }
+
+        .section-title p {
+            max-width: 700px;
+            margin: 12px auto;
+            color: #666;
+        }
+
+        /* INTRO */
+
+        .intro-box {
+            background: white;
+            padding: 38px;
+            border-left: 7px solid #b67a20;
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(60,40,20,.08);
+            font-size: 18px;
+        }
+
+        /* FACT STRIP */
+
+        .facts {
+            background: #211813;
+            color: white;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1px;
+        }
+
+        .fact {
+            padding: 35px 20px;
+            text-align: center;
+            border-right: 1px solid rgba(255,255,255,.15);
+        }
+
+        .fact strong {
+            display: block;
+            color: #dfaa47;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        /* RULERS TIMELINE */
+
+        .ruler-timeline {
+            position: relative;
+            max-width: 950px;
+            margin: auto;
+        }
+
+        .ruler-timeline::before {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #c58b2c;
+            transform: translateX(-50%);
+        }
+
+        .ruler {
+            width: 50%;
+            padding: 20px 45px;
+            position: relative;
+        }
+
+        .ruler:nth-child(odd) {
+            text-align: right;
+        }
+
+        .ruler:nth-child(even) {
+            margin-left: 50%;
+        }
+
+        .ruler::after {
+            content: "";
+            position: absolute;
+            top: 40px;
+            width: 18px;
+            height: 18px;
+            background: #d79a32;
+            border: 4px solid #f5efe3;
+            border-radius: 50%;
+        }
+
+        .ruler:nth-child(odd)::after {
+            right: -9px;
+        }
+
+        .ruler:nth-child(even)::after {
+            left: -9px;
+        }
+
+        .ruler-card {
+            background: white;
+            padding: 22px;
+            border-radius: 8px;
+            box-shadow: 0 8px 25px rgba(0,0,0,.08);
+        }
+
+        .ruler-card img {
+            width: 100%;
+            height: 245px;
+            object-fit: contain;
+            background: #eee5d6;
+            border-radius: 6px;
+            display: block;
+            margin-bottom: 16px;
+        }
+
+        .ruler-card h3 {
+            color: #38241a;
+            font-size: 24px;
+        }
+
+        .ruler-date {
+            color: #a16b1b;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* MAHMUD GAWAN */
+
+        .gawan-section {
+            background: #211813;
+            color: white;
+        }
+
+        .gawan-box {
+            max-width: 1150px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 45px;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .gawan-image {
+            background: #30231b;
+            padding: 15px;
+            border: 1px solid #806027;
+        }
+
+        .gawan-image img {
+            width: 100%;
+            height: 420px;
+            object-fit: contain;
+            display: block;
+            background: #eee5d6;
+        }
+
+        .gawan-content small {
+            color: #d9a33e;
+            letter-spacing: 3px;
+        }
+
+        .gawan-content h2 {
+            font-size: 45px;
+            margin: 10px 0 20px;
+            color: #e2b65e;
+        }
+
+        .gawan-content p {
+            color: #ddd;
+            margin-bottom: 15px;
+        }
+
+        .gawan-points {
+            margin-top: 20px;
+            padding-left: 20px;
+        }
+
+        .gawan-points li {
+            margin: 8px 0;
+        }
+
+        /* ARCHITECTURE */
+
+        .architecture-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .architecture-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,.09);
+            transition: .3s;
+        }
+
+        .architecture-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .architecture-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+            background: #e9e0d2;
+            display: block;
+        }
+
+        .architecture-info {
+            padding: 22px;
+        }
+
+        .architecture-info h3 {
+            color: #3a261b;
+            margin-bottom: 8px;
+        }
+
+        /* MAP */
+
+        .map-box {
+            background: #211813;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 1000px;
+            margin: auto;
+            box-shadow: 0 15px 35px rgba(0,0,0,.15);
+        }
+
+        .map-box img {
+            width: 100%;
+            max-height: 520px;
+            object-fit: contain;
+            display: block;
+            background: #efe5d2;
+        }
+
+        /* VIJAYANAGARA CONFLICT */
+
+        .conflict {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .conflict-card {
+            background: white;
+            padding: 30px;
+            border-top: 5px solid #a56b18;
+            box-shadow: 0 8px 25px rgba(0,0,0,.07);
+        }
+
+        .conflict-card h3 {
+            margin-bottom: 15px;
+            color: #37251b;
+        }
+
+        /* TIMELINE */
+
+        .history-line {
+            display: flex;
+            gap: 0;
+            overflow-x: auto;
+            padding: 30px 10px;
+        }
+
+        .history-item {
+            min-width: 230px;
+            border-top: 4px solid #bb7c20;
+            padding: 20px;
+            background: white;
+            margin-right: 12px;
+        }
+
+        .history-item strong {
+            color: #a56a17;
+            font-size: 20px;
+        }
+
+        /* QUICK FACTS */
+
+        .quick-facts {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .quick-fact {
+            background: white;
+            padding: 18px 22px;
+            border-left: 4px solid #b47a20;
+        }
+
+        /* QUIZ */
+
+        .quiz {
+            background: #211813;
+            color: white;
+            padding: 50px 30px;
+            border-radius: 12px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .question {
+            margin-bottom: 30px;
+        }
+
+        .question h3 {
+            margin-bottom: 12px;
+            color: #e2b65e;
+        }
+
+        .question label {
+            display: block;
+            padding: 8px;
+            cursor: pointer;
+            color: #eee;
+        }
+
+        .question label:hover {
+            background: rgba(255,255,255,.06);
+        }
+
+        .quiz button {
+            background: #d79a32;
+            color: #211813;
+            border: none;
+            padding: 13px 28px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #quiz-result {
+            margin-top: 20px;
+            font-size: 20px;
+            color: #e5bb68;
+            font-weight: bold;
+        }
+
+        /* BACK BUTTON */
+
+        .back-area {
+            text-align: center;
+            padding: 50px 20px 80px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #211813;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .back-btn:hover {
+            background: #a56b18;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 850px) {
+
+            .nav-links {
+                gap: 12px;
+                font-size: 14px;
+            }
+
+            .facts {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .ruler-timeline::before {
+                left: 15px;
+            }
+
+            .ruler,
+            .ruler:nth-child(even) {
+                width: 100%;
+                margin-left: 0;
+                padding-left: 50px;
+                text-align: left;
+            }
+
+            .ruler:nth-child(odd)::after,
+            .ruler:nth-child(even)::after {
+                left: 6px;
+                right: auto;
+            }
+
+            .gawan-box {
+                grid-template-columns: 1fr;
+            }
+
+            .architecture-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .conflict {
+                grid-template-columns: 1fr;
+            }
+
+            .quick-facts {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .bahmani-nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .bahmani-hero {
+                min-height: 520px;
+                padding: 50px 25px;
+            }
+
+            .facts {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 32px;
+            }
+
+            .gawan-content h2 {
+                font-size: 35px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="bahmani-nav">
+
+    <div class="brand">
+        🕌 Bharat History <span>Hub</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="home.html">Explore</a>
+        <a href="medieval.html">Medieval</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="bahmani-hero">
+
+    <div class="hero-content">
+
+        <div class="hero-label">
+            MEDIEVAL INDIA • DECCAN
+        </div>
+
+        <h1>Bahmani<br>Sultanate</h1>
+
+        <div class="hero-line"></div>
+
+        <div class="hero-period">
+            c. 1347 – 1527 CE
+        </div>
+
+        <p class="hero-description">
+            A major medieval kingdom of the Deccan that played an
+            important role in the political, cultural and architectural
+            history of peninsular India.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="section">
+
+    <div class="section-title">
+        <small>THE BEGINNING</small>
+        <h2>Rise of the Bahmani Sultanate</h2>
+    </div>
+
+    <div class="intro-box">
+
+        <p>
+            The Bahmani Sultanate was established in the Deccan in
+            <strong>1347 CE</strong> under
+            <strong>Ala-ud-Din Bahman Shah</strong>, also known as
+            Hasan Gangu in historical traditions.
+        </p>
+
+        <br>
+
+        <p>
+            Its early capital was
+            <strong>Gulbarga</strong>, later known as Kalaburagi.
+            The capital was shifted to
+            <strong>Bidar</strong> in the 15th century.
+            The sultanate became an important political power in
+            the Deccan and maintained a long rivalry with the
+            Vijayanagara Empire.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FACT STRIP -->
+
+<section class="facts">
+
+    <div class="fact">
+        <strong>1347</strong>
+        Founded
+    </div>
+
+    <div class="fact">
+        <strong>Gulbarga</strong>
+        Early Capital
+    </div>
+
+    <div class="fact">
+        <strong>Bidar</strong>
+        Later Capital
+    </div>
+
+    <div class="fact">
+        <strong>Deccan</strong>
+        Region
+    </div>
+
+</section>
+
+
+<!-- IMPORTANT RULERS -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <small>THE SULTANS</small>
+
+        <h2>Important Rulers</h2>
+
+        <p>
+            The Bahmani state was ruled by several sultans.
+            Their reigns shaped the political and cultural development
+            of the Deccan.
+        </p>
+
+    </div>
+
+
+    <div class="ruler-timeline">
+
+
+        <!-- RULER 1 -->
+
+        <div class="ruler">
+
+            <div class="ruler-card">
+
+                <img
+                    src="images/alauddin-bahman-shah.jpg"
+                    alt="Ala-ud-Din Bahman Shah">
+
+                <span class="ruler-date">
+                    1347 – 1358 CE
+                </span>
+
+                <h3>
+                    Ala-ud-Din Bahman Shah
+                </h3>
+
+                <p>
+                    Founder of the Bahmani Sultanate.
+                    He established the new Deccan kingdom
+                    and made Gulbarga its capital.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- RULER 2 -->
+
+        <div class="ruler">
+
+            <div class="ruler-card">
+
+                <img
+                    src="images/muhammad-shah-i.jpg"
+                    alt="Muhammad Shah I">
+
+                <span class="ruler-date">
+                    1358 – 1375 CE
+                </span>
+
+                <h3>
+                    Muhammad Shah I
+                </h3>
+
+                <p>
+                    He consolidated the early Bahmani state
+                    and was involved in conflicts with
+                    neighboring powers of the Deccan.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- RULER 3 -->
+
+        <div class="ruler">
+
+            <div class="ruler-card">
+
+                <img
+                    src="images/firuz-shah-bahmani.jpg"
+                    alt="Firuz Shah Bahmani">
+
+                <span class="ruler-date">
+                    1397 – 1422 CE
+                </span>
+
+                <h3>
+                    Firuz Shah Bahmani
+                </h3>
+
+                <p>
+                    A prominent Bahmani ruler known for his
+                    interest in learning, administration and
+                    relations with the wider Deccan.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- RULER 4 -->
+
+        <div class="ruler">
+
+            <div class="ruler-card">
+
+                <img
+                    src="images/ahmad-shah-wali.jpg"
+                    alt="Ahmad Shah Wali">
+
+                <span class="ruler-date">
+                    1422 – 1436 CE
+                </span>
+
+                <h3>
+                    Ahmad Shah Wali
+                </h3>
+
+                <p>
+                    He shifted the capital from Gulbarga
+                    to Bidar and became an important figure
+                    in Bahmani history.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAHMUD GAWAN -->
+
+<section class="gawan-section">
+
+    <div class="section" style="padding-bottom:20px;">
+
+        <div class="section-title">
+
+            <small style="color:#d9a33e;">
+                THE GREAT ADMINISTRATOR
+            </small>
+
+            <h2 style="color:white;">
+                Mahmud Gawan
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <div class="gawan-box">
+
+        <div class="gawan-image">
+
+            <img
+                src="images/mahmud-gawan.jpg"
+                alt="Mahmud Gawan">
+
+        </div>
+
+
+        <div class="gawan-content">
+
+            <small>
+                ADMINISTRATION • EDUCATION • REFORMS
+            </small>
+
+            <h2>
+                Mahmud Gawan
+            </h2>
+
+            <p>
+                Mahmud Gawan was one of the most influential
+                ministers of the Bahmani Sultanate.
+            </p>
+
+            <p>
+                He played an important role in administration,
+                military organization and the expansion of
+                the Bahmani state.
+            </p>
+
+            <ul class="gawan-points">
+
+                <li>
+                    Associated with administrative reforms.
+                </li>
+
+                <li>
+                    Helped strengthen the central administration.
+                </li>
+
+                <li>
+                    Established the famous Mahmud Gawan Madrasa
+                    at Bidar.
+                </li>
+
+                <li>
+                    Remembered as an important statesman of
+                    medieval Deccan history.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAP -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <small>THE DECCAN</small>
+
+        <h2>Bahmani Territory</h2>
+
+        <p>
+            The Bahmani Sultanate controlled important areas
+            of the Deccan at different stages of its history.
+        </p>
+
+    </div>
+
+    <div class="map-box">
+
+        <img
+            src="images/bahmani-map.jpg"
+            alt="Bahmani Sultanate Map">
+
+    </div>
+
+</section>
+
+
+<!-- VIJAYANAGARA CONFLICT -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <small>DECCAN POLITICS</small>
+
+        <h2>Bahmani – Vijayanagara Rivalry</h2>
+
+    </div>
+
+
+    <div class="conflict">
+
+        <div class="conflict-card">
+
+            <h3>⚔️ Main Areas of Conflict</h3>
+
+            <p>
+                The Bahmani Sultanate and Vijayanagara Empire
+                frequently competed for strategic territories,
+                especially the fertile and economically important
+                regions around the Krishna and Tungabhadra rivers.
+            </p>
+
+        </div>
+
+
+        <div class="conflict-card">
+
+            <h3>🏰 Raichur Doab</h3>
+
+            <p>
+                The Raichur Doab, lying between the Krishna and
+                Tungabhadra rivers, became an important zone of
+                competition between the two powers.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ARCHITECTURE -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <small>DECCAN HERITAGE</small>
+
+        <h2>Art & Architecture</h2>
+
+        <p>
+            Bahmani architecture developed a distinctive
+            Deccan style combining regional traditions with
+            Persianate and Islamic architectural influences.
+        </p>
+
+    </div>
+
+
+    <div class="architecture-grid">
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/gulbarga-fort.jpg"
+                alt="Gulbarga Fort">
+
+            <div class="architecture-info">
+
+                <h3>Gulbarga Fort</h3>
+
+                <p>
+                    An important fortified complex associated
+                    with the early Bahmani capital.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/gulbarga-mosque.jpg"
+                alt="Gulbarga Mosque">
+
+            <div class="architecture-info">
+
+                <h3>Gulbarga Mosque</h3>
+
+                <p>
+                    A major architectural monument reflecting
+                    the distinctive early Bahmani style.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/mahmud-gawan-madrasa.jpg"
+                alt="Mahmud Gawan Madrasa">
+
+            <div class="architecture-info">
+
+                <h3>Mahmud Gawan Madrasa</h3>
+
+                <p>
+                    A celebrated educational institution
+                    built at Bidar during the Bahmani period.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/bidar-fort.jpg"
+                alt="Bidar Fort">
+
+            <div class="architecture-info">
+
+                <h3>Bidar Fort</h3>
+
+                <p>
+                    An important fortified centre connected
+                    with the later Bahmani capital.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/bidar-bahmani-architecture.jpg"
+                alt="Bahmani Architecture">
+
+            <div class="architecture-info">
+
+                <h3>Bidar Architecture</h3>
+
+                <p>
+                    Decorative work, arches, domes and
+                    Persianate influences became prominent
+                    in the architecture of Bidar.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="architecture-card">
+
+            <img
+                src="images/bahmani-tomb.jpg"
+                alt="Bahmani Tomb">
+
+            <div class="architecture-info">
+
+                <h3>Bahmani Tombs</h3>
+
+                <p>
+                    Tomb complexes provide important examples
+                    of Bahmani-period architectural traditions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TRADE & CULTURE -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <small>SOCIETY & CULTURE</small>
+
+        <h2>Life in the Bahmani Deccan</h2>
+
+    </div>
+
+
+    <div class="conflict">
+
+        <div class="conflict-card">
+
+            <h3>📚 Education</h3>
+
+            <p>
+                Persian and Arabic learning became important
+                in elite institutions, while local languages
+                and traditions continued to flourish in the Deccan.
+            </p>
+
+        </div>
+
+
+        <div class="conflict-card">
+
+            <h3>🌏 Cultural Exchange</h3>
+
+            <p>
+                The Deccan became a meeting place for people,
+                ideas and artistic traditions from different
+                regions, including local Deccan traditions and
+                influences from the wider Islamic world.
+            </p>
+
+        </div>
+
+
+        <div class="conflict-card">
+
+            <h3>💰 Economy</h3>
+
+            <p>
+                Agriculture, regional trade and control over
+                strategically important territories contributed
+                to the economic strength of the sultanate.
+            </p>
+
+        </div>
+
+
+        <div class="conflict-card">
+
+            <h3>🕌 Architecture</h3>
+
+            <p>
+                Forts, mosques, tombs and educational buildings
+                developed a distinctive architectural identity
+                in Gulbarga and Bidar.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TIMELINE -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <small>CHRONOLOGY</small>
+
+        <h2>Bahmani Timeline</h2>
+
+    </div>
+
+
+    <div class="history-line">
+
+        <div class="history-item">
+
+            <strong>1347</strong>
+
+            <p>
+                Bahmani Sultanate established.
+            </p>
+
+        </div>
+
+
+        <div class="history-item">
+
+            <strong>1358</strong>
+
+            <p>
+                Muhammad Shah I succeeds
+                Bahman Shah.
+            </p>
+
+        </div>
+
+
+        <div class="history-item">
+
+            <strong>1397</strong>
+
+            <p>
+                Firuz Shah Bahmani becomes Sultan.
+            </p>
+
+        </div>
+
+
+        <div class="history-item">
+
+            <strong>1422</strong>
+
+            <p>
+                Ahmad Shah Wali becomes Sultan.
+            </p>
+
+        </div>
+
+
+        <div class="history-item">
+
+            <strong>1430s</strong>
+
+            <p>
+                Capital shifts to Bidar.
+            </p>
+
+        </div>
+
+
+        <div class="history-item">
+
+            <strong>Late 15th C.</strong>
+
+            <p>
+                Internal political divisions
+                become increasingly significant.
+            </p>
+
+        </div>
+
+
+        <div class="history-item">
+
+            <strong>1527</strong>
+
+            <p>
+                The Bahmani political structure
+                had fragmented into successor states.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUICK FACTS -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <small>REVISION</small>
+
+        <h2>Quick Facts</h2>
+
+    </div>
+
+
+    <div class="quick-facts">
+
+        <div class="quick-fact">
+            <strong>Founder:</strong>
+            Ala-ud-Din Bahman Shah
+        </div>
+
+        <div class="quick-fact">
+            <strong>Founded:</strong>
+            1347 CE
+        </div>
+
+        <div class="quick-fact">
+            <strong>Early Capital:</strong>
+            Gulbarga
+        </div>
+
+        <div class="quick-fact">
+            <strong>Later Capital:</strong>
+            Bidar
+        </div>
+
+        <div class="quick-fact">
+            <strong>Region:</strong>
+            Deccan
+        </div>
+
+        <div class="quick-fact">
+            <strong>Important Rival:</strong>
+            Vijayanagara Empire
+        </div>
+
+        <div class="quick-fact">
+            <strong>Famous Administrator:</strong>
+            Mahmud Gawan
+        </div>
+
+        <div class="quick-fact">
+            <strong>Important Monument:</strong>
+            Mahmud Gawan Madrasa
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUIZ -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <small>TEST YOUR KNOWLEDGE</small>
+
+        <h2>Bahmani Quiz</h2>
+
+    </div>
+
+
+    <div class="quiz">
+
+
+        <div class="question">
+
+            <h3>1. When was the Bahmani Sultanate established?</h3>
+
+            <label>
+                <input type="radio" name="q1" value="a">
+                1206 CE
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="b">
+                1347 CE
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="c">
+                1526 CE
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>2. What was the early capital?</h3>
+
+            <label>
+                <input type="radio" name="q2" value="a">
+                Delhi
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="b">
+                Agra
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="c">
+                Gulbarga
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>3. Which city later became the capital?</h3>
+
+            <label>
+                <input type="radio" name="q3" value="a">
+                Bidar
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="b">
+                Hampi
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="c">
+                Pune
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>4. Who was a famous Bahmani administrator?</h3>
+
+            <label>
+                <input type="radio" name="q4" value="a">
+                Mahmud Gawan
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="b">
+                Malik Kafur
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="c">
+                Todar Mal
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>5. Which empire was a major rival of the Bahmani Sultanate?</h3>
+
+            <label>
+                <input type="radio" name="q5" value="a">
+                Maurya Empire
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="b">
+                Vijayanagara Empire
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="c">
+                Gupta Empire
+            </label>
+
+        </div>
+
+
+        <button onclick="checkQuiz()">
+            Submit Quiz
+        </button>
+
+        <div id="quiz-result"></div>
+
+    </div>
+
+</section>
+
+
+<!-- BACK -->
+
+<div class="back-area">
+
+    <a href="medieval.html" class="back-btn">
+        ← Back to Medieval India
+    </a>
+
+</div>
+
+
+<script>
+
+function checkQuiz() {
+
+    const answers = {
+        q1: "b",
+        q2: "c",
+        q3: "a",
+        q4: "a",
+        q5: "b"
+    };
+
+    let score = 0;
+
+    for (let q in answers) {
+
+        const selected =
+            document.querySelector(
+                'input[name="' + q + '"]:checked'
+            );
+
+        if (selected && selected.value === answers[q]) {
+            score++;
+        }
+    }
+
+    document.getElementById("quiz-result").innerText =
+        "Your Score: " + score + " / 5";
+
+}
+
+</script>
+
+</body>
+</html>

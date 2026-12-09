@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shunga Dynasty | Bharat History Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f7f4ee;
+            color: #2d2d2d;
+        }
+
+        header {
+            background: #101b3d;
+            color: white;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 28px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f4c542;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #172654, #304f83);
+            color: white;
+            padding: 70px 7%;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 58px;
+            margin: 10px 0;
+        }
+
+        .hero h4 {
+            letter-spacing: 3px;
+            color: #f4c542;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .hero-image {
+            width: 100%;
+            border-radius: 18px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        .section {
+            padding: 65px 7%;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section-title {
+            font-size: 38px;
+            color: #172654;
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            color: #8a6b35;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .content-box {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            margin-top: 25px;
+        }
+
+        .content-box p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .highlights {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .highlight-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+
+        .highlight-card h3 {
+            color: #172654;
+        }
+
+        .ruler-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .ruler-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+        }
+
+        .ruler-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .ruler-content {
+            padding: 22px;
+        }
+
+        .ruler-content h3 {
+            color: #172654;
+            font-size: 24px;
+            margin-top: 0;
+        }
+
+        .ruler-period {
+            color: #8a6b35;
+            font-weight: bold;
+        }
+
+        .ruler-content li {
+            margin: 9px 0;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .info-list {
+            line-height: 1.9;
+            font-size: 17px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+
+        .feature-card h3 {
+            color: #172654;
+        }
+
+        .timeline {
+            border-left: 4px solid #c59b3b;
+            padding-left: 25px;
+            margin-top: 30px;
+        }
+
+        .timeline-item {
+            background: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+        }
+
+        .timeline-item h3 {
+            color: #172654;
+            margin-top: 0;
+        }
+
+        .map-box {
+            background: white;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .map-box img {
+            width: 100%;
+            max-width: 850px;
+            border-radius: 12px;
+        }
+
+        .quiz-box {
+            background: #172654;
+            color: white;
+            padding: 35px;
+            border-radius: 18px;
+            margin-top: 30px;
+        }
+
+        .question {
+            background: white;
+            color: #222;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 12px;
+        }
+
+        .question label {
+            display: block;
+            margin: 12px 0;
+            cursor: pointer;
+        }
+
+        .quiz-button {
+            background: #f4c542;
+            color: #111;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .quiz-button:hover {
+            opacity: 0.85;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 22px;
+            background: #172654;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #101b3d;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 900px) {
+
+            .hero-container,
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .highlights {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .ruler-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .highlights {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 45px 5%;
+            }
+
+            .section {
+                padding: 45px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <div class="logo">
+        🇮🇳 Bharat History Hub
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="home.html">Explore</a>
+        <a href="ancient.html">Ancient India</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-container">
+
+        <div>
+
+            <h4>ANCIENT INDIA</h4>
+
+            <h1>Shunga Dynasty</h1>
+
+            <h3>c. 185 BCE – 73 BCE</h3>
+
+            <p>
+                The Shunga Dynasty emerged in northern India after the decline
+                of the Mauryan Empire. Founded by Pushyamitra Shunga, the dynasty
+                played an important role in the political and cultural history
+                of ancient India.
+            </p>
+
+        </div>
+
+        <div>
+
+            <img
+                src="images/shunga-hero.jpg"
+                alt="Shunga Dynasty historical illustration"
+                class="hero-image"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            ABOUT THE DYNASTY
+        </div>
+
+        <h2 class="section-title">
+            The Shunga Dynasty
+        </h2>
+
+        <div class="content-box">
+
+            <p>
+                The Shunga Dynasty was founded by <strong>Pushyamitra Shunga</strong>
+                around 185 BCE after the end of Mauryan rule. The dynasty ruled
+                parts of northern and central India for about a century.
+            </p>
+
+            <p>
+                The Shunga period is remembered for political changes,
+                developments in Sanskrit literature, and important contributions
+                to art and architecture. Buddhist monuments such as
+                <strong>Sanchi</strong> and <strong>Bharhut</strong> received
+                important additions and artistic development during this broad
+                period.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HIGHLIGHTS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            QUICK OVERVIEW
+        </div>
+
+        <h2 class="section-title">
+            Shunga Dynasty at a Glance
+        </h2>
+
+        <div class="highlights">
+
+            <div class="highlight-card">
+                <h3>Founder</h3>
+                <p>Pushyamitra Shunga</p>
+            </div>
+
+            <div class="highlight-card">
+                <h3>Period</h3>
+                <p>c. 185–73 BCE</p>
+            </div>
+
+            <div class="highlight-card">
+                <h3>Capital</h3>
+                <p>Pataliputra</p>
+            </div>
+
+            <div class="highlight-card">
+                <h3>Region</h3>
+                <p>Northern & Central India</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RULERS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            IMPORTANT RULERS
+        </div>
+
+        <h2 class="section-title">
+            Kings of the Shunga Dynasty
+        </h2>
+
+        <div class="ruler-grid">
+
+
+            <!-- PUSHYAMITRA -->
+            <div class="ruler-card">
+
+                <img
+                    src="images/pushyamitra-shunga.jpg"
+                    alt="Pushyamitra Shunga"
+                >
+
+                <div class="ruler-content">
+
+                    <h3>Pushyamitra Shunga</h3>
+
+                    <div class="ruler-period">
+                        c. 185–149 BCE
+                    </div>
+
+                    <ul>
+                        <li>Founder of the Shunga Dynasty</li>
+                        <li>Former Mauryan military commander</li>
+                        <li>Established Shunga control after Mauryan decline</li>
+                        <li>Associated with revival of Brahmanical traditions</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- AGNIMITRA -->
+            <div class="ruler-card">
+
+                <img
+                    src="images/agnimitra-shunga.jpg"
+                    alt="Agnimitra Shunga"
+                >
+
+                <div class="ruler-content">
+
+                    <h3>Agnimitra</h3>
+
+                    <div class="ruler-period">
+                        c. 149–141 BCE
+                    </div>
+
+                    <ul>
+                        <li>Son and successor of Pushyamitra</li>
+                        <li>Ruled from Vidisha according to literary tradition</li>
+                        <li>Known from Kalidasa's play Malavikagnimitram</li>
+                        <li>Continued the Shunga dynasty</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- LATER SHUNGAS -->
+            <div class="ruler-card">
+
+                <img
+                    src="images/later-shunga-rulers.jpg"
+                    alt="Later Shunga rulers"
+                >
+
+                <div class="ruler-content">
+
+                    <h3>Later Shunga Rulers</h3>
+
+                    <div class="ruler-period">
+                        c. 141–73 BCE
+                    </div>
+
+                    <ul>
+                        <li>Several rulers followed Agnimitra</li>
+                        <li>Shunga political power gradually weakened</li>
+                        <li>Regional powers became increasingly important</li>
+                        <li>Devabhuti is traditionally regarded as the last Shunga ruler</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- POLITICAL HISTORY -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            POLITICAL HISTORY
+        </div>
+
+        <h2 class="section-title">
+            Rise and Development
+        </h2>
+
+        <div class="two-column">
+
+            <div class="content-box">
+
+                <p>
+                    The Shunga Dynasty arose during a period when the Mauryan
+                    political structure had weakened. Pushyamitra Shunga,
+                    traditionally described as a Mauryan military commander,
+                    established a new dynasty around 185 BCE.
+                </p>
+
+                <p>
+                    The Shunga rulers controlled important territories in
+                    northern and central India, although their political authority
+                    was not as extensive as that of the Mauryan Empire.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <h3>Political Features</h3>
+
+                <ul class="info-list">
+                    <li>Decline of centralized Mauryan power</li>
+                    <li>Rise of regional political centres</li>
+                    <li>Shunga control over parts of northern India</li>
+                    <li>Conflicts with neighbouring powers</li>
+                    <li>Gradual weakening of the dynasty</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ART & ARCHITECTURE -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            ART & ARCHITECTURE
+        </div>
+
+        <h2 class="section-title">
+            Cultural Contributions
+        </h2>
+
+        <div class="two-column">
+
+            <div class="content-box">
+
+                <h3>Sanchi</h3>
+
+                <p>
+                    The Buddhist site of Sanchi saw important additions and
+                    artistic development during the post-Mauryan period.
+                    Stone gateways and decorative elements became important
+                    features of Buddhist architecture.
+                </p>
+
+                <h3>Bharhut</h3>
+
+                <p>
+                    Bharhut is famous for its sculptural railings and reliefs.
+                    The artwork provides valuable evidence about the artistic
+                    traditions of ancient India.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <h3>Important Features</h3>
+
+                <ul class="info-list">
+                    <li>Stone sculpture</li>
+                    <li>Decorative railings</li>
+                    <li>Buddhist monument development</li>
+                    <li>Relief sculpture</li>
+                    <li>Growth of Sanskrit literary traditions</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RELIGION & CULTURE -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            SOCIETY & CULTURE
+        </div>
+
+        <h2 class="section-title">
+            Religion, Literature & Society
+        </h2>
+
+        <div class="content-box">
+
+            <p>
+                The Shunga period witnessed the continued development of
+                different religious and cultural traditions. Brahmanical
+                traditions received royal patronage, while Buddhist monuments
+                and artistic traditions also continued to develop.
+            </p>
+
+            <p>
+                Sanskrit literature also gained importance during this period.
+                The later tradition of Sanskrit drama preserves information
+                associated with the Shunga court, particularly through
+                Kalidasa's <strong>Malavikagnimitram</strong>.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MILITARY -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            MILITARY & FOREIGN RELATIONS
+        </div>
+
+        <h2 class="section-title">
+            Conflicts and Expansion
+        </h2>
+
+        <div class="two-column">
+
+            <div class="feature-card">
+
+                <h3>Indo-Greek Conflicts</h3>
+
+                <p>
+                    The Shunga period witnessed conflicts and political
+                    interactions with Indo-Greek powers. Literary and historical
+                    traditions preserve accounts of struggles involving
+                    territories in northern India.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <h3>Military Importance</h3>
+
+                <p>
+                    The Shunga rulers maintained military forces to protect
+                    their territories and compete with neighbouring political
+                    powers during a period of regional competition.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAP -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            HISTORICAL MAP
+        </div>
+
+        <h2 class="section-title">
+            Shunga Kingdom
+        </h2>
+
+        <div class="map-box">
+
+            <img
+                src="images/shunga-map.jpg"
+                alt="Map of Shunga Dynasty"
+            >
+
+            <p>
+                Approximate territorial extent of the Shunga Dynasty.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TIMELINE -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            IMPORTANT EVENTS
+        </div>
+
+        <h2 class="section-title">
+            Shunga Dynasty Timeline
+        </h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <h3>c. 185 BCE</h3>
+
+                <p>
+                    Pushyamitra Shunga establishes the Shunga Dynasty
+                    following the decline of Mauryan political authority.
+                </p>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <h3>c. 149 BCE</h3>
+
+                <p>
+                    Agnimitra succeeds Pushyamitra.
+                </p>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <h3>2nd–1st Century BCE</h3>
+
+                <p>
+                    Shunga political influence continues while regional
+                    powers become increasingly important.
+                </p>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <h3>c. 73 BCE</h3>
+
+                <p>
+                    The Shunga Dynasty comes to an end and the Kanva Dynasty
+                    rises to power.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUICK FACTS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            QUICK REVISION
+        </div>
+
+        <h2 class="section-title">
+            Quick Facts
+        </h2>
+
+        <div class="content-box">
+
+            <ul class="info-list">
+
+                <li><strong>Founder:</strong> Pushyamitra Shunga</li>
+
+                <li><strong>Period:</strong> c. 185–73 BCE</li>
+
+                <li><strong>Capital:</strong> Pataliputra</li>
+
+                <li><strong>Important centre:</strong> Vidisha</li>
+
+                <li><strong>Important ruler:</strong> Agnimitra</li>
+
+                <li><strong>Last ruler:</strong> Devabhuti</li>
+
+                <li><strong>Successor dynasty:</strong> Kanva Dynasty</li>
+
+                <li><strong>Important art sites:</strong> Sanchi and Bharhut</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUIZ -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-subtitle">
+            TEST YOUR KNOWLEDGE
+        </div>
+
+        <h2 class="section-title">
+            Shunga Dynasty Quiz
+        </h2>
+
+        <div class="quiz-box">
+
+            <form id="quizForm">
+
+                <!-- Q1 -->
+                <div class="question">
+
+                    <p>
+                        <strong>1. Who founded the Shunga Dynasty?</strong>
+                    </p>
+
+                    <label>
+                        <input type="radio" name="q1" value="0">
+                        Ashoka
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="1">
+                        Pushyamitra Shunga
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="0">
+                        Chandragupta Maurya
+                    </label>
+
+                </div>
+
+
+                <!-- Q2 -->
+                <div class="question">
+
+                    <p>
+                        <strong>2. The Shunga Dynasty emerged after the decline of which empire?</strong>
+                    </p>
+
+                    <label>
+                        <input type="radio" name="q2" value="1">
+                        Mauryan Empire
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="0">
+                        Gupta Empire
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="0">
+                        Mughal Empire
+                    </label>
+
+                </div>
+
+
+                <!-- Q3 -->
+                <div class="question">
+
+                    <p>
+                        <strong>3. Who succeeded Pushyamitra Shunga?</strong>
+                    </p>
+
+                    <label>
+                        <input type="radio" name="q3" value="0">
+                        Devabhuti
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="1">
+                        Agnimitra
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="0">
+                        Kanishka
+                    </label>
+
+                </div>
+
+
+                <!-- Q4 -->
+                <div class="question">
+
+                    <p>
+                        <strong>4. Which sites are associated with important artistic development during the post-Mauryan period?</strong>
+                    </p>
+
+                    <label>
+                        <input type="radio" name="q4" value="1">
+                        Sanchi and Bharhut
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="0">
+                        Ajanta and Ellora only
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="0">
+                        Nalanda and Taxila only
+                    </label>
+
+                </div>
+
+
+                <!-- Q5 -->
+                <div class="question">
+
+                    <p>
+                        <strong>5. Which dynasty succeeded the Shungas?</strong>
+                    </p>
+
+                    <label>
+                        <input type="radio" name="q5" value="0">
+                        Mauryas
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="1">
+                        Kanvas
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="0">
+                        Guptas
+                    </label>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="quiz-button"
+                    onclick="checkQuiz()"
+                >
+                    Submit Quiz
+                </button>
+
+                <div id="result"></div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BACK BUTTON -->
+<section class="section">
+
+    <div class="container">
+
+        <a href="ancient.html" class="back-btn">
+            ← Back to Ancient India
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <p>
+        © 2026 Bharat History Hub | Learn • Explore • Remember
+    </p>
+
+</footer>
+
+
+<script>
+
+function checkQuiz() {
+
+    let score = 0;
+
+    const answers = ["q1", "q2", "q3", "q4", "q5"];
+
+    answers.forEach(function(question) {
+
+        const selected = document.querySelector(
+            'input[name="' + question + '"]:checked'
+        );
+
+        if (selected && selected.value === "1") {
+            score++;
+        }
+
+    });
+
+    document.getElementById("result").innerHTML =
+        "Your Score: " + score + " / 5";
+
+}
+
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

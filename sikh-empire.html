@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sikh Empire | Bharat History Hub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f5f2ec;
+            color: #242424;
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+        header {
+            background: #111827;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #d99b35;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 28px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #e4a83d;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 500px;
+            background:
+                linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.65)),
+                url("images/sikh-empire-hero.jpg") center/cover no-repeat;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 50px 20px;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero small {
+            letter-spacing: 4px;
+            font-size: 15px;
+            color: #ffd27a;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 58px;
+            margin: 15px 0;
+            text-shadow: 2px 3px 8px #000;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        /* MAIN */
+        main {
+            width: 88%;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        section {
+            padding: 65px 0;
+        }
+
+        .section-title {
+            font-size: 34px;
+            color: #183b63;
+            margin-bottom: 25px;
+            border-left: 5px solid #d49a32;
+            padding-left: 15px;
+        }
+
+        .intro {
+            font-size: 18px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* INFO CARDS */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            text-align: center;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.09);
+            border-top: 4px solid #d49a32;
+        }
+
+        .info-card h3 {
+            color: #183b63;
+            margin-bottom: 8px;
+        }
+
+        .info-card p {
+            font-size: 16px;
+        }
+
+        /* RULERS */
+        .ruler-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .ruler-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 6px 22px rgba(0,0,0,0.10);
+            transition: 0.3s;
+        }
+
+        .ruler-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .ruler-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .ruler-content {
+            padding: 22px;
+        }
+
+        .ruler-content h3 {
+            color: #183b63;
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        /* TWO COLUMN */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: stretch;
+        }
+
+        .content-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .content-box h3 {
+            color: #183b63;
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .content-box ul {
+            padding-left: 22px;
+        }
+
+        .content-box li {
+            margin-bottom: 9px;
+        }
+
+        /* IMAGE SECTION */
+        .feature-image {
+            width: 100%;
+            max-height: 430px;
+            object-fit: contain;
+            background: #ebe7df;
+            border-radius: 16px;
+            display: block;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+        }
+
+        /* TIMELINE */
+        .timeline {
+            border-left: 4px solid #d49a32;
+            margin-left: 15px;
+            padding-left: 30px;
+        }
+
+        .timeline-item {
+            background: white;
+            margin-bottom: 25px;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: "";
+            width: 15px;
+            height: 15px;
+            background: #183b63;
+            border-radius: 50%;
+            position: absolute;
+            left: -40px;
+            top: 28px;
+        }
+
+        .timeline-item h3 {
+            color: #183b63;
+        }
+
+        /* QUIZ */
+        .quiz {
+            background: #172033;
+            color: white;
+            padding: 35px;
+            border-radius: 18px;
+        }
+
+        .quiz h2 {
+            color: #ffd27a;
+            margin-bottom: 20px;
+        }
+
+        .question {
+            background: #263149;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+        }
+
+        .question p {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .question label {
+            display: block;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+
+        .quiz button {
+            background: #d49a32;
+            color: #111;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .quiz button:hover {
+            background: #f0b84e;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #ffd27a;
+        }
+
+        /* FACTS */
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .fact {
+            background: white;
+            padding: 23px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+        }
+
+        .fact strong {
+            color: #183b63;
+        }
+
+        /* BACK BUTTON */
+        .back-area {
+            text-align: center;
+            padding: 20px 0 70px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            background: #183b63;
+            color: white;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 9px;
+            font-weight: bold;
+        }
+
+        .back-btn:hover {
+            background: #d49a32;
+            color: #111;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 20px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .info-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .ruler-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .facts {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .info-grid,
+            .ruler-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                min-height: 420px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            main {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🏛️ Bharat History <span>Hub</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="home.html">Explore</a>
+        <a href="medieval.html">Medieval</a>
+    </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <small>MEDIEVAL & EARLY MODERN INDIA</small>
+
+        <h1>Sikh Empire</h1>
+
+        <p>
+            The rise, expansion, administration, culture and legacy
+            of the Sikh Empire under Maharaja Ranjit Singh.
+        </p>
+    </div>
+</section>
+
+
+<main>
+
+<!-- INTRODUCTION -->
+<section>
+    <h2 class="section-title">Introduction</h2>
+
+    <div class="intro">
+        <p>
+            The Sikh Empire was a major political power in the Punjab
+            region during the early nineteenth century. It developed
+            from the Sikh misls and reached its greatest extent under
+            Maharaja Ranjit Singh.
+        </p>
+
+        <br>
+
+        <p>
+            Ranjit Singh established a powerful and relatively unified
+            state centred on Lahore. The empire brought large parts of
+            Punjab and neighbouring regions under its authority and
+            maintained a disciplined army supported by both traditional
+            Sikh military traditions and modern military organisation.
+        </p>
+
+        <br>
+
+        <p>
+            The period is also remembered for its cultural diversity,
+            administration, architecture, trade and the development
+            of Lahore as an important political and cultural centre.
+        </p>
+    </div>
+</section>
+
+
+<!-- AT A GLANCE -->
+<section>
+    <h2 class="section-title">Sikh Empire at a Glance</h2>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+            <h3>Period</h3>
+            <p>c. 1799 – 1849 CE</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Capital</h3>
+            <p>Lahore</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Founder / Leader</h3>
+            <p>Maharaja Ranjit Singh</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Region</h3>
+            <p>Punjab and surrounding territories</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- IMPORTANT FIGURES -->
+<section>
+    <h2 class="section-title">Important Figures</h2>
+
+    <div class="ruler-grid">
+
+        <div class="ruler-card">
+            <img src="images/ranjit-singh.jpg" alt="Maharaja Ranjit Singh">
+
+            <div class="ruler-content">
+                <h3>Maharaja Ranjit Singh</h3>
+
+                <p>
+                    The most prominent ruler of the Sikh Empire.
+                    He united important Sikh territories and made
+                    Lahore the centre of his kingdom.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="ruler-card">
+            <img src="images/khalsa-army.jpg" alt="Khalsa Army">
+
+            <div class="ruler-content">
+                <h3>Khalsa Army</h3>
+
+                <p>
+                    The military organisation of the Sikh state
+                    played an important role in the expansion and
+                    defence of the empire.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="ruler-card">
+            <img src="images/hari-singh-nalwa.jpg" alt="Hari Singh Nalwa">
+
+            <div class="ruler-content">
+                <h3>Hari Singh Nalwa</h3>
+
+                <p>
+                    A prominent Sikh general associated with the
+                    expansion and defence of the north-western
+                    frontier.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="ruler-card">
+            <img src="images/akali-phula-singh.jpg" alt="Akali Phula Singh">
+
+            <div class="ruler-content">
+                <h3>Akali Phula Singh</h3>
+
+                <p>
+                    A respected Sikh military leader associated
+                    with the Khalsa tradition and the army of
+                    Ranjit Singh.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="ruler-card">
+            <img src="images/kharak-singh.jpg" alt="Kharak Singh">
+
+            <div class="ruler-content">
+                <h3>Kharak Singh</h3>
+
+                <p>
+                    Son and successor of Ranjit Singh who ruled
+                    briefly after the death of his father.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="ruler-card">
+            <img src="images/dalip-singh.jpg" alt="Maharaja Duleep Singh">
+
+            <div class="ruler-content">
+                <h3>Duleep Singh</h3>
+
+                <p>
+                    The last Maharaja of the Sikh Empire, who
+                    became ruler as a child during the final phase
+                    of the empire.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- RANJIT SINGH -->
+<section>
+    <h2 class="section-title">Maharaja Ranjit Singh</h2>
+
+    <div class="two-column">
+
+        <div class="content-box">
+            <h3>Rise to Power</h3>
+
+            <p>
+                Ranjit Singh belonged to the Sukerchakia Misl.
+                During the late eighteenth century, he expanded
+                his influence in the Punjab region.
+            </p>
+
+            <br>
+
+            <p>
+                In 1799 he captured Lahore and gradually brought
+                several Sikh misls and territories under his
+                authority.
+            </p>
+
+            <br>
+
+            <p>
+                His rule helped create a strong central state in
+                Punjab with Lahore as its political centre.
+            </p>
+        </div>
+
+
+        <div class="content-box">
+            <img
+                src="images/ranjit-singh-court.jpg"
+                class="feature-image"
+                alt="Court of Maharaja Ranjit Singh"
+            >
+        </div>
+
+    </div>
+</section>
+
+
+<!-- EXPANSION -->
+<section>
+    <h2 class="section-title">Expansion of the Empire</h2>
+
+    <div class="two-column">
+
+        <div class="content-box">
+            <h3>Major Areas</h3>
+
+            <ul>
+                <li>Lahore and central Punjab</li>
+                <li>Amritsar</li>
+                <li>Multan</li>
+                <li>Kashmir</li>
+                <li>Peshawar region</li>
+                <li>North-western frontier territories</li>
+            </ul>
+        </div>
+
+        <div class="content-box">
+            <img
+                src="images/sikh-empire-map.jpg"
+                class="feature-image"
+                alt="Map of Sikh Empire"
+            >
+        </div>
+
+    </div>
+</section>
+
+
+<!-- MILITARY -->
+<section>
+    <h2 class="section-title">Military Organisation</h2>
+
+    <div class="two-column">
+
+        <div class="content-box">
+            <h3>The Khalsa Army</h3>
+
+            <p>
+                Ranjit Singh reorganised the army and introduced
+                European-style training and discipline alongside
+                established Sikh military traditions.
+            </p>
+
+            <br>
+
+            <ul>
+                <li>Infantry</li>
+                <li>Cavalry</li>
+                <li>Artillery</li>
+                <li>Fortified positions</li>
+                <li>Modern military training</li>
+            </ul>
+        </div>
+
+
+        <div class="content-box">
+            <img
+                src="images/sikh-army.jpg"
+                class="feature-image"
+                alt="Sikh Army"
+            >
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ADMINISTRATION -->
+<section>
+    <h2 class="section-title">Administration & Governance</h2>
+
+    <div class="two-column">
+
+        <div class="content-box">
+            <h3>Central Administration</h3>
+
+            <p>
+                Lahore served as the principal political centre.
+                Important officials assisted the Maharaja in
+                managing revenue, military affairs and provincial
+                administration.
+            </p>
+
+            <br>
+
+            <ul>
+                <li>Provincial administration</li>
+                <li>Revenue collection</li>
+                <li>Military administration</li>
+                <li>Fort management</li>
+                <li>Diplomatic relations</li>
+            </ul>
+        </div>
+
+
+        <div class="content-box">
+            <h3>Religious & Cultural Diversity</h3>
+
+            <p>
+                The empire ruled over a diverse population including
+                Sikhs, Muslims and Hindus. Different communities
+                participated in administration, military service,
+                trade and cultural life.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ECONOMY -->
+<section>
+    <h2 class="section-title">Economy & Trade</h2>
+
+    <div class="facts">
+
+        <div class="fact">
+            <strong>Agriculture:</strong>
+            Agriculture was an important foundation of the economy
+            of Punjab.
+        </div>
+
+        <div class="fact">
+            <strong>Trade:</strong>
+            Punjab's location connected the empire with important
+            trade routes towards Central Asia and northern India.
+        </div>
+
+        <div class="fact">
+            <strong>Lahore:</strong>
+            Lahore developed as an important political, commercial
+            and cultural centre.
+        </div>
+
+        <div class="fact">
+            <strong>Crafts:</strong>
+            Textiles, metalwork, weapons and other crafts contributed
+            to the economic life of the region.
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ART & ARCHITECTURE -->
+<section>
+    <h2 class="section-title">Art, Architecture & Culture</h2>
+
+    <div class="two-column">
+
+        <div class="content-box">
+            <h3>Golden Temple</h3>
+
+            <p>
+                Harmandir Sahib at Amritsar became one of the most
+                important religious and cultural centres associated
+                with Sikh tradition.
+            </p>
+
+            <br>
+
+            <img
+                src="images/golden-temple.jpg"
+                class="feature-image"
+                alt="Golden Temple"
+            >
+        </div>
+
+
+        <div class="content-box">
+            <h3>Lahore Fort</h3>
+
+            <p>
+                Lahore remained an important centre of architecture,
+                court culture and artistic activity during the Sikh
+                period.
+            </p>
+
+            <br>
+
+            <img
+                src="images/lahore-fort-sikh.jpg"
+                class="feature-image"
+                alt="Lahore Fort"
+            >
+        </div>
+
+    </div>
+</section>
+
+
+<!-- KOH-I-NOOR -->
+<section>
+    <h2 class="section-title">The Koh-i-Noor</h2>
+
+    <div class="intro">
+
+        <p>
+            The Koh-i-Noor diamond became associated with the Sikh
+            Empire after it came into the possession of Maharaja
+            Ranjit Singh.
+        </p>
+
+        <br>
+
+        <p>
+            The diamond later passed into British possession after
+            the annexation of Punjab in 1849.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- ANGLO SIKH WARS -->
+<section>
+    <h2 class="section-title">Anglo-Sikh Wars</h2>
+
+    <div class="two-column">
+
+        <div class="content-box">
+            <h3>First Anglo-Sikh War</h3>
+
+            <p>
+                The First Anglo-Sikh War took place in
+                1845–1846 between the Sikh Empire and the
+                British East India Company.
+            </p>
+
+            <br>
+
+            <p>
+                The conflict ended with the Treaty of Lahore
+                and increased British influence over Punjab.
+            </p>
+        </div>
+
+
+        <div class="content-box">
+            <h3>Second Anglo-Sikh War</h3>
+
+            <p>
+                The Second Anglo-Sikh War occurred in
+                1848–1849.
+            </p>
+
+            <br>
+
+            <p>
+                Following the conflict, Punjab was annexed by
+                the British East India Company in 1849.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- DECLINE -->
+<section>
+    <h2 class="section-title">Decline of the Sikh Empire</h2>
+
+    <div class="intro">
+
+        <p>
+            The death of Maharaja Ranjit Singh in 1839 was followed
+            by political instability and struggles for power.
+        </p>
+
+        <br>
+
+        <p>
+            A succession of rulers and court conflicts weakened
+            central authority. Relations between the Sikh state
+            and the British East India Company eventually resulted
+            in the Anglo-Sikh Wars.
+        </p>
+
+        <br>
+
+        <p>
+            In 1849, after the Second Anglo-Sikh War, Punjab was
+            annexed by the British East India Company, bringing
+            the Sikh Empire to an end.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- TIMELINE -->
+<section>
+    <h2 class="section-title">Sikh Empire Timeline</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>1799</h3>
+            <p>
+                Ranjit Singh captured Lahore and strengthened
+                his position in Punjab.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1801</h3>
+            <p>
+                Ranjit Singh was formally proclaimed Maharaja
+                of the Sikh state.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1818</h3>
+            <p>
+                Multan came under Sikh control after a major
+                campaign.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1819</h3>
+            <p>
+                Kashmir was incorporated into the Sikh Empire.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1834</h3>
+            <p>
+                Peshawar came under Sikh control.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1839</h3>
+            <p>
+                Maharaja Ranjit Singh died.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1845–1846</h3>
+            <p>
+                First Anglo-Sikh War.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1848–1849</h3>
+            <p>
+                Second Anglo-Sikh War.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1849</h3>
+            <p>
+                Punjab was annexed by the British East India
+                Company.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- QUICK FACTS -->
+<section>
+    <h2 class="section-title">Quick Facts</h2>
+
+    <div class="facts">
+
+        <div class="fact">
+            <strong>Capital:</strong> Lahore
+        </div>
+
+        <div class="fact">
+            <strong>Major Ruler:</strong> Maharaja Ranjit Singh
+        </div>
+
+        <div class="fact">
+            <strong>Core Region:</strong> Punjab
+        </div>
+
+        <div class="fact">
+            <strong>Major Military Force:</strong> Khalsa Army
+        </div>
+
+        <div class="fact">
+            <strong>Important City:</strong> Amritsar
+        </div>
+
+        <div class="fact">
+            <strong>End:</strong> Annexation of Punjab in 1849
+        </div>
+
+    </div>
+</section>
+
+
+<!-- QUIZ -->
+<section>
+
+    <div class="quiz">
+
+        <h2>🧠 Test Your Knowledge</h2>
+
+        <div class="question">
+            <p>1. Who was the most prominent ruler of the Sikh Empire?</p>
+
+            <label>
+                <input type="radio" name="q1" value="a">
+                Maharaja Ranjit Singh
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="b">
+                Akbar
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="c">
+                Tipu Sultan
+            </label>
+        </div>
+
+
+        <div class="question">
+            <p>2. What was the capital of the Sikh Empire?</p>
+
+            <label>
+                <input type="radio" name="q2" value="a">
+                Delhi
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="b">
+                Lahore
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="c">
+                Agra
+            </label>
+        </div>
+
+
+        <div class="question">
+            <p>3. Which city is home to Harmandir Sahib?</p>
+
+            <label>
+                <input type="radio" name="q3" value="a">
+                Amritsar
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="b">
+                Multan
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="c">
+                Peshawar
+            </label>
+        </div>
+
+
+        <div class="question">
+            <p>4. When did the Sikh Empire come to an end?</p>
+
+            <label>
+                <input type="radio" name="q4" value="a">
+                1757
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="b">
+                1849
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="c">
+                1857
+            </label>
+        </div>
+
+
+        <div class="question">
+            <p>5. Which wars were fought between the Sikh Empire and the British?</p>
+
+            <label>
+                <input type="radio" name="q5" value="a">
+                Anglo-Mysore Wars
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="b">
+                Anglo-Maratha Wars
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="c">
+                Anglo-Sikh Wars
+            </label>
+        </div>
+
+
+        <button onclick="checkQuiz()">Submit Quiz</button>
+
+        <div id="result"></div>
+
+    </div>
+
+</section>
+
+
+<!-- BACK -->
+<div class="back-area">
+    <a href="medieval.html" class="back-btn">
+        ← Back to Medieval India
+    </a>
+</div>
+
+</main>
+
+
+<footer>
+    <p>© 2026 Bharat History Hub | Indian History Learning Project</p>
+</footer>
+
+
+<script>
+function checkQuiz() {
+
+    let score = 0;
+
+    const answers = {
+        q1: "a",
+        q2: "b",
+        q3: "a",
+        q4: "b",
+        q5: "c"
+    };
+
+    for (let question in answers) {
+
+        const selected = document.querySelector(
+            'input[name="' + question + '"]:checked'
+        );
+
+        if (selected && selected.value === answers[question]) {
+            score++;
+        }
+    }
+
+    document.getElementById("result").innerHTML =
+        "Your Score: " + score + " / 5";
+
+}
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gupta Empire | Bharat History Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f6f3ee;
+        }
+
+        .gupta-page {
+            max-width: 1200px;
+            margin: auto;
+            padding: 28px 20px 70px;
+        }
+
+        /* HERO */
+        .gupta-hero {
+            min-height: 450px;
+            border-radius: 24px;
+            background:
+                linear-gradient(
+                    rgba(20, 15, 10, .35),
+                    rgba(20, 15, 10, .68)
+                ),
+                url("images/gupta-hero.jpg") center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            padding: 40px 25px;
+        }
+
+        .hero-content .tag {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 30px;
+            background: rgba(255,255,255,.16);
+            border: 1px solid rgba(255,255,255,.35);
+            margin-bottom: 18px;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        .hero-content h1 {
+            font-size: 56px;
+            margin: 0 0 15px;
+            letter-spacing: .5px;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            line-height: 1.6;
+            margin: 5px 0;
+        }
+
+        /* SECTIONS */
+        .section {
+            margin-top: 52px;
+        }
+
+        .section-heading {
+            margin-bottom: 24px;
+        }
+
+        .section-heading h2 {
+            font-size: 32px;
+            margin: 0 0 8px;
+        }
+
+        .section-heading p {
+            color: #666;
+            margin: 0;
+        }
+
+        .text-content {
+            background: white;
+            padding: 28px;
+            border-radius: 18px;
+            box-shadow: 0 6px 22px rgba(0,0,0,.07);
+        }
+
+        .text-content p {
+            font-size: 17px;
+            line-height: 1.85;
+            margin-top: 0;
+        }
+
+        .text-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* FACT CARDS */
+        .fact-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .fact-card {
+            background: white;
+            padding: 23px;
+            border-radius: 17px;
+            border: 1px solid #eee;
+            box-shadow: 0 5px 18px rgba(0,0,0,.06);
+        }
+
+        .fact-card .label {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #8b4513;
+            margin-bottom: 8px;
+        }
+
+        .fact-card h3 {
+            margin: 0 0 8px;
+            font-size: 20px;
+        }
+
+        .fact-card p {
+            margin: 0;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* RULERS */
+        .ruler-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .ruler-card {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 7px 22px rgba(0,0,0,.08);
+            border: 1px solid #eee;
+        }
+
+        .ruler-image {
+            width: 100%;
+            height: 270px;
+            object-fit: contain;
+            background: #f0ede8;
+            display: block;
+        }
+
+        .ruler-content {
+            padding: 21px;
+        }
+
+        .ruler-content h3 {
+            margin: 0 0 10px;
+            font-size: 22px;
+        }
+
+        .ruler-content p {
+            margin: 0;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        /* HIGHLIGHT */
+        .highlight {
+            background: #fffaf2;
+            border-left: 5px solid #a05a2c;
+            border-radius: 14px;
+            padding: 25px 28px;
+            line-height: 1.8;
+        }
+
+        .highlight strong {
+            font-size: 20px;
+        }
+
+        /* TWO COLUMN */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 6px 20px rgba(0,0,0,.07);
+        }
+
+        .info-card h3 {
+            margin-top: 0;
+            font-size: 22px;
+        }
+
+        .info-card p,
+        .info-card li {
+            line-height: 1.75;
+            color: #555;
+        }
+
+        /* CULTURE CARDS */
+        .culture-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .culture-card {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(0,0,0,.07);
+        }
+
+        .culture-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .culture-content {
+            padding: 21px;
+        }
+
+        .culture-content h3 {
+            margin: 0 0 10px;
+        }
+
+        .culture-content p {
+            line-height: 1.7;
+            color: #555;
+            margin-bottom: 0;
+        }
+
+        /* MAP */
+        .map-section {
+            text-align: center;
+        }
+
+        .map-container {
+            background: white;
+            padding: 18px;
+            border-radius: 20px;
+            box-shadow: 0 7px 25px rgba(0,0,0,.08);
+        }
+
+        .map-container img {
+            width: 100%;
+            max-height: 520px;
+            object-fit: contain;
+            border-radius: 14px;
+            display: block;
+        }
+
+        .map-caption {
+            margin: 15px 5px 3px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* TIMELINE */
+        .timeline {
+            position: relative;
+            display: grid;
+            gap: 18px;
+        }
+
+        .timeline-card {
+            background: white;
+            padding: 22px 25px;
+            border-radius: 16px;
+            border-left: 4px solid #a05a2c;
+            box-shadow: 0 5px 18px rgba(0,0,0,.06);
+        }
+
+        .timeline-card .year {
+            font-weight: bold;
+            color: #8b4513;
+            font-size: 17px;
+        }
+
+        .timeline-card p {
+            margin-bottom: 0;
+            line-height: 1.65;
+            color: #555;
+        }
+
+        /* QUIZ */
+        .quiz-box {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 7px 25px rgba(0,0,0,.07);
+        }
+
+        .quiz-question {
+            padding-bottom: 22px;
+            margin-bottom: 22px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .quiz-question:last-of-type {
+            border-bottom: none;
+        }
+
+        .quiz-question p {
+            font-weight: 600;
+            line-height: 1.6;
+        }
+
+        .quiz-question label {
+            display: block;
+            padding: 9px 0;
+            cursor: pointer;
+            color: #555;
+        }
+
+        .quiz-btn {
+            background: #8b4513;
+            color: white;
+            border: none;
+            padding: 13px 27px;
+            border-radius: 9px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .quiz-btn:hover {
+            opacity: .9;
+        }
+
+        #quiz-result {
+            margin-top: 18px;
+            font-size: 19px;
+            font-weight: bold;
+        }
+
+        /* BACK */
+        .back-btn {
+            display: inline-block;
+            margin-top: 42px;
+            padding: 13px 23px;
+            background: #8b4513;
+            color: white;
+            text-decoration: none;
+            border-radius: 9px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+
+            .fact-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .ruler-grid,
+            .culture-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .gupta-page {
+                padding: 18px 14px 50px;
+            }
+
+            .gupta-hero {
+                min-height: 390px;
+            }
+
+            .hero-content h1 {
+                font-size: 38px;
+            }
+
+            .hero-content p {
+                font-size: 17px;
+            }
+
+            .section {
+                margin-top: 38px;
+            }
+
+            .section-heading h2 {
+                font-size: 27px;
+            }
+
+            .fact-grid,
+            .ruler-grid,
+            .culture-grid,
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .ruler-image {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+<header>
+    <nav>
+        <h2>Bharat History Hub</h2>
+
+        <div>
+            <a href="home.html">Home</a>
+            <a href="ancient.html">Ancient India</a>
+            <a href="test.html">Quiz</a>
+        </div>
+    </nav>
+</header>
+
+
+<main class="gupta-page">
+
+    <!-- HERO -->
+    <section class="gupta-hero">
+
+        <div class="hero-content">
+
+            <div class="tag">
+                ANCIENT INDIA • CLASSICAL AGE
+            </div>
+
+            <h1>Gupta Empire</h1>
+
+            <p>
+                A major imperial power of ancient India known for achievements
+                in art, literature, science and mathematics.
+            </p>
+
+            <p>
+                c. 4th – 6th century CE
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>About the Gupta Empire</h2>
+            <p>The rise of a major power in northern India</p>
+        </div>
+
+        <div class="text-content">
+
+            <p>
+                The Gupta Empire was one of the most influential political powers
+                of ancient India. Its core territories were located in northern
+                India, and its influence expanded considerably under several
+                powerful rulers.
+            </p>
+
+            <p>
+                The Gupta period is remembered for important developments in
+                Sanskrit literature, mathematics, astronomy, sculpture,
+                architecture and religious traditions. Because of these
+                achievements, the period is sometimes described as a
+                "Golden Age" of ancient India, although historians also point
+                out that this description does not apply equally to every
+                region or section of society.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- AT A GLANCE -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Gupta Empire at a Glance</h2>
+        </div>
+
+        <div class="fact-grid">
+
+            <div class="fact-card">
+                <div class="label">Founder</div>
+                <h3>Chandragupta I</h3>
+                <p>
+                    Generally regarded as the ruler who established the Gupta
+                    Empire as a major imperial power.
+                </p>
+            </div>
+
+            <div class="fact-card">
+                <div class="label">Famous Ruler</div>
+                <h3>Samudragupta</h3>
+                <p>
+                    Known for extensive military campaigns and political
+                    expansion.
+                </p>
+            </div>
+
+            <div class="fact-card">
+                <div class="label">Golden Age</div>
+                <h3>Classical India</h3>
+                <p>
+                    Famous for major achievements in culture, science and
+                    literature.
+                </p>
+            </div>
+
+            <div class="fact-card">
+                <div class="label">Major Centre</div>
+                <h3>Pataliputra</h3>
+                <p>
+                    Pataliputra remained an important political centre during
+                    the Gupta period.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RULERS -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Important Gupta Rulers</h2>
+            <p>The rulers who shaped the empire</p>
+        </div>
+
+        <div class="ruler-grid">
+
+            <div class="ruler-card">
+
+                <img
+                    src="images/chandragupta-i.jpg"
+                    alt="Chandragupta I"
+                    class="ruler-image"
+                >
+
+                <div class="ruler-content">
+
+                    <h3>Chandragupta I</h3>
+
+                    <p>
+                        Chandragupta I played a major role in transforming the
+                        Gupta family into an important imperial power. His
+                        marriage alliance with the Licchhavis strengthened
+                        his political position.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="ruler-card">
+
+                <img
+                    src="images/samudragupta.jpg"
+                    alt="Samudragupta"
+                    class="ruler-image"
+                >
+
+                <div class="ruler-content">
+
+                    <h3>Samudragupta</h3>
+
+                    <p>
+                        Samudragupta expanded Gupta influence through campaigns
+                        across northern and southern India. His achievements
+                        are described in the famous Allahabad Pillar inscription.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="ruler-card">
+
+                <img
+                    src="images/chandragupta-ii.jpg"
+                    alt="Chandragupta II"
+                    class="ruler-image"
+                >
+
+                <div class="ruler-content">
+
+                    <h3>Chandragupta II</h3>
+
+                    <p>
+                        Chandragupta II, also known as Vikramaditya in later
+                        traditions, expanded Gupta influence further and is
+                        associated with the defeat of Western Kshatrapa power.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="ruler-card">
+
+                <img
+                    src="images/kumaragupta-i.jpg"
+                    alt="Kumaragupta I"
+                    class="ruler-image"
+                >
+
+                <div class="ruler-content">
+
+                    <h3>Kumaragupta I</h3>
+
+                    <p>
+                        Kumaragupta I maintained the stability of the empire
+                        for a significant part of his reign and is associated
+                        with the continuation of Gupta cultural traditions.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="ruler-card">
+
+                <img
+                    src="images/skandagupta.jpg"
+                    alt="Skandagupta"
+                    class="ruler-image"
+                >
+
+                <div class="ruler-content">
+
+                    <h3>Skandagupta</h3>
+
+                    <p>
+                        Skandagupta is remembered for defending the empire
+                        against external pressures, including conflicts with
+                        the Hunas.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SAMUDRAGUPTA -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Samudragupta and Imperial Expansion</h2>
+        </div>
+
+        <div class="highlight">
+
+            <strong>The "Napoleon of India"?</strong>
+
+            <p>
+                Historian V. A. Smith famously compared Samudragupta with
+                Napoleon because of his military campaigns. However, this is
+                a historian's comparison rather than an ancient title.
+            </p>
+
+            <p>
+                The Allahabad Pillar inscription provides important information
+                about his campaigns, victories and relationships with different
+                rulers and regions.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ADMINISTRATION -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Administration and Society</h2>
+        </div>
+
+        <div class="two-column">
+
+            <div class="info-card">
+
+                <h3>Political Administration</h3>
+
+                <ul>
+                    <li>The king was the central political authority.</li>
+                    <li>The empire was divided into administrative units.</li>
+                    <li>Local rulers and officials played important roles.</li>
+                    <li>Different regions enjoyed varying degrees of autonomy.</li>
+                </ul>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <h3>Economy</h3>
+
+                <ul>
+                    <li>Agriculture formed an important economic base.</li>
+                    <li>Trade connected towns and different regions.</li>
+                    <li>Gupta gold coins are important historical sources.</li>
+                    <li>Land grants became an increasingly important feature.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCIENCE -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Science and Mathematics</h2>
+            <p>One of the most celebrated intellectual aspects of the period</p>
+        </div>
+
+        <div class="two-column">
+
+            <div class="info-card">
+
+                <h3>Mathematics</h3>
+
+                <p>
+                    The Gupta-era intellectual environment is associated with
+                    major developments in mathematics. Aryabhata, who lived
+                    around the late 5th and early 6th centuries CE, made
+                    important contributions to mathematics and astronomy.
+                </p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <h3>Astronomy</h3>
+
+                <p>
+                    Aryabhata's work included mathematical astronomy and
+                    calculations concerning planetary motion and eclipses.
+                    His ideas became highly influential in the history of
+                    Indian astronomy.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LITERATURE -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Literature and Education</h2>
+        </div>
+
+        <div class="text-content">
+
+            <p>
+                Sanskrit literature flourished during the Gupta period.
+                Kalidasa is one of the most celebrated literary figures
+                associated with classical Sanskrit literature.
+            </p>
+
+            <p>
+                Works of literature, inscriptions and religious texts from
+                this broad period provide valuable evidence about language,
+                culture and intellectual life in ancient India.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ART & CULTURE -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Art, Architecture and Culture</h2>
+        </div>
+
+        <div class="culture-grid">
+
+            <div class="culture-card">
+
+                <img
+                    src="images/gupta-sculpture.jpg"
+                    alt="Gupta Sculpture"
+                >
+
+                <div class="culture-content">
+
+                    <h3>Gupta Sculpture</h3>
+
+                    <p>
+                        Gupta sculpture is known for balanced proportions,
+                        refined features and a calm spiritual expression.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="culture-card">
+
+                <img
+                    src="images/ajanta-gupta.jpg"
+                    alt="Ajanta Art"
+                >
+
+                <div class="culture-content">
+
+                    <h3>Ajanta Paintings</h3>
+
+                    <p>
+                        Several important Ajanta paintings belong to the
+                        broader cultural environment of the Gupta and
+                        post-Gupta period.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="culture-card">
+
+                <img
+                    src="images/gupta-temple.jpg"
+                    alt="Gupta Temple Architecture"
+                >
+
+                <div class="culture-content">
+
+                    <h3>Temple Architecture</h3>
+
+                    <p>
+                        The Gupta period witnessed important developments in
+                        early structural Hindu temple architecture.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RELIGION -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Religion</h2>
+        </div>
+
+        <div class="two-column">
+
+            <div class="info-card">
+
+                <h3>Hindu Traditions</h3>
+
+                <p>
+                    Hindu traditions, including Vaishnavism and Shaivism,
+                    received significant patronage during the Gupta period.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <h3>Buddhism and Jainism</h3>
+
+                <p>
+                    Buddhism and Jainism also continued to exist and develop
+                    in different parts of the subcontinent during this period.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAP -->
+    <section class="section map-section">
+
+        <div class="section-heading">
+            <h2>Gupta Empire Map</h2>
+            <p>Broad extent of Gupta political influence</p>
+        </div>
+
+        <div class="map-container">
+
+            <img
+                src="images/gupta-map.jpg"
+                alt="Map of Gupta Empire"
+            >
+
+            <p class="map-caption">
+                Gupta political control and influence changed over time.
+                The map represents the broad extent associated with the empire.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- COINS -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Gupta Coinage</h2>
+        </div>
+
+        <div class="text-content">
+
+            <img
+                src="images/gupta-coins.jpg"
+                alt="Gupta Gold Coins"
+                style="
+                    width:100%;
+                    max-height:400px;
+                    object-fit:contain;
+                    border-radius:15px;
+                    background:#eee;
+                    display:block;
+                "
+            >
+
+            <p style="margin-top:20px;">
+                Gupta gold coins are among the most valuable sources for
+                understanding the rulers, titles, symbols and artistic
+                traditions of the period.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- DECLINE -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Decline of the Gupta Empire</h2>
+        </div>
+
+        <div class="text-content">
+
+            <p>
+                After the reign of Skandagupta, the Gupta Empire gradually
+                faced political and economic difficulties. Conflicts with
+                the Hunas and the growing power of regional rulers weakened
+                central authority.
+            </p>
+
+            <p>
+                By the later 6th century CE, Gupta political power had
+                significantly declined and several regional kingdoms became
+                more prominent.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TIMELINE -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Gupta Empire Timeline</h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-card">
+                <div class="year">c. 4th century CE</div>
+                <p>
+                    Chandragupta I establishes the Gupta dynasty as a major
+                    political power.
+                </p>
+            </div>
+
+            <div class="timeline-card">
+                <div class="year">Samudragupta</div>
+                <p>
+                    Extensive military campaigns expand Gupta influence
+                    across northern India and beyond.
+                </p>
+            </div>
+
+            <div class="timeline-card">
+                <div class="year">Chandragupta II</div>
+                <p>
+                    Gupta influence reaches a major stage of development;
+                    Western Kshatrapa territories are brought under Gupta rule.
+                </p>
+            </div>
+
+            <div class="timeline-card">
+                <div class="year">Kumaragupta I</div>
+                <p>
+                    The empire continues under Kumaragupta I.
+                </p>
+            </div>
+
+            <div class="timeline-card">
+                <div class="year">Skandagupta</div>
+                <p>
+                    The ruler faces major external pressures, including
+                    conflicts involving the Hunas.
+                </p>
+            </div>
+
+            <div class="timeline-card">
+                <div class="year">Late 5th–6th century CE</div>
+                <p>
+                    Gupta political authority gradually declines and regional
+                    powers become increasingly independent.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUICK FACTS -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Quick Facts</h2>
+        </div>
+
+        <div class="fact-grid">
+
+            <div class="fact-card">
+                <div class="label">Fact 01</div>
+                <h3>Samudragupta</h3>
+                <p>
+                    His achievements are described in the Allahabad Pillar
+                    inscription.
+                </p>
+            </div>
+
+            <div class="fact-card">
+                <div class="label">Fact 02</div>
+                <h3>Kalidasa</h3>
+                <p>
+                    One of the greatest names in classical Sanskrit literature.
+                </p>
+            </div>
+
+            <div class="fact-card">
+                <div class="label">Fact 03</div>
+                <h3>Aryabhata</h3>
+                <p>
+                    Made important contributions to mathematics and astronomy.
+                </p>
+            </div>
+
+            <div class="fact-card">
+                <div class="label">Fact 04</div>
+                <h3>Gold Coins</h3>
+                <p>
+                    Gupta coinage provides valuable historical evidence.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUIZ -->
+    <section class="section">
+
+        <div class="section-heading">
+            <h2>Test Your Knowledge</h2>
+            <p>Let's see how much you remember.</p>
+        </div>
+
+        <div class="quiz-box">
+
+            <div class="quiz-question">
+
+                <p>1. Who is generally regarded as the founder of the Gupta Empire?</p>
+
+                <label>
+                    <input type="radio" name="q1" value="a">
+                    Chandragupta I
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="b">
+                    Ashoka
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="c">
+                    Harshavardhana
+                </label>
+
+            </div>
+
+
+            <div class="quiz-question">
+
+                <p>2. Which ruler is famous for extensive military campaigns?</p>
+
+                <label>
+                    <input type="radio" name="q2" value="a">
+                    Samudragupta
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="b">
+                    Kumaragupta
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="c">
+                    Skandagupta
+                </label>
+
+            </div>
+
+
+            <div class="quiz-question">
+
+                <p>3. Which famous mathematician and astronomer lived around the Gupta period?</p>
+
+                <label>
+                    <input type="radio" name="q3" value="a">
+                    Aryabhata
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="b">
+                    Chanakya
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="c">
+                    Panini
+                </label>
+
+            </div>
+
+
+            <div class="quiz-question">
+
+                <p>4. Which ruler is associated with the defeat of the Western Kshatrapas?</p>
+
+                <label>
+                    <input type="radio" name="q4" value="a">
+                    Chandragupta II
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="b">
+                    Samudragupta
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="c">
+                    Skandagupta
+                </label>
+
+            </div>
+
+
+            <div class="quiz-question">
+
+                <p>5. Which language was especially important in Gupta literary culture?</p>
+
+                <label>
+                    <input type="radio" name="q5" value="a">
+                    Sanskrit
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="b">
+                    Persian
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="c">
+                    Arabic
+                </label>
+
+            </div>
+
+
+            <button class="quiz-btn" onclick="checkQuiz()">
+                Submit Quiz
+            </button>
+
+            <div id="quiz-result"></div>
+
+        </div>
+
+    </section>
+
+
+    <a href="ancient.html" class="back-btn">
+        ← Back to Ancient India
+    </a>
+
+</main>
+
+
+<footer>
+    <p>© 2026 Bharat History Hub | Indian History Learning Project</p>
+</footer>
+
+
+<script>
+function checkQuiz() {
+
+    const answers = {
+        q1: "a",
+        q2: "a",
+        q3: "a",
+        q4: "a",
+        q5: "a"
+    };
+
+    let score = 0;
+
+    for (let question in answers) {
+
+        const selected = document.querySelector(
+            'input[name="' + question + '"]:checked'
+        );
+
+        if (selected && selected.value === answers[question]) {
+            score++;
+        }
+    }
+
+    document.getElementById("quiz-result").innerHTML =
+        "Your Score: " + score + " / 5";
+}
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

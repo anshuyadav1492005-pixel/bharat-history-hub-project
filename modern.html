@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Modern India | Bharat History Hub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f6f2ea;
+            color: #252525;
+            line-height: 1.7;
+        }
+
+        /* ================= HEADER ================= */
+
+        header {
+            background: #101010;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.25);
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #d89442;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e4a04d;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 500px;
+            padding: 80px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+
+            background:
+                linear-gradient(rgba(20,20,20,0.72), rgba(20,20,20,0.72)),
+                url("images/modern-india-hero.jpg");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 720px;
+        }
+
+        .eyebrow {
+            color: #e2a052;
+            font-weight: bold;
+            letter-spacing: 3px;
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 65px;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #e0a057;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            color: #eee;
+        }
+
+        .period {
+            margin-top: 25px;
+            display: inline-block;
+            padding: 10px 22px;
+            border: 1px solid #e0a057;
+            border-radius: 30px;
+            color: #f2c17f;
+        }
+
+        /* ================= MAIN ================= */
+
+        main {
+            width: 90%;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        section {
+            padding: 70px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title .small {
+            color: #b87831;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+            color: #18263d;
+            margin: 8px 0;
+        }
+
+        .section-title p {
+            max-width: 750px;
+            margin: auto;
+            color: #666;
+        }
+
+        /* ================= INTRO ================= */
+
+        .intro {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            font-size: 18px;
+        }
+
+        .intro strong {
+            color: #a96627;
+        }
+
+        /* ================= FACT CARDS ================= */
+
+        .fact-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .fact-card {
+            background: white;
+            padding: 28px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 7px 25px rgba(0,0,0,0.08);
+            border-top: 4px solid #d08a3e;
+        }
+
+        .fact-card h3 {
+            color: #192d4b;
+            font-size: 28px;
+        }
+
+        .fact-card p {
+            color: #666;
+        }
+
+        /* ================= TIMELINE ================= */
+
+        .timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .timeline::before {
+            content: "";
+            position: absolute;
+            left: 50%;
+            width: 4px;
+            top: 0;
+            bottom: 0;
+            background: #c88942;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            width: 50%;
+            padding: 20px 40px;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+        }
+
+        .timeline-content h3 {
+            color: #ad6d2b;
+            margin-bottom: 8px;
+        }
+
+        /* ================= MOVEMENT CARDS ================= */
+
+        .movement-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .movement-card {
+            background: white;
+            border-radius: 18px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .movement-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .movement-card .number {
+            font-size: 38px;
+            font-weight: bold;
+            color: #c9873c;
+        }
+
+        .movement-card h3 {
+            color: #182b47;
+            font-size: 24px;
+            margin: 10px 0;
+        }
+
+        /* ================= PEOPLE ================= */
+
+        .people-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .person-card {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.09);
+            transition: 0.3s;
+        }
+
+        .person-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .person-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .person-info {
+            padding: 24px;
+        }
+
+        .person-info h3 {
+            color: #1d304d;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .role {
+            color: #b4712c;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        /* ================= SPECIAL FEATURE ================= */
+
+        .feature {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            align-items: center;
+            background: white;
+            padding: 35px;
+            border-radius: 22px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+        }
+
+        .feature img {
+            width: 100%;
+            height: 360px;
+            object-fit: contain;
+            background: #eee9df;
+            border-radius: 15px;
+        }
+
+        .feature h3 {
+            font-size: 32px;
+            color: #1c304e;
+            margin-bottom: 15px;
+        }
+
+        .feature ul {
+            padding-left: 22px;
+        }
+
+        /* ================= 1857 ================= */
+
+        .revolt {
+            background: #17253a;
+            color: white;
+            border-radius: 25px;
+            padding: 50px;
+        }
+
+        .revolt h2 {
+            color: #e4a04d;
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .revolt-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+        }
+
+        .revolt-box {
+            background: rgba(255,255,255,0.08);
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .revolt-box h3 {
+            color: #efbd79;
+            margin-bottom: 10px;
+        }
+
+        /* ================= QUIZ ================= */
+
+        .quiz {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+        }
+
+        .question {
+            margin-bottom: 30px;
+        }
+
+        .question h3 {
+            color: #1b2d48;
+            margin-bottom: 12px;
+        }
+
+        .question label {
+            display: block;
+            padding: 8px;
+            cursor: pointer;
+        }
+
+        .quiz button {
+            background: #111;
+            color: white;
+            border: none;
+            padding: 13px 28px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .quiz button:hover {
+            background: #b6742d;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #101010;
+            color: white;
+            text-align: center;
+            padding: 35px;
+            margin-top: 60px;
+        }
+
+        footer span {
+            color: #d89442;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 900px) {
+
+            .hero h1 {
+                font-size: 45px;
+            }
+
+            .fact-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .movement-grid,
+            .people-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .feature,
+            .revolt-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 650px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 60px 6%;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .fact-grid,
+            .movement-grid,
+            .people-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline::before {
+                left: 10px;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(even) {
+                width: 100%;
+                left: 0;
+                text-align: left;
+                padding-left: 35px;
+            }
+
+            section {
+                padding: 45px 0;
+            }
+
+            .section-title h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+        🏛️ Bharat History <span>Hub</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="home.html">Explore</a>
+        <a href="medieval.html">Medieval</a>
+        <a href="modern.html">Modern</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            MODERN INDIA
+        </div>
+
+        <h1>
+            The Journey of <span>Modern India</span>
+        </h1>
+
+        <p>
+            Explore the transformation of India from the expansion of
+            European powers and British rule to the Revolt of 1857,
+            the rise of nationalism, the freedom struggle and
+            Independence in 1947.
+        </p>
+
+        <div class="period">
+            c. 1700s – 1947
+        </div>
+
+    </div>
+
+</section>
+
+
+<main>
+
+
+<!-- ================= INTRODUCTION ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">BEGIN THE JOURNEY</div>
+        <h2>Introduction to Modern India</h2>
+    </div>
+
+    <div class="intro">
+
+        <p>
+            The history of Modern India witnessed major political,
+            economic and social transformations. The decline of several
+            regional powers created opportunities for European trading
+            companies, particularly the British East India Company,
+            to expand their political influence.
+        </p>
+
+        <br>
+
+        <p>
+            British expansion, economic policies and administrative
+            changes deeply affected Indian society and economy.
+            At the same time, social and religious reform movements
+            encouraged new ideas about education, society and rights.
+        </p>
+
+        <br>
+
+        <p>
+            During the nineteenth and twentieth centuries, Indian
+            nationalism developed into a powerful political movement.
+            The <strong>Revolt of 1857</strong>, formation of the
+            <strong>Indian National Congress</strong>, Swadeshi movement,
+            Gandhian movements, revolutionary activities and the
+            <strong>Quit India Movement</strong> were important stages
+            in the struggle against colonial rule.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= AT A GLANCE ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">AT A GLANCE</div>
+        <h2>Modern India in Numbers & Events</h2>
+    </div>
+
+    <div class="fact-grid">
+
+        <div class="fact-card">
+            <h3>1757</h3>
+            <p>Battle of Plassey</p>
+        </div>
+
+        <div class="fact-card">
+            <h3>1857</h3>
+            <p>Great Revolt of 1857</p>
+        </div>
+
+        <div class="fact-card">
+            <h3>1885</h3>
+            <p>Indian National Congress founded</p>
+        </div>
+
+        <div class="fact-card">
+            <h3>1947</h3>
+            <p>India became independent</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BRITISH EXPANSION ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">COLONIAL EXPANSION</div>
+        <h2>Rise of British Power</h2>
+    </div>
+
+    <div class="movement-grid">
+
+        <div class="movement-card">
+            <div class="number">01</div>
+            <h3>Battle of Plassey</h3>
+            <p>
+                Fought in 1757 between the East India Company and
+                Siraj-ud-daulah of Bengal. The Company victory
+                strengthened its political influence in Bengal.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">02</div>
+            <h3>Battle of Buxar</h3>
+            <p>
+                The 1764 battle further strengthened Company power
+                in eastern India and was followed by important
+                revenue and administrative developments.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">03</div>
+            <h3>Subsidiary Alliance</h3>
+            <p>
+                Associated with Lord Wellesley, this system enabled
+                the Company to increase its political influence
+                over Indian states.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">04</div>
+            <h3>Doctrine of Lapse</h3>
+            <p>
+                Associated with Lord Dalhousie, the policy was used
+                to annex certain states where rulers were considered
+                to have no legitimate natural heir.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">05</div>
+            <h3>Economic Policies</h3>
+            <p>
+                Land revenue systems, trade policies and colonial
+                economic structures significantly changed Indian
+                agriculture, handicrafts and commerce.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">06</div>
+            <h3>Social & Educational Change</h3>
+            <p>
+                New educational institutions, print culture and
+                social reform movements contributed to changing
+                intellectual and social life.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= 1857 ================= -->
+
+<section>
+
+    <div class="revolt">
+
+        <h2>⚔️ The Revolt of 1857</h2>
+
+        <div class="revolt-grid">
+
+            <div class="revolt-box">
+
+                <h3>Major Causes</h3>
+
+                <ul>
+                    <li>Political annexations and expansion</li>
+                    <li>Economic grievances</li>
+                    <li>Military dissatisfaction</li>
+                    <li>Social and religious concerns</li>
+                    <li>Immediate controversy over new rifle cartridges</li>
+                </ul>
+
+            </div>
+
+            <div class="revolt-box">
+
+                <h3>Important Leaders</h3>
+
+                <ul>
+                    <li>Bahadur Shah Zafar</li>
+                    <li>Rani Lakshmibai</li>
+                    <li>Nana Sahib</li>
+                    <li>Tantia Tope</li>
+                    <li>Kunwar Singh</li>
+                    <li>Begum Hazrat Mahal</li>
+                    <li>Bakht Khan</li>
+                    <li>Mangal Pandey</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= 1857 LEADERS ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">1857</div>
+        <h2>Leaders of the Great Revolt</h2>
+    </div>
+
+    <div class="people-grid">
+
+        <div class="person-card">
+            <img src="images/bahadur-shah-zafar.jpg" alt="Bahadur Shah Zafar">
+            <div class="person-info">
+                <h3>Bahadur Shah Zafar</h3>
+                <div class="role">Symbolic Leader of 1857</div>
+                <p>
+                    The last Mughal emperor became an important
+                    symbolic figure during the Revolt of 1857.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/rani-lakshmibai.jpg" alt="Rani Lakshmibai">
+            <div class="person-info">
+                <h3>Rani Lakshmibai</h3>
+                <div class="role">Leader at Jhansi</div>
+                <p>
+                    The queen of Jhansi became one of the prominent
+                    leaders associated with the 1857 uprising.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/tantia-tope.jpg" alt="Tantia Tope">
+            <div class="person-info">
+                <h3>Tantia Tope</h3>
+                <div class="role">Military Leader</div>
+                <p>
+                    A prominent military commander who continued
+                    resistance after the initial uprising.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/nana-sahib.jpg" alt="Nana Sahib">
+            <div class="person-info">
+                <h3>Nana Sahib</h3>
+                <div class="role">Kanpur Leader</div>
+                <p>
+                    An important figure associated with the uprising
+                    in the Kanpur region.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/kunwar-singh.jpg" alt="Kunwar Singh">
+            <div class="person-info">
+                <h3>Kunwar Singh</h3>
+                <div class="role">Bihar Leader</div>
+                <p>
+                    The zamindar and military leader from Bihar
+                    played an important role in the revolt.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/begum-hazrat-mahal.jpg" alt="Begum Hazrat Mahal">
+            <div class="person-info">
+                <h3>Begum Hazrat Mahal</h3>
+                <div class="role">Leader in Awadh</div>
+                <p>
+                    She played a significant role in organizing
+                    resistance against British rule in Awadh.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= NATIONALISM ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">RISE OF NATIONALISM</div>
+        <h2>Growth of Indian National Movement</h2>
+    </div>
+
+    <div class="movement-grid">
+
+        <div class="movement-card">
+            <div class="number">1885</div>
+            <h3>Indian National Congress</h3>
+            <p>
+                The Indian National Congress was established in
+                1885 and became an important platform for political
+                discussion and later the national movement.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">1905</div>
+            <h3>Swadeshi Movement</h3>
+            <p>
+                The movement developed in response to the partition
+                of Bengal and promoted indigenous goods and
+                national political activity.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">1919</div>
+            <h3>Jallianwala Bagh</h3>
+            <p>
+                The massacre at Amritsar in April 1919 became a
+                major turning point in India's anti-colonial politics.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">1920</div>
+            <h3>Non-Cooperation Movement</h3>
+            <p>
+                Mahatma Gandhi led a nationwide campaign encouraging
+                Indians to withdraw cooperation from colonial
+                institutions.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">1930</div>
+            <h3>Civil Disobedience</h3>
+            <p>
+                The Salt March and wider Civil Disobedience Movement
+                challenged colonial laws and expanded mass participation.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">1942</div>
+            <h3>Quit India Movement</h3>
+            <p>
+                The Quit India Movement called for an end to
+                British rule and became one of the major mass
+                movements of the freedom struggle.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MAJOR LEADERS ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">NATIONAL LEADERS</div>
+        <h2>Major Leaders of the Freedom Movement</h2>
+        <p>
+            Important personalities who contributed through political
+            organization, mass movements, journalism, social reform
+            and constitutional or revolutionary activities.
+        </p>
+    </div>
+
+    <div class="people-grid">
+
+        <div class="person-card">
+            <img src="images/dadabhai-naoroji.jpg" alt="Dadabhai Naoroji">
+            <div class="person-info">
+                <h3>Dadabhai Naoroji</h3>
+                <div class="role">Early Nationalist</div>
+                <p>
+                    Known for his economic critique of colonial rule
+                    and the Drain of Wealth theory.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/bal-gangadhar-tilak.jpg" alt="Bal Gangadhar Tilak">
+            <div class="person-info">
+                <h3>Bal Gangadhar Tilak</h3>
+                <div class="role">Nationalist Leader</div>
+                <p>
+                    A prominent nationalist who promoted political
+                    mobilization and public participation.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/lala-lajpat-rai.jpg" alt="Lala Lajpat Rai">
+            <div class="person-info">
+                <h3>Lala Lajpat Rai</h3>
+                <div class="role">Lal-Bal-Pal</div>
+                <p>
+                    A major nationalist leader and one of the
+                    Lal-Bal-Pal trio.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/bipin-chandra-pal.jpg" alt="Bipin Chandra Pal">
+            <div class="person-info">
+                <h3>Bipin Chandra Pal</h3>
+                <div class="role">Nationalist Leader</div>
+                <p>
+                    A strong advocate of Swadeshi, national education
+                    and political self-reliance.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/gopal-krishna-gokhale.jpg" alt="Gopal Krishna Gokhale">
+            <div class="person-info">
+                <h3>Gopal Krishna Gokhale</h3>
+                <div class="role">Moderate Nationalist</div>
+                <p>
+                    A prominent political leader who emphasized
+                    constitutional methods and public education.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/sarojini-naidu.jpg" alt="Sarojini Naidu">
+            <div class="person-info">
+                <h3>Sarojini Naidu</h3>
+                <div class="role">Nationalist & Poet</div>
+                <p>
+                    A leading nationalist, poet and prominent woman
+                    participant in India's freedom movement.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GANDHI ================= -->
+
+<section>
+
+    <div class="feature">
+
+        <img src="images/mahatma-gandhi.jpg" alt="Mahatma Gandhi">
+
+        <div>
+
+            <div class="small">MASS MOVEMENT</div>
+
+            <h3>Mahatma Gandhi & Non-Violent Resistance</h3>
+
+            <p>
+                Mohandas Karamchand Gandhi became one of the central
+                figures of India's national movement. His political
+                methods emphasized mass participation, non-violence
+                and civil disobedience.
+            </p>
+
+            <br>
+
+            <ul>
+                <li>Champaran Satyagraha – 1917</li>
+                <li>Kheda Satyagraha – 1918</li>
+                <li>Ahmedabad Mill Strike – 1918</li>
+                <li>Non-Cooperation Movement – 1920–22</li>
+                <li>Salt March – 1930</li>
+                <li>Quit India Movement – 1942</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= REVOLUTIONARIES ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">REVOLUTIONARY MOVEMENT</div>
+        <h2>Revolutionaries of the Freedom Struggle</h2>
+    </div>
+
+    <div class="people-grid">
+
+        <div class="person-card">
+            <img src="images/bhagat-singh.jpg" alt="Bhagat Singh">
+            <div class="person-info">
+                <h3>Bhagat Singh</h3>
+                <div class="role">Revolutionary</div>
+                <p>
+                    A prominent revolutionary whose writings and
+                    political activities influenced young Indians.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/chandrashekhar-azad.jpg" alt="Chandrashekhar Azad">
+            <div class="person-info">
+                <h3>Chandrashekhar Azad</h3>
+                <div class="role">Revolutionary Leader</div>
+                <p>
+                    An important member and leader within revolutionary
+                    organizations in northern India.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/rajguru.jpg" alt="Rajguru">
+            <div class="person-info">
+                <h3>Shivaram Rajguru</h3>
+                <div class="role">Revolutionary</div>
+                <p>
+                    A revolutionary associated with the Hindustan
+                    Socialist Republican Association.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/sukhdev.jpg" alt="Sukhdev">
+            <div class="person-info">
+                <h3>Sukhdev Thapar</h3>
+                <div class="role">Revolutionary</div>
+                <p>
+                    A leading revolutionary associated with the
+                    HSRA and the Lahore revolutionary movement.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/ram-prasad-bismil.jpg" alt="Ram Prasad Bismil">
+            <div class="person-info">
+                <h3>Ram Prasad Bismil</h3>
+                <div class="role">Revolutionary</div>
+                <p>
+                    Poet, revolutionary and prominent participant
+                    in the Kakori action of 1925.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/ashfaqulla-khan.jpg" alt="Ashfaqulla Khan">
+            <div class="person-info">
+                <h3>Ashfaqulla Khan</h3>
+                <div class="role">Kakori Revolutionary</div>
+                <p>
+                    A revolutionary associated with the Kakori
+                    action and the Hindustan Republican Association.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/udham-singh.jpg" alt="Udham Singh">
+            <div class="person-info">
+                <h3>Udham Singh</h3>
+                <div class="role">Revolutionary Activist</div>
+                <p>
+                    He became associated with the anti-colonial
+                    struggle following the events of 1919.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/surya-sen.jpg" alt="Surya Sen">
+            <div class="person-info">
+                <h3>Surya Sen</h3>
+                <div class="role">Chittagong Revolutionary</div>
+                <p>
+                    Led the Chittagong Armoury Raid of 1930 and
+                    organized revolutionary activities in Bengal.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/batukeshwar-dutt.jpg" alt="Batukeshwar Dutt">
+            <div class="person-info">
+                <h3>Batukeshwar Dutt</h3>
+                <div class="role">Revolutionary</div>
+                <p>
+                    Worked with Bhagat Singh and participated in
+                    the Central Legislative Assembly bombing in 1929.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SUBHAS CHANDRA BOSE ================= -->
+
+<section>
+
+    <div class="feature">
+
+        <img src="images/subhas-chandra-bose.jpg" alt="Subhas Chandra Bose">
+
+        <div>
+
+            <div class="small">INDIAN NATIONAL ARMY</div>
+
+            <h3>Subhas Chandra Bose</h3>
+
+            <p>
+                Subhas Chandra Bose was a major nationalist leader
+                who advocated a more militant approach to ending
+                British colonial rule.
+            </p>
+
+            <br>
+
+            <ul>
+                <li>Former Congress president</li>
+                <li>Associated with the Forward Bloc</li>
+                <li>Leadership of the Indian National Army</li>
+                <li>Provisional Government of Free India</li>
+                <li>Major figure of the Azad Hind movement</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WOMEN ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">WOMEN IN THE FREEDOM STRUGGLE</div>
+        <h2>Women Freedom Fighters & Leaders</h2>
+    </div>
+
+    <div class="people-grid">
+
+        <div class="person-card">
+            <img src="images/bhikaiji-cama.jpg" alt="Bhikhaiji Cama">
+            <div class="person-info">
+                <h3>Bhikhaiji Cama</h3>
+                <div class="role">Nationalist Activist</div>
+                <p>
+                    An early nationalist activist who worked from
+                    abroad for India's cause.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/annie-besant.jpg" alt="Annie Besant">
+            <div class="person-info">
+                <h3>Annie Besant</h3>
+                <div class="role">Home Rule Movement</div>
+                <p>
+                    A prominent political activist associated with
+                    the Home Rule movement in India.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/aruna-asaf-ali.jpg" alt="Aruna Asaf Ali">
+            <div class="person-info">
+                <h3>Aruna Asaf Ali</h3>
+                <div class="role">Quit India Movement</div>
+                <p>
+                    She became a prominent figure of the Quit India
+                    Movement and underground resistance.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/usha-mehta.jpg" alt="Usha Mehta">
+            <div class="person-info">
+                <h3>Usha Mehta</h3>
+                <div class="role">Underground Activist</div>
+                <p>
+                    Associated with the underground Congress Radio
+                    during the Quit India Movement.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/matangini-hazra.jpg" alt="Matangini Hazra">
+            <div class="person-info">
+                <h3>Matangini Hazra</h3>
+                <div class="role">Quit India Activist</div>
+                <p>
+                    A participant in the Quit India Movement who
+                    became a symbol of resistance in Bengal.
+                </p>
+            </div>
+        </div>
+
+        <div class="person-card">
+            <img src="images/lakshmi-sahgal.jpg" alt="Lakshmi Sahgal">
+            <div class="person-info">
+                <h3>Captain Lakshmi Sahgal</h3>
+                <div class="role">Indian National Army</div>
+                <p>
+                    A prominent officer of the women's regiment
+                    associated with the Indian National Army.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= OTHER RESISTANCE ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">BEYOND THE MAINSTREAM</div>
+        <h2>Tribal & Regional Resistance</h2>
+    </div>
+
+    <div class="movement-grid">
+
+        <div class="movement-card">
+            <div class="number">01</div>
+            <h3>Birsa Munda</h3>
+            <p>
+                Birsa Munda led a major tribal movement in the
+                Chotanagpur region against colonial rule and
+                exploitative systems.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">02</div>
+            <h3>Alluri Sitarama Raju</h3>
+            <p>
+                He led the Rampa Rebellion in the tribal areas
+                of present-day Andhra Pradesh.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">03</div>
+            <h3>Sidhu & Kanhu Murmu</h3>
+            <p>
+                The brothers were major leaders of the Santhal
+                rebellion of 1855–56.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">04</div>
+            <h3>Rani Gaidinliu</h3>
+            <p>
+                A Naga spiritual and political leader who resisted
+                British authority in the northeastern region.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">05</div>
+            <h3>Kanaklata Barua</h3>
+            <p>
+                A young Assamese participant in the Quit India
+                Movement.
+            </p>
+        </div>
+
+        <div class="movement-card">
+            <div class="number">06</div>
+            <h3>Vanchinathan</h3>
+            <p>
+                A revolutionary associated with anti-colonial
+                activities in southern India.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= IMPORTANT EVENTS ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">KEY EVENTS</div>
+        <h2>Modern India Timeline</h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>1757</h3>
+                <p>Battle of Plassey.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>1764</h3>
+                <p>Battle of Buxar.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>1857</h3>
+                <p>Revolt of 1857.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>1885</h3>
+                <p>Formation of the Indian National Congress.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>1905</h3>
+                <p>Partition of Bengal and Swadeshi Movement.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>1919</h3>
+                <p>Jallianwala Bagh massacre and Rowlatt Satyagraha.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>1920–22</h3>
+                <p>Non-Cooperation Movement.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>1930</h3>
+                <p>Salt March and Civil Disobedience Movement.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>1942</h3>
+                <p>Quit India Movement.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>1947</h3>
+                <p>India achieved independence.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= INDEPENDENCE ================= -->
+
+<section>
+
+    <div class="feature">
+
+        <img src="images/independence-1947.jpg" alt="Indian Independence 1947">
+
+        <div>
+
+            <div class="small">THE END OF COLONIAL RULE</div>
+
+            <h3>Independence – 15 August 1947</h3>
+
+            <p>
+                After decades of political movements, mass
+                mobilization, revolutionary activities and
+                negotiations, British colonial rule in India ended
+                in 1947.
+            </p>
+
+            <br>
+
+            <p>
+                India became an independent nation on
+                <strong>15 August 1947</strong>. The independence
+                process was accompanied by the Partition of British
+                India and the creation of India and Pakistan.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= QUIZ ================= -->
+
+<section>
+
+    <div class="section-title">
+        <div class="small">TEST YOUR KNOWLEDGE</div>
+        <h2>Modern India Quiz</h2>
+    </div>
+
+    <div class="quiz">
+
+        <div class="question">
+
+            <h3>1. In which year was the Indian National Congress founded?</h3>
+
+            <label>
+                <input type="radio" name="q1" value="a">
+                1857
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="b">
+                1885
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="c">
+                1905
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>2. Who was associated with the leadership of the Indian National Army?</h3>
+
+            <label>
+                <input type="radio" name="q2" value="a">
+                Subhas Chandra Bose
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="b">
+                Gopal Krishna Gokhale
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="c">
+                Dadabhai Naoroji
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>3. The Salt March took place in which year?</h3>
+
+            <label>
+                <input type="radio" name="q3" value="a">
+                1919
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="b">
+                1922
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="c">
+                1930
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>4. Who was a prominent leader of the Revolt of 1857 in Jhansi?</h3>
+
+            <label>
+                <input type="radio" name="q4" value="a">
+                Rani Lakshmibai
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="b">
+                Sarojini Naidu
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="c">
+                Usha Mehta
+            </label>
+
+        </div>
+
+
+        <div class="question">
+
+            <h3>5. The Quit India Movement was launched in:</h3>
+
+            <label>
+                <input type="radio" name="q5" value="a">
+                1930
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="b">
+                1942
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="c">
+                1947
+            </label>
+
+        </div>
+
+
+        <button onclick="checkQuiz()">
+            Submit Quiz
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        🇮🇳 <span>Bharat History Hub</span>
+        | Exploring India's History Through Technology
+    </p>
+
+    <p>
+        Modern India • Freedom Movement • National Leaders
+    </p>
+
+</footer>
+
+
+<script>
+
+function checkQuiz() {
+
+    let score = 0;
+
+    const answers = {
+        q1: "b",
+        q2: "a",
+        q3: "c",
+        q4: "a",
+        q5: "b"
+    };
+
+    for (let question in answers) {
+
+        let selected = document.querySelector(
+            'input[name="' + question + '"]:checked'
+        );
+
+        if (selected && selected.value === answers[question]) {
+            score++;
+        }
+    }
+
+    document.getElementById("result").innerHTML =
+        "Your Score: " + score + " / 5";
+
+}
+
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

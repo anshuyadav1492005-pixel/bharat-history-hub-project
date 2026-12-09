@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Freedom Movement | Bharat History Hub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f5f1e8;
+            color: #1d2b3a;
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #101b2b;
+            color: white;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.25);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #e8892d;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 28px;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f2a65a;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 480px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 70px 20px;
+            background:
+                linear-gradient(rgba(12,25,40,0.78), rgba(12,25,40,0.78)),
+                url("images/freedom-movement-hero.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .hero small {
+            letter-spacing: 4px;
+            color: #f2a65a;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 58px;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        /* GENERAL */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        section {
+            padding: 70px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 15px;
+            color: #162a40;
+        }
+
+        .section-intro {
+            text-align: center;
+            max-width: 850px;
+            margin: 0 auto 45px;
+            color: #555;
+            font-size: 18px;
+        }
+
+        /* INTRO */
+        .intro-box {
+            background: white;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            font-size: 18px;
+        }
+
+        /* FACT CARDS */
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .fact-card {
+            background: white;
+            padding: 28px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 7px 20px rgba(0,0,0,0.08);
+            border-top: 5px solid #e8892d;
+        }
+
+        .fact-card h3 {
+            font-size: 30px;
+            color: #c56719;
+        }
+
+        /* MOVEMENTS */
+        .movement-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        .movement-card {
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .movement-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .movement-card h3 {
+            font-size: 25px;
+            color: #173552;
+            margin-bottom: 10px;
+        }
+
+        .year {
+            display: inline-block;
+            background: #173552;
+            color: white;
+            padding: 5px 13px;
+            border-radius: 20px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        /* LEADERS */
+        .leader-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .leader-card {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+        }
+
+        .leader-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: contain;
+            background: #eee9df;
+            display: block;
+        }
+
+        .leader-info {
+            padding: 20px;
+        }
+
+        .leader-info h3 {
+            color: #162a40;
+            margin-bottom: 5px;
+        }
+
+        .leader-info p {
+            color: #555;
+        }
+
+        /* FEATURE */
+        .feature {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 45px;
+            align-items: center;
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .feature img {
+            width: 100%;
+            max-height: 450px;
+            object-fit: contain;
+            background: #eee9df;
+            border-radius: 15px;
+        }
+
+        .feature h2 {
+            font-size: 36px;
+            color: #162a40;
+            margin-bottom: 15px;
+        }
+
+        /* TIMELINE */
+        .timeline {
+            position: relative;
+            max-width: 950px;
+            margin: auto;
+        }
+
+        .timeline::before {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #d47b24;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            width: 50%;
+            padding: 20px 40px;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 22px;
+            border-radius: 15px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+        }
+
+        .timeline-content h3 {
+            color: #c56719;
+        }
+
+        /* WOMEN */
+        .women-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .women-card {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 7px 20px rgba(0,0,0,0.08);
+        }
+
+        .women-card h3 {
+            color: #173552;
+            margin-bottom: 8px;
+        }
+
+        /* REVOLUTIONARIES */
+        .revolution-box {
+            background: #162a40;
+            color: white;
+            padding: 45px;
+            border-radius: 20px;
+        }
+
+        .revolution-box h2 {
+            font-size: 35px;
+            color: #f2a65a;
+            margin-bottom: 15px;
+        }
+
+        .revolution-list {
+            columns: 2;
+            margin-top: 20px;
+        }
+
+        .revolution-list li {
+            margin-bottom: 10px;
+        }
+
+        /* QUIZ */
+        .quiz {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .question {
+            margin-bottom: 28px;
+        }
+
+        .question h3 {
+            margin-bottom: 10px;
+        }
+
+        .question label {
+            display: block;
+            margin: 7px 0;
+        }
+
+        .quiz button {
+            background: #173552;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .quiz button:hover {
+            background: #c56719;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* BACK BUTTON */
+        .back {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .back a {
+            display: inline-block;
+            padding: 13px 25px;
+            background: #173552;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #101b2b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .facts,
+            .leader-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .movement-grid,
+            .feature {
+                grid-template-columns: 1fr;
+            }
+
+            .women-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .hero h1 {
+                font-size: 44px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .facts,
+            .leader-grid,
+            .women-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline::before {
+                left: 10px;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(even) {
+                width: 100%;
+                left: 0;
+                text-align: left;
+                padding-left: 35px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🏛️ Bharat History <span>Hub</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="home.html">Explore</a>
+        <a href="medieval.html">Medieval</a>
+        <a href="modern.html">Modern</a>
+    </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+
+        <small>INDIA'S FREEDOM STRUGGLE</small>
+
+        <h1>Freedom Movement</h1>
+
+        <p>
+            Explore the long struggle against British colonial rule,
+            from early resistance and the Revolt of 1857 to the mass
+            movements that led to Indian independence in 1947.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- INTRODUCTION -->
+<section>
+    <div class="container">
+
+        <h2 class="section-title">The Struggle for Freedom</h2>
+
+        <p class="section-intro">
+            India's freedom movement developed through many forms of
+            resistance, political organizations, social reform,
+            mass movements and revolutionary activities.
+        </p>
+
+        <div class="intro-box">
+
+            <p>
+                The Indian freedom struggle was not a single event.
+                It developed over several decades and involved people
+                from different regions, communities and political
+                traditions.
+            </p>
+
+            <br>
+
+            <p>
+                Early resistance to British expansion was followed by
+                the Revolt of 1857. During the late nineteenth century,
+                political organizations such as the Indian National
+                Congress emerged. In the twentieth century, movements
+                such as the Swadeshi Movement, Non-Cooperation Movement,
+                Civil Disobedience Movement and Quit India Movement
+                brought large numbers of people into the struggle.
+            </p>
+
+            <br>
+
+            <p>
+                Revolutionary groups, workers, peasants, students and
+                women also contributed to the broader independence
+                movement. After years of political struggle,
+                negotiations and mass mobilization, India became
+                independent on 15 August 1947.
+            </p>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- AT A GLANCE -->
+<section>
+    <div class="container">
+
+        <h2 class="section-title">Freedom Movement at a Glance</h2>
+
+        <div class="facts">
+
+            <div class="fact-card">
+                <h3>1857</h3>
+                <p>Revolt of 1857</p>
+            </div>
+
+            <div class="fact-card">
+                <h3>1885</h3>
+                <p>Indian National Congress founded</p>
+            </div>
+
+            <div class="fact-card">
+                <h3>1920</h3>
+                <p>Non-Cooperation Movement</p>
+            </div>
+
+            <div class="fact-card">
+                <h3>1942</h3>
+                <p>Quit India Movement</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- MAJOR MOVEMENTS -->
+<section>
+    <div class="container">
+
+        <h2 class="section-title">Major Movements</h2>
+
+        <p class="section-intro">
+            Important movements that shaped the course of India's
+            struggle for independence.
+        </p>
+
+        <div class="movement-grid">
+
+            <div class="movement-card">
+                <span class="year">1905</span>
+                <h3>Swadeshi Movement</h3>
+
+                <p>
+                    The movement developed in response to the partition
+                    of Bengal. It encouraged the use of Indian-made goods
+                    and promoted national education and political
+                    awareness.
+                </p>
+            </div>
+
+
+            <div class="movement-card">
+                <span class="year">1919</span>
+                <h3>Rowlatt Satyagraha</h3>
+
+                <p>
+                    Opposition to the Rowlatt Acts led to protests across
+                    India. The period also saw the tragic Jallianwala Bagh
+                    massacre in Amritsar.
+                </p>
+            </div>
+
+
+            <div class="movement-card">
+                <span class="year">1920–22</span>
+                <h3>Non-Cooperation Movement</h3>
+
+                <p>
+                    Led by Mahatma Gandhi, the movement encouraged people
+                    to withdraw cooperation from colonial institutions
+                    and promote swadeshi and non-violent resistance.
+                </p>
+            </div>
+
+
+            <div class="movement-card">
+                <span class="year">1930</span>
+                <h3>Civil Disobedience Movement</h3>
+
+                <p>
+                    The movement became associated with the Salt March
+                    and wider campaigns of civil disobedience against
+                    colonial laws.
+                </p>
+            </div>
+
+
+            <div class="movement-card">
+                <span class="year">1942</span>
+                <h3>Quit India Movement</h3>
+
+                <p>
+                    The movement was launched in August 1942 with the
+                    demand for an end to British rule. It resulted in
+                    widespread protests and arrests.
+                </p>
+            </div>
+
+
+            <div class="movement-card">
+                <span class="year">1940s</span>
+                <h3>INA and the Independence Struggle</h3>
+
+                <p>
+                    The Indian National Army under Subhas Chandra Bose
+                    became an important part of the wartime history of
+                    India's independence movement.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- GANDHI -->
+<section>
+    <div class="container">
+
+        <div class="feature">
+
+            <img src="images/mahatma-gandhi.jpg"
+                 alt="Mahatma Gandhi">
+
+            <div>
+
+                <h2>Mahatma Gandhi</h2>
+
+                <p>
+                    Mahatma Gandhi became one of the central leaders of
+                    India's national movement. He promoted satyagraha,
+                    non-violence and mass participation.
+                </p>
+
+                <br>
+
+                <p>
+                    His leadership was associated with major campaigns
+                    including the Non-Cooperation Movement, Civil
+                    Disobedience Movement and Quit India Movement.
+                </p>
+
+                <br>
+
+                <p>
+                    Gandhi's political methods influenced the participation
+                    of millions of Indians in the national movement.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- IMPORTANT LEADERS -->
+<section>
+    <div class="container">
+
+        <h2 class="section-title">Major Leaders</h2>
+
+        <p class="section-intro">
+            Leaders from different phases of India's freedom movement.
+        </p>
+
+        <div class="leader-grid">
+
+            <div class="leader-card">
+                <img src="images/bal-gangadhar-tilak.jpg"
+                     alt="Bal Gangadhar Tilak">
+
+                <div class="leader-info">
+                    <h3>Bal Gangadhar Tilak</h3>
+                    <p>
+                        Nationalist leader who promoted political
+                        awareness and the idea of Swaraj.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="leader-card">
+                <img src="images/lala-lajpat-rai.jpg"
+                     alt="Lala Lajpat Rai">
+
+                <div class="leader-info">
+                    <h3>Lala Lajpat Rai</h3>
+                    <p>
+                        Prominent nationalist leader associated with
+                        the Lal-Bal-Pal group.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="leader-card">
+                <img src="images/sarojini-naidu.jpg"
+                     alt="Sarojini Naidu">
+
+                <div class="leader-info">
+                    <h3>Sarojini Naidu</h3>
+                    <p>
+                        Nationalist leader, poet and important participant
+                        in the Indian national movement.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="leader-card">
+                <img src="images/subhas-chandra-bose.jpg"
+                     alt="Subhas Chandra Bose">
+
+                <div class="leader-info">
+                    <h3>Subhas Chandra Bose</h3>
+                    <p>
+                        Leader associated with the Indian National Army
+                        and the armed struggle against British rule.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- REVOLUTIONARIES -->
+<section>
+    <div class="container">
+
+        <div class="revolution-box">
+
+            <h2>Revolutionary Movement</h2>
+
+            <p>
+                Revolutionary organizations and individuals formed an
+                important part of India's anti-colonial history.
+                Their activities took different forms across India
+                during the late nineteenth and early twentieth centuries.
+            </p>
+
+            <ul class="revolution-list">
+
+                <li>Bhagat Singh</li>
+                <li>Chandrashekhar Azad</li>
+                <li>Ram Prasad Bismil</li>
+                <li>Ashfaqulla Khan</li>
+                <li>Rajguru</li>
+                <li>Sukhdev</li>
+                <li>Surya Sen</li>
+                <li>Batukeshwar Dutt</li>
+                <li>Udham Singh</li>
+                <li>Chittagong Revolutionary Group</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- WOMEN -->
+<section>
+    <div class="container">
+
+        <h2 class="section-title">Women in the Freedom Movement</h2>
+
+        <p class="section-intro">
+            Women participated in political campaigns, protests,
+            underground activities, revolutionary organizations and
+            mass movements.
+        </p>
+
+        <div class="women-grid">
+
+            <div class="women-card">
+                <h3>Rani Lakshmibai</h3>
+                <p>
+                    One of the prominent leaders associated with the
+                    Revolt of 1857.
+                </p>
+            </div>
+
+            <div class="women-card">
+                <h3>Bhikaiji Cama</h3>
+                <p>
+                    Nationalist who worked internationally for India's
+                    independence and political cause.
+                </p>
+            </div>
+
+            <div class="women-card">
+                <h3>Annie Besant</h3>
+                <p>
+                    Political activist and Home Rule movement leader
+                    in India.
+                </p>
+            </div>
+
+            <div class="women-card">
+                <h3>Aruna Asaf Ali</h3>
+                <p>
+                    Associated with the Quit India Movement and underground
+                    nationalist activities.
+                </p>
+            </div>
+
+            <div class="women-card">
+                <h3>Usha Mehta</h3>
+                <p>
+                    Known for her role in the underground Congress Radio
+                    during the Quit India Movement.
+                </p>
+            </div>
+
+            <div class="women-card">
+                <h3>Matangini Hazra</h3>
+                <p>
+                    Participated in the Quit India Movement in Bengal.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- TIMELINE -->
+<section>
+    <div class="container">
+
+        <h2 class="section-title">Freedom Movement Timeline</h2>
+
+        <p class="section-intro">
+            Major events from the Revolt of 1857 to independence.
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>1857</h3>
+                    <p>
+                        Revolt of 1857 against British rule.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>1885</h3>
+                    <p>
+                        Indian National Congress was founded.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>1905</h3>
+                    <p>
+                        Partition of Bengal and Swadeshi Movement.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>1919</h3>
+                    <p>
+                        Rowlatt Satyagraha and Jallianwala Bagh massacre.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>1920</h3>
+                    <p>
+                        Non-Cooperation Movement launched.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>1930</h3>
+                    <p>
+                        Salt March and Civil Disobedience Movement.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>1942</h3>
+                    <p>
+                        Quit India Movement launched.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>1947</h3>
+                    <p>
+                        India became independent on 15 August.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- QUIZ -->
+<section>
+    <div class="container">
+
+        <h2 class="section-title">Quick Quiz</h2>
+
+        <div class="quiz">
+
+            <div class="question">
+                <h3>1. In which year was the Indian National Congress founded?</h3>
+
+                <label>
+                    <input type="radio" name="q1" value="0">
+                    1857
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="1">
+                    1885
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="0">
+                    1905
+                </label>
+            </div>
+
+
+            <div class="question">
+                <h3>2. The Quit India Movement was launched in:</h3>
+
+                <label>
+                    <input type="radio" name="q2" value="0">
+                    1930
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="1">
+                    1942
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="0">
+                    1947
+                </label>
+            </div>
+
+
+            <div class="question">
+                <h3>3. The Salt March was associated with:</h3>
+
+                <label>
+                    <input type="radio" name="q3" value="1">
+                    Civil Disobedience Movement
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="0">
+                    Swadeshi Movement
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="0">
+                    Quit India Movement
+                </label>
+            </div>
+
+
+            <div class="question">
+                <h3>4. Who was associated with the Indian National Army?</h3>
+
+                <label>
+                    <input type="radio" name="q4" value="0">
+                    Gopal Krishna Gokhale
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="1">
+                    Subhas Chandra Bose
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="0">
+                    Dadabhai Naoroji
+                </label>
+            </div>
+
+
+            <div class="question">
+                <h3>5. India became independent on:</h3>
+
+                <label>
+                    <input type="radio" name="q5" value="1">
+                    15 August 1947
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="0">
+                    26 January 1950
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="0">
+                    9 August 1942
+                </label>
+            </div>
+
+
+            <button onclick="checkQuiz()">Submit Quiz</button>
+
+            <div id="result"></div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- BACK -->
+<div class="back">
+    <a href="home.html">← Back to Explore</a>
+</div>
+
+<br><br>
+
+
+<footer>
+    © 2026 Bharat History Hub | Educational Project
+</footer>
+
+
+<script>
+
+function checkQuiz() {
+
+    let score = 0;
+
+    for (let i = 1; i <= 5; i++) {
+
+        let answer = document.querySelector(
+            'input[name="q' + i + '"]:checked'
+        );
+
+        if (answer && answer.value === "1") {
+            score++;
+        }
+    }
+
+    document.getElementById("result").innerHTML =
+        "Your Score: " + score + " / 5";
+
+}
+
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>
