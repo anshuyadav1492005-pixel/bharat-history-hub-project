@@ -1,0 +1,740 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f1e7;
+    color: #2d2118;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    background: #21160f;
+    color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e4b35b;
+}
+
+.login-btn {
+    padding: 10px 22px;
+    border: 1px solid #e4b35b;
+    border-radius: 25px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: #e4b35b;
+    color: #21160f;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    background:
+        linear-gradient(
+            rgba(33, 22, 15, 0.88),
+            rgba(33, 22, 15, 0.88)
+        ),
+        url("../images/history-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #e4b35b;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 60px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #e4b35b;
+    display: block;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #ddd;
+    max-width: 600px;
+}
+
+
+/* BUTTONS */
+
+.hero-buttons {
+    margin-top: 35px;
+    display: flex;
+    gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.primary-btn {
+    background: #e4b35b;
+    color: #21160f;
+    border: none;
+    font-weight: bold;
+}
+
+.secondary-btn {
+    background: transparent;
+    color: white;
+    border: 1px solid #ddd;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+}
+
+.secondary-btn:hover {
+    background: white;
+    color: #21160f;
+}
+
+
+/* HISTORY CARD */
+
+.hero-card {
+    width: 310px;
+    height: 360px;
+    border: 1px solid #e4b35b;
+    border-radius: 160px 160px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.emblem {
+    font-size: 100px;
+    margin-bottom: 15px;
+}
+
+.hero-card h2 {
+    font-size: 42px;
+    color: #e4b35b;
+}
+
+.hero-card p {
+    margin-top: 10px;
+    color: #ddd;
+}
+
+
+/* ABOUT */
+
+.about {
+    text-align: center;
+    padding: 80px 15%;
+}
+
+.section-label {
+    color: #9a671f;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.about h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.about p:last-child {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.7;
+    color: #65584c;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #21160f;
+    color: #ccc;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 25px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-card {
+        width: 260px;
+        height: 300px;
+    }
+}
+/* EXPLORE PAGE */
+
+.explore-page {
+    min-height: 700px;
+    padding: 70px 8%;
+    background: #f6f1e7;
+}
+
+.explore-header {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+}
+
+.explore-header h1 {
+    color: #2d2118;
+    font-size: 48px;
+}
+
+.explore-header h1 span {
+    color: #9a671f;
+}
+
+.explore-header p:last-child {
+    color: #65584c;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+
+/* HISTORY CARDS */
+
+.history-cards {
+    margin-top: 55px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+.history-card {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+
+    border: 1px solid #dfc99d;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.history-card:hover {
+    transform: translateY(-6px);
+}
+
+.card-icon {
+    font-size: 45px;
+}
+
+.history-card h2 {
+    margin: 15px 0;
+    color: #2d2118;
+}
+
+.history-card p {
+    color: #65584c;
+    line-height: 1.6;
+}
+
+.history-card button {
+    margin-top: 20px;
+
+    padding: 11px 22px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: #21160f;
+    color: white;
+
+    cursor: pointer;
+}
+
+.history-card button:hover {
+    background: #9a671f;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .history-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .explore-header h1 {
+        font-size: 38px;
+    }
+}
+/* ANCIENT INDIA PAGE */
+
+.ancient-page {
+    min-height: 750px;
+    background: #f6f1e7;
+}
+
+.ancient-hero {
+    padding: 75px 10%;
+    text-align: center;
+
+    background: #21160f;
+    color: white;
+}
+
+.ancient-hero h1 {
+    font-size: 48px;
+    margin: 15px auto 20px;
+    max-width: 800px;
+}
+
+.ancient-hero h1 span {
+    color: #e4b35b;
+}
+
+.ancient-hero p:last-child {
+    max-width: 700px;
+    margin: auto;
+    color: #ddd;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+.dynasty-section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.dynasty-section h2 {
+    font-size: 38px;
+    color: #2d2118;
+}
+
+.section-intro {
+    color: #65584c;
+    margin-top: 10px;
+}
+
+.dynasty-grid {
+    margin-top: 45px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.dynasty-card {
+    background: white;
+    padding: 30px;
+
+    border-radius: 18px;
+    border: 1px solid #dfc99d;
+
+    text-align: left;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.dynasty-card:hover {
+    transform: translateY(-6px);
+}
+
+.dynasty-icon {
+    font-size: 42px;
+}
+
+.dynasty-card h3 {
+    margin: 15px 0;
+    font-size: 22px;
+    color: #2d2118;
+}
+
+.dynasty-card p {
+    color: #65584c;
+    line-height: 1.6;
+}
+
+.dynasty-card button {
+    margin-top: 20px;
+
+    padding: 11px 20px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: #21160f;
+    color: white;
+
+    cursor: pointer;
+}
+
+.dynasty-card button:hover {
+    background: #9a671f;
+}
+
+
+@media (max-width: 900px) {
+
+    .dynasty-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .dynasty-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ancient-hero h1 {
+        font-size: 38px;
+    }
+
+}
+.explore-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 11px 22px;
+
+    border-radius: 25px;
+
+    background: #21160f;
+    color: white;
+
+    text-decoration: none;
+}
+
+.explore-link:hover {
+    background: #9a671f;
+}
+.explore-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #111;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+/* =========================================
+   BHARAT HISTORY HUB - HERO SIDE LAYOUT
+   ========================================= */
+
+.hero {
+    position: relative;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 70px 8%;
+}
+
+.hero-content {
+    width: 58%;
+    max-width: 700px;
+    z-index: 2;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.hero-card {
+    width: 300px;
+    height: 390px;
+    flex-shrink: 0;
+    margin-right: 3%;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #d9b45a;
+    border-radius: 35px 35px 25px 25px;
+    background: rgba(10, 22, 38, 0.85);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+.hero-card .emblem {
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+.hero-card h2 {
+    font-size: 45px;
+    margin: 0 0 12px;
+    color: #f2d27b;
+}
+
+.hero-card p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        min-height: auto;
+        padding: 60px 25px;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-card {
+        width: 280px;
+        height: 360px;
+        margin: 20px auto 0;
+    }
+}
+.hero {
+    position: relative;
+}
+
+.hero-card {
+    position: absolute;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+/* 🇮🇳 Flag above Ashoka Chakra */
+.hero-card {
+    position: absolute;
+}
+
+.hero-card .emblem {
+    position: relative;
+    margin-top: 45px;
+}
+
+.hero-card .emblem::before {
+    content: "🇮🇳";
+    position: absolute;
+    top: -45px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 30px;
+}
+/* 🇮🇳 Flag above Ashoka Chakra */
+.hero-card .emblem::before {
+    content: "🇮🇳";
+    display: block;
+    font-size: 42px;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+/* Keep Ashoka Chakra below the flag */
+.hero-card .emblem {
+    font-size: 42px;
+    text-align: center;
+    line-height: 1;
+}
+/* 🇮🇳 India Flag */
+.hero-card .india-flag {
+    font-size: 38px;
+    text-align: center;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+/* Ashoka Chakra */
+.hero-card .emblem {
+    font-size: 35px;
+    text-align: center;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+.secondary-btn {
+    background: #ffffff;
+    color: #222;
+    border: 1px solid #ffffff;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.secondary-btn:hover {
+    background: #f5f5f5;
+    color: #111;
+    transform: translateY(-2px);
+}
+.login-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 28px;
+    border: 2px solid #f4c542;
+    border-radius: 30px;
+    background: transparent;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-btn:hover {
+    background: #f4c542;
+    color: #111827;
+}
+/* =========================
+   SHOW / HIDE PASSWORD
+   ========================= */
+
+.password-box {
+    position: relative;
+    width: 100%;
+}
+
+.password-box input {
+    width: 100%;
+    padding: 14px 50px 14px 15px;
+    box-sizing: border-box;
+}
+
+.show-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    font-size: 18px;
+    padding: 5px;
+    color: #555;
+}
+
+.show-password:hover {
+    color: #b8941f;
+}
